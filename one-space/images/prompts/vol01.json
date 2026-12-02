@@ -1,0 +1,1728 @@
+{
+  "volume": 1,
+  "volume_name": "第一卷 仙門歸來・青玄風雲",
+  "default_style": "Chinese Xianxia fantasy illustration, refined semi-realistic painterly style, intricate Hanfu drapery, volumetric lighting, high detail, 8k",
+  "count": 107,
+  "items": [
+    {
+      "id": "01-001-01",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　宿慧登樓，仙子入凡塵",
+      "section_index": 1,
+      "section_heading": "一、寂滅古樓，宿慧初醒",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素"
+      ],
+      "zh_summary": "廣角構圖展現萬界風月樓荒涼宏偉的白玉主殿，裂痕斑斑的黑玉殿柱與被漆黑道鏈鎖死的青銅界門營造出沉寂蒼茫的星光氛圍。顧淵端坐於太陰玄玉乾坤道台，平靜凝視從銀白星塵中凝形下拜的半透明白衣道靈靈素，兩人之間懸浮著散發金光的古老經卷，定格宿慧初醒的莊嚴瞬間。",
+      "prompt": "Vast white-jade hall inside a cracked nine-story black-jade pagoda, faded seal runes on fissured pillars, nine bronze realm gates, eight chained in dark iron, one faintly cyan. On a black-jade platform, Gu Yuan, tall handsome Chinese Xianxia scholar-cultivator with fair skin, calm deep starry eyes, black hair in a wooden hairpin, and flowing moon-white Hanfu, watches translucent Ling Su, snow-fair spirit maiden in white feather-silk dress with waist-length hair and silvery stardust glow, bowing before a hovering golden scroll"
+    },
+    {
+      "id": "01-001-02",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　宿慧登樓，仙子入凡塵",
+      "section_index": 2,
+      "section_heading": "二、靈脈枯竭，青雲之殤",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "墨雲壓境，遠處靈脈枯竭的青雲觀護山大陣黯淡欲墜；前景後山斷崖殘石上，柳清虛單膝跪於血點之間，道袍破損、皓腕帶傷，緊握碎裂的四瓣引靈玉符。頭頂蒼穹撕裂出狂暴的漆黑虛空裂口，卻有一道溫暖浩瀚的金色混沌神光穿透空間罡風，自裂隙深處垂落將她溫柔托起。",
+      "prompt": "Crumbling cliffside ruin atop misty withered peaks under ink-black storm clouds, a distant mountainside Daoist temple beneath a dim failing barrier. Kneeling on blood-flecked stone, Liu Qingxu, cold-elegance Chinese Xianxia beauty with snow-fair skin, sorrowful autumn-water eyes, black hair in a green-jade hairpin, tattered moon-white cloud-patterned Daoist Hanfu, bloodied wrist, and emerald-blue lotus sword, clutches shattered golden talisman shards. Above, a pitch-black spatial chasm rips open the sky with violent wind blades as warm golden chaos light descends to lift her"
+    },
+    {
+      "id": "01-001-03",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　宿慧登樓，仙子入凡塵",
+      "section_index": 3,
+      "section_heading": "三、初臨神殿，第一重困境：回不去",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "柳清虛"
+      ],
+      "zh_summary": "星光倒映的白玉大殿內，重傷初醒的柳清虛橫秋水劍於胸前戒備，回眸望見身後微敞的百丈青銅巨門外正翻湧著狂暴雷霆與混沌虛無亂流，驚覺歸途徹底斷絕。對面紫玉暖茶氤氳旁，顧淵負手立於清冷白衣道靈靈素身側，神色從容淡泊。",
+      "prompt": "Starry white-jade grand hall where wounded Liu Qingxu, pale beauty in tattered moon-white Daoist Hanfu, green-jade hairpin, and bloodied wrist, holds her emerald-blue lotus sword defensively while looking back in dread. Behind her, a colossal bronze realm gate opens slightly onto raging chaotic void lightning and spatial turbulence. Facing her beside a low table with steaming purple-jade tea, Gu Yuan in flowing moon-white Hanfu with plain wooden hairpin stands calmly with hands behind his back alongside translucent silver-glowing Ling Su"
+    },
+    {
+      "id": "01-001-04",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　宿慧登樓，仙子入凡塵",
+      "section_index": 4,
+      "section_heading": "四、宗門危局，第二重困境：必須回去",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "豎幅人像描繪柳清虛傾訴青雲觀七日滅門死局後，面對顧淵點破「傷重強歸亦難挽狂瀾」的殘酷真相。她將秋水劍垂下，雪白臉龐滑落兩行無聲清淚，傲骨與無力感在幽微星光下交織；身側顧淵靜立於微暖茶煙間，以沉靜清醒的目光陪伴其側。",
+      "prompt": "Vertical portrait in the hushed starry hall. Liu Qingxu, pale snow-fair Chinese Xianxia beauty with black hair in a green-jade hairpin and stray locks by her cheek, wears tattered moon-white cloud-patterned Daoist Hanfu, lowering her emerald-blue lotus sword; red-rimmed autumn-water eyes glisten as silent tears fall in proud helpless anguish. Nearby beside faint warm tea wisps, Gu Yuan in flowing moon-white Hanfu observes with calm deep starry eyes and quiet empathy against dim black-jade pillars"
+    },
+    {
+      "id": "01-001-05",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　宿慧登樓，仙子入凡塵",
+      "section_index": 5,
+      "section_heading": "五、道契互利，第三重困境：平等的合作",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "柳清虛"
+      ],
+      "zh_summary": "寬廣大殿中，面對柳清虛的尖銳質疑，顧淵坦然並指凌空一點，將《太上玄奼真經》第一卷化作璀璨溫潤的金色道文星河，如明鏡般靜靜流淌於半空。金色光芒照亮柳清虛驚詫而漸趨澄澈的秋水雙眸，靈素靜立高聳黑玉柱旁，盡顯堂皇大道的平等互惠。",
+      "prompt": "Wide view in the hushed white-jade hall. Gu Yuan, handsome young scholar-cultivator in moon-white wide-sleeved Hanfu with wooden hairpin, extends two fingers calmly toward a hovering scroll, cascading a luminous river of pure warm golden runes across the air like a starry mirror. Facing him bathed in warm golden light, snow-fair Liu Qingxu in worn moon-white Daoist Hanfu with green-jade hairpin gazes with clear autumn-water eyes in astonished resolve, while translucent Ling Su watches beside soaring black-jade pillars"
+    },
+    {
+      "id": "01-001-06",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　宿慧登樓，仙子入凡塵",
+      "section_index": 6,
+      "section_heading": "六、道心叩問，自願的抉擇",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "柳清虛"
+      ],
+      "zh_summary": "豎幅畫面捕捉兩人於太陰玄玉乾坤道台前並立相握的莊嚴一刻：柳清虛已將秋水劍歸鞘，撫平破損月白道袍，清冷面容微帶紅暈卻眼神堅定；顧淵含笑相迎。上方《太上玄奼真經》綻放奪目金色神霞喚醒殿宇古紋，一旁的靈素露出讚賞神色，見證諸天道契締結。",
+      "prompt": "Vertical shot before a black-jade Dao platform. Gu Yuan, handsome scholar-cultivator in flowing moon-white Hanfu with wooden hairpin and warm gentle smile in starry eyes, clasps hands with Liu Qingxu, snow-fair beauty with sheathed emerald-blue lotus sword at her waist, worn moon-white Daoist robes, green-jade hairpin, faint crimson blush, and resolute autumn-water eyes. Above their joined hands, a hovering scroll erupts in dazzling golden divine radiance, awakening dormant hall runes as translucent Ling Su looks on"
+    },
+    {
+      "id": "01-002-01",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　陰陽初生，道胎重塑",
+      "section_index": 1,
+      "section_heading": "一、太微靈閣，素心微瀾",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "柳清虛"
+      ],
+      "zh_summary": "靈素將二人引至夜明珠柔照、銅爐青煙裊裊的太微清虛閣後於門畔躬身退下；顧淵在垂著月影綃帳的暖玉榻前溫言相待並輕執柳清虛柔荑，令素來清冷的仙子雙頰泛起羞怯薄紅。",
+      "prompt": "Inside the serene Taiwei Pavilion, bronze censers release curling blue smoke beside glowing night-pearls and a white-jade bed veiled in sheer silk curtains. Tall young adult Chinese Xianxia scholar Gu Yuan, in flowing moon-white Hanfu with black hair pinned by a wooden hairpin, calmly holds the hand of graceful adult Daoist beauty Liu Qingxu, wearing moon-white cloud-patterned robes and a green-jade hairpin with blushing cheeks and lowered eyes. At the doorway, translucent white-clad spirit maiden Ling Su bows with faint silvery stardust glow"
+    },
+    {
+      "id": "01-002-02",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　陰陽初生，道胎重塑",
+      "section_index": 2,
+      "section_heading": "二、解帶撫傷，寒泉化暖",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "柳清虛卸下秋水劍與玉佩置於案上，輕解月白道袍微露淡青內裳；顧淵於柔暖燭光中執其皓腕渡入純陽真氣融化體內寒煞，佳人眼波含情、雙頰緋紅。",
+      "prompt": "Inside soft candlelit Taiwei Pavilion, an emerald-blue Qiushui lotus sword and jade pendant rest on a table beside a white-jade bed draped in sheer curtains. Graceful adult Daoist beauty Liu Qingxu sits at the bedside, her loosened moon-white outer robe slipping softly off porcelain shoulders over a modest pale-cyan silk inner garment, with flushed cheeks and glistening eyes. Handsome young adult Chinese Xianxia scholar Gu Yuan in moon-white Hanfu tenderly holds her slender wrist, channeling warm golden pure-yang radiance that melts swirling cyan frost mist"
+    },
+    {
+      "id": "01-002-03",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　陰陽初生，道胎重塑",
+      "section_index": 3,
+      "section_heading": "三、玄奼交泰，水火既濟",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "半透明月影綃帳低垂，柔暖燭影中顧淵與柳清虛相擁合道、心念交融；純陽金龍與玄陰玉鳳靈光交纏盤旋、靈蓮花瓣飛舞，化作璀璨金色氣柱沖破閣頂。",
+      "prompt": "Ethereal dual-cultivation romance veiled behind translucent sheer moonlight curtains, backlit by warm candlelight and curling incense smoke. Graceful adult Chinese Xianxia couple Gu Yuan and Liu Qingxu share a tender embrace in loosened moon-white silk robes slipping gently off porcelain shoulders, ink-black hair cascading over white bedding, closed eyes with trembling eyelashes and flushed cheeks. Swirling ribbons of golden pure-yang light shaped like a celestial dragon and gentle cyan water mist forming a jade phoenix spiral upward with spiritual lotus petals into a radiant ascending pillar"
+    },
+    {
+      "id": "01-002-04",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　陰陽初生，道胎重塑",
+      "section_index": 4,
+      "section_heading": "四、道基重塑，金丹異象",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "陰陽本源反哺使柳清虛眉心浮現青蓮道紋、周身綻放碧藍仙光，金色琉璃道台與九紋半步金丹異象凌空凝現；顧淵目蘊太極金芒覺醒破妄真視，遠處零一號青銅巨門鎖鏈斷裂並凝出青色玉梭印記。",
+      "prompt": "Inside a white-jade chamber, graceful adult Daoist beauty Liu Qingxu in flowing moon-white silk wears a luminous cyan lotus brow-mark and radiates emerald-blue light, an illusory purple-gold Golden Core with nine runes hovering above a golden Dao platform. Beside her, composed young adult scholar Gu Yuan in moon-white Hanfu watches with subtle golden chaos runes glimmering in his dark starry eyes. In the vast hall beyond, one dark chain snaps into light-rain on a colossal bronze gate beneath a glowing cyan jade shuttle seal"
+    },
+    {
+      "id": "01-002-05",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　陰陽初生，道胎重塑",
+      "section_index": 5,
+      "section_heading": "五、溫存立誓，劍指青玄",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "萬界樓白玉主殿內，零一號青銅巨門在萬道金青霞光中轟然洞開並現出星河大道；重披月白道袍的柳清虛拔出秋水劍立誓復仇，顧淵立於身側輕按其手並肩共赴青玄界。",
+      "prompt": "Inside the white-jade grand hall, a colossal ancient bronze realm gate thunders open in swirling golden-azure radiance, revealing a luminous starry astral bridge. Side by side before the portal stand two graceful adults: Daoist beauty Liu Qingxu in flowing moon-white cloud-patterned Hanfu, green-jade hairpin, and faint cyan lotus brow-mark, fiercely holding her drawn emerald-blue Qiushui lotus sword; beside her, tall handsome scholar Gu Yuan in wide-sleeved moon-white Hanfu and wooden hairpin gently rests a steady hand over hers with calm dark starry eyes"
+    },
+    {
+      "id": "01-003-01",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　仙子歸山，客卿臨門",
+      "section_index": 1,
+      "section_heading": "一、故土重踏，蛻變重生",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "青雲觀後山裂紋遍布的斷崖禁地間，璀璨的位面之門在身後緩緩闔攏。重塑道基、突破半步金丹的柳清虛月白道袍佩劍回首凝眸，顧淵負手立於身側，山風拂動衣袂，展現重返故土、無畏前路的蛻變氣象。",
+      "prompt": "Wide view on the cracked cliff of misty Qingyun Temple peak framed by pines as a radiant starry portal closes behind. Cold-elegance beauty Liu Qingxu, snow-fair skin, black hair with green-jade hairpin, moon-white cloud-patterned Daoist robes and emerald-blue Qiushui lotus sword at her waist, turns with fearless resolve. Beside her stands tall handsome scholar-cultivator Gu Yuan, fair jade skin, calm deep starry eyes, ink-black hair with white-jade hairpin, hands behind his back in fluttering moon-white wide-sleeved Hanfu"
+    },
+    {
+      "id": "01-003-02",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　仙子歸山，客卿臨門",
+      "section_index": 2,
+      "section_heading": "二、御風踏雲，威壓橫掃",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "青雲觀前山演武場上，柳清虛踏著靈氣凝成的御風道台凌空降臨，月白道袍與烏髮飛揚，純陽威壓震裂地磚並將傲慢的王家管事轟飛撞上石欄；石階旁負傷護宗的陸遠與含淚的林芷萱抬頭仰望，震懾全場。",
+      "prompt": "Dramatic action scene in Qingyun Temple stone martial courtyard. Cold-elegance beauty Liu Qingxu hovers upon swirling white wind-cloud qi, cascading black hair with green-jade hairpin, fluttering moon-white cloud-patterned Daoist robes, emerald-blue Qiushui lotus sword at her waist. Her radiant golden-white pure-yang shockwave whips temple banners, cracks courtyard tiles, and blasts an arrogant crimson flame-robed steward backward in terror against stone railings. At the steps, injured Lu Yuan with bloodstained bandaged arm and tearful Lin Zhixuan watch in awe"
+    },
+    {
+      "id": "01-003-03",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　仙子歸山，客卿臨門",
+      "section_index": 3,
+      "section_heading": "三、大殿引薦，首席客卿",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "青雲觀正殿內香煙嫋嫋、日光斜映雕柱，柳清虛肅立於師尊空座之側，正式冊聘顧淵為首席客卿；三十七名弟子分列殿下齊聲躬身揖禮，襯托出月白長袍負手而立的顧淵從容超然的氣度。",
+      "prompt": "Grand interior of ancient Qingyun Temple hall, curling incense in sunbeams between carved pillars. Beside the empty master seat, Liu Qingxu in moon-white cloud-patterned Daoist robes with green-jade hairpin and emerald-blue Qiushui sword introduces Gu Yuan solemnly. Tall handsome scholar-cultivator Gu Yuan stands composed, fair jade skin, calm deep starry eyes, ink-black hair with white-jade hairpin, moon-white wide-sleeved Hanfu, hands behind his back in sovereign poise. Below, thirty-seven Daoist disciples bow deeply in neat rows"
+    },
+    {
+      "id": "01-003-04",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　仙子歸山，客卿臨門",
+      "section_index": 4,
+      "section_heading": "四、密閣探視，宿慧破迷",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "寒氣凜冽的青雲峰頂密閣內，觀主沈玄清昏迷臥於中央玉榻，周身繚繞陰沉的九幽黑煞；顧淵在榻旁蹲身輕觸石板察知地底異動與煞氣根源，柳清虛立於一旁神色震動。",
+      "prompt": "Cold dim secret pavilion on Qingyun Peak with bamboo scrolls and a corner bronze incense censer. Upon a central white-jade bed lies unconscious Shen Xuanqing, regal mature beauty with alabaster skin, pale lips, flowing black hair, moon-white Taiji cloud-patterned Daoist robes and silk sash, encircled by ominous dark miasma wisps. Crouching beside the bed, Gu Yuan in moon-white wide-sleeved Hanfu and white-jade hairpin presses a fingertip to the stone floor, calm starry dark eyes focused, while cold-elegance Liu Qingxu watches in stunned shock"
+    },
+    {
+      "id": "01-003-05",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　仙子歸山，客卿臨門",
+      "section_index": 5,
+      "section_heading": "五、奉茶試探，真視破妄",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "密閣外雲霧翻湧的迴廊之上，顧淵執起白玉茶盞含笑試探，眼底細微的太極金芒悄然運轉破妄真視；一語點破孫有德右袖暗袋中藏匿的王家赤焰血煞傳訊玉符，令老道士笑容僵住、面色慘白如紙。",
+      "prompt": "Misty cliffside corridor of Qingyun Temple overlooking clouds. Handsome scholar-cultivator Gu Yuan in moon-white wide-sleeved Hanfu and white-jade hairpin holds a white-jade teacup with a knowing smile, subtle golden chaos runes glinting inside his starry dark eyes. Beside him, Liu Qingxu in moon-white Daoist robes with green-jade hairpin watches keenly. Facing them, a hunched grey-robed elderly deacon holding a tea tray freezes, face turning paper-white as translucent golden sight exposes a glowing crimson flame-crested jade talisman hidden in his right sleeve"
+    },
+    {
+      "id": "01-004-01",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　肅清門戶，指點既濟",
+      "section_index": 1,
+      "section_heading": "一、空氣凝固",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "青雲觀夜風迴廊中燈火搖曳，孫道人暴起擲盤射出毒針，卻被柳清虛瞬間凝出的水靈護盾彈開並遭秋水劍出鞘震傷右腕。顧淵立於石欄旁負手冷靜旁觀，盡顯對峙間驟然爆發的殺機。",
+      "prompt": "Night in a misty Daoist temple corridor lit by swaying warm lanterns, shattered lacquer tray and porcelain shards on stone tiles. A desperate grey-robed old Daoist kneels as dark darts rebound from a translucent cyan water shield. Graceful beauty Liu Qingxu, snow-fair skin, green-jade hairpin, moon-white cloud-patterned Daoist Hanfu robes, arcs her emerald-blue Qiushui lotus sword to strike his wrist. Tall handsome Gu Yuan, ink-black hair with white-jade hairpin, moon-white Hanfu robes, watches calmly beside the stone railing"
+    },
+    {
+      "id": "01-004-02",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　肅清門戶，指點既濟",
+      "section_index": 2,
+      "section_heading": "二、全觀肅清，人心如鐵",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "燭火通明的青雲觀大殿內，代掌門柳清虛立於師尊空座前，手持廢脈針冷峻處置跪地叛徒孫有德。兩側三十七名弟子挺直脊背肅立見證，顧淵負手立於側柱旁靜觀宗門鐵血立威的一刻。",
+      "prompt": "Wide candlelit grand hall of an ancient Daoist temple. Before an empty jade master throne, graceful Liu Qingxu in moon-white cloud-patterned Hanfu robes and green-jade hairpin stands with iron resolve, holding a slender silver needle above a kneeling grey-robed traitor with bloodstained bandaged wrist. Flanking rows of solemn Daoist disciples stand straight in silence. Near a side pillar, tall Gu Yuan with black hair tied by white-jade hairpin in moon-white Hanfu robes watches calmly, hands clasped behind"
+    },
+    {
+      "id": "01-004-03",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　肅清門戶，指點既濟",
+      "section_index": 3,
+      "section_heading": "三、密閣之內，純陽穩煞",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "幽暗的後山密閣玉榻旁，柳清虛雙目微閉、神色澄明，在顧淵身後輕聲指點下，以指尖將一縷暖金純陽真氣渡入沈玄清眉心印堂穴，如暖陽融雪般逼退纏繞玉榻的黑色寒煞之氣。",
+      "prompt": "Intimate scene inside a dim stone chamber. On a white jade bed, regal immortal beauty Shen Xuanqing, alabaster skin, flowing black hair, moon-white Taiji cloud-patterned Daoist robes and sash, lies pale while dark frost miasma recoils. Beside her pillow, graceful Liu Qingxu in moon-white Hanfu and green-jade hairpin closes her eyes, pressing one fingertip onto Shen Xuanqing's forehead to channel warm golden pure-yang light. Tall Gu Yuan in moon-white Hanfu stands quietly behind, guiding her"
+    },
+    {
+      "id": "01-004-04",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　肅清門戶，指點既濟",
+      "section_index": 4,
+      "section_heading": "四、松風月下，餵招傳藝",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "銀白月華灑落後山松林空地，顧淵手持一截尋常枯枝橫於身前，從容揮出半圓弧光為柳清虛點破「水火既濟」劍理；柳清虛低垂秋水劍佇立兩步之外，聽聞他誠實一句打不過後展露難得的淺笑。",
+      "prompt": "Moonlit pine forest clearing atop a misty mountain, silver dew glistening on pine needles. Standing two paces apart, tall Gu Yuan with black hair in white-jade hairpin and moon-white Hanfu robes traces a gentle arc with a dry pine twig, illustrating water-fire harmony. Opposite him, graceful beauty Liu Qingxu in moon-white cloud-patterned Hanfu robes and green-jade hairpin lowers her emerald-blue Qiushui lotus sword, her clear eyes warming with a rare gentle smile"
+    },
+    {
+      "id": "01-004-05",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　肅清門戶，指點既濟",
+      "section_index": 5,
+      "section_heading": "五、一枝枯木，萬化玄機",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "深夜繁星與松影交錯間，柳清虛終於斬出完美的水火既濟一劍，細密如春雨的碧藍水靈劍芒引路，半息後熾暖純陽金光隨之貫出；顧淵手中枯枝被劍意震出裂紋，飄落的松葉在兩人之間旋舞。",
+      "prompt": "Dynamic moonlit sparring in a pine clearing beneath a brilliant starry sky. Graceful Liu Qingxu in flowing moon-white cloud-patterned Hanfu robes and green-jade hairpin thrusts her emerald-blue Qiushui sword, unleashing translucent cyan rain-like water radiance trailed closely by a blazing golden pure-yang beam. Tall Gu Yuan in fluttering moon-white Hanfu robes and white-jade hairpin calmly parries using a dry pine twig that fractures, scattering drifting pine needles between them in swirling mist"
+    },
+    {
+      "id": "01-004-06",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　肅清門戶，指點既濟",
+      "section_index": 6,
+      "section_heading": "六、拂曉急報，王氏壓境",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "天色未明的拂曉晨霧籠罩青雲峰迴廊，接獲王氏封山急報的柳清虛腰佩秋水劍、衣袂翻飛地步入迷霧下山迎敵；走廊盡頭，顧淵一襲月白長袍負手而立，靜望她孤決遠去的背影。",
+      "prompt": "Pre-dawn pale mist shrouds a mountainside Daoist temple stone corridor, dew glistening on wet pines. Striding firmly down mountain steps without looking back, graceful Liu Qingxu in moon-white cloud-patterned Hanfu robes, green-jade hairpin, and emerald-blue Qiushui sword at her waist fades into swirling morning fog. At the corridor end, tall handsome Gu Yuan with black hair tied by white-jade hairpin in moon-white Hanfu robes stands with hands behind his back, gazing quietly after her"
+    },
+    {
+      "id": "01-005-01",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　斬使立威，謀定七日",
+      "section_index": 1,
+      "section_heading": "一、斷路之戰，半步金丹顯鋒芒",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "晨霧瀰漫的青雲山道旁，柳清虛身穿月白道袍拔出秋水劍，揮出蘊含水火既濟之意的劍氣，將王家執事李三身旁巨石削去一角。半步金丹靈壓如山傾落，令王氏死士踉蹌退卻，冷冽山霧與耀眼劍光交織出強烈的震懾氣勢。",
+      "prompt": "Misty pine-lined mountain road at dawn beside wooden herb carts. Graceful cold-elegance Chinese Xianxia sect-master beauty Liu Qingxu, snow-fair skin, clear autumn-water eyes, black hair pinned with green-jade Daoist hairpin, wearing moon-white cloud-patterned Daoist Hanfu robes, sweeps her emerald-blue Qiushui lotus spirit sword. A radiant cyan-gold sword arc cleanly slices one edge off a massive boulder with a glowing mirror-smooth cut beside a stunned burly cultivator, while dark-armored guards stagger under golden spiritual pressure"
+    },
+    {
+      "id": "01-005-02",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　斬使立威，謀定七日",
+      "section_index": 2,
+      "section_heading": "二、消息傳回，王氏暗謀",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "陰沉肅殺的王家宅邸大廳內，少主王騰因消息受挫而怒摔茶盞，雙目通紅地立於碎瓷與玉牌殘片之間；主位上的三長老王海神色冷靜老辣，指尖在漆木桌面輕劃弧線，於幽暗光影中暗謀以鎖靈烈陽陣與七日壓境之計圍困青雲觀。",
+      "prompt": "Dimly lit grand clan hall of dark carved timber and stone pillars. Furious young nobleman Wang Teng in ornate crimson-gold Hanfu robes glares with bloodshot eyes beside shattered porcelain teacup fragments and a crushed jade token on the floor. Seated calmly in the high main seat, calculating elder Wang Hai in dark-slate robes rests beside a jade cup and thin jade slip, his fingertip slowly tracing an ominous arc across the dark-wood table beneath heavy shafts of cool light"
+    },
+    {
+      "id": "01-005-03",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　斬使立威，謀定七日",
+      "section_index": 3,
+      "section_heading": "三、散修相助，人心不散",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "傍晚金色餘暉灑落青雲觀廊下，台階旁擺著散修們贈予的靈石、丹藥與靈草。顧淵倚柱與柳清虛並肩而立，在鬱鬱蔥蔥的松柏盆景旁靜望遠處沿霧色山階下山的散修背影，暖光與暮靄勾勒出山門人心凝聚的溫度。",
+      "prompt": "Warm golden dusk at Qingyun Temple, ancient mountainside Daoist temple atop misty Nine-Flower Peaks with stone archway and pines. Under wooden eaves beside a lush pine bonsai and gift bundles of herbs and spirit stones on stone steps, tall handsome scholar-cultivator Gu Yuan, fair jade skin, calm deep starry dark eyes, ink-black hair with white-jade hairpin, in flowing moon-white wide-sleeved Hanfu robes stands by a pillar beside graceful Liu Qingxu in moon-white Daoist robes with green-jade hairpin, watching rogue cultivators descend misty stairs"
+    },
+    {
+      "id": "01-005-04",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　斬使立威，謀定七日",
+      "section_index": 4,
+      "section_heading": "四、破妄觀陣，暗布反制",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "深夜主峰之巔靈霧薄繞，顧淵雙眸隱現淡金色混沌符文，以萬化破妄真視俯瞰整座護山大陣的金色靈紋脈絡，洞悉西側裂損陣旗與後山地脈深處蔓延的暗煞，並悄然於地脈節點刻下逆流陣紋預作反制。",
+      "prompt": "Deep dark night atop Qingyun Mountain's misty main peak. Tall handsome scholar-cultivator Gu Yuan, fair jade skin, calm deep starry dark eyes shimmering with subtle golden chaos runes, ink-black hair with white-jade hairpin, wearing flowing moon-white wide-sleeved Hanfu robes, stands poised beside an earth-vein node. Revealed across the dark peaks, a luminous golden-cyan formation web exposes cracked western banners and spiderweb-thin dark miasma tendrils seeping underground as he subtly inscribes a fine golden reverse-flow rune into the node"
+    },
+    {
+      "id": "01-005-05",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　斬使立威，謀定七日",
+      "section_index": 5,
+      "section_heading": "五、七日之約，王氏壓境",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "第七日清晨，青雲觀山門與護山大陣光幕在秋日晨光中驟然亮起。柳清虛獨自持秋水劍靜立山門玉階前，從容迎向山道盡頭身披刺目赤炎寶甲的王騰、神色淡然的王海及兩列逼近的五十名王氏精銳，道旁更暗插著微光閃動的鎖靈烈陽陣旗。",
+      "prompt": "Autumn dawn at Qingyun Temple atop misty Nine-Flower Peaks, stone archway, pines, jade courtyard, and a shimmering translucent barrier dome. Standing alone before the gate, graceful cold-elegance beauty Liu Qingxu, snow-fair skin, clear autumn-water eyes, green-jade hairpin, wearing moon-white cloud-patterned Daoist Hanfu robes, holds her emerald-blue Qiushui lotus spirit sword. Advancing up the mountain road, arrogant Wang Teng in blinding crimson-gold armor leads calm elder Wang Hai and fifty elite cultivators in twin ranks while crimson array banners glow beside the path"
+    },
+    {
+      "id": "01-006-01",
+      "chapter": 6,
+      "chapter_file": "chap006.md",
+      "chapter_title": "第六章　十招破煞，一劍梟首",
+      "section_index": 1,
+      "section_heading": "一、王家壓境，舊仇當面",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "廣角構圖呈現青雲觀演武場青石廣場的對峙時刻，山風獵獵吹動兩側旗幡，冷霧籠罩山巔。身著月白雲紋道袍、神色沉靜的柳清虛立於場中手按秋水劍柄，與傲慢冷笑的王騰及暗捏陣符的王海對峙，而顧淵則倚在偏殿廊柱下從容觀戰，光影冷冽分明。",
+      "prompt": "Wide standoff on a bluestone temple plaza atop misty peaks, banners whipping in wind. At center, Liu Qingxu, cold-elegance Chinese Xianxia beauty with snow-fair skin, clear autumn-water eyes, black hair pinned with green-jade hairpin, moon-white cloud-patterned Daoist Hanfu robes, holds her emerald-blue Qiushui lotus sword. Opposite, arrogant Wang Teng sneers before clan elites and elder Wang Hai hiding a talisman. Under side-hall eaves, tall Gu Yuan leans against a pillar in moon-white Hanfu, white-jade hairpin, calm starry eyes watching"
+    },
+    {
+      "id": "01-006-02",
+      "chapter": 6,
+      "chapter_file": "chap006.md",
+      "chapter_title": "第六章　十招破煞，一劍梟首",
+      "section_index": 2,
+      "section_heading": "二、赤煞炎輪，十招之戰",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "焦灼熱浪扭曲演武場空氣，畫面定格柳清虛於十招交鋒中水火既濟破輪的一瞬。她身姿靈動前躍，翠藍秋水劍迸發陰寒水霧與純陽金芒交織的劍氣，將撲來的赤炎火蟒斬散成漫天火星，並震裂懸空的赤煞炎輪，迫使身披裂痕寶甲的王騰狼狽倒退。",
+      "prompt": "Dynamic Xianxia battle on a scorched bluestone plaza with heat-warped air and singed banners. Lunging gracefully, Liu Qingxu, Chinese Xianxia beauty with snow-fair skin, sharp autumn-water eyes, green-jade hairpin in black hair, billowing moon-white cloud-patterned Hanfu robes, thrusts her emerald-blue Qiushui lotus sword wreathed in cyan water mist and golden pure-yang sword qi. Her blade shatters a roaring flame python into sparks and dims a hovering millstone-sized crimson-gold fiery wheel, staggering young Wang Teng in cracked flame armor"
+    },
+    {
+      "id": "01-006-03",
+      "chapter": 6,
+      "chapter_file": "chap006.md",
+      "chapter_title": "第六章　十招破煞，一劍梟首",
+      "section_index": 3,
+      "section_heading": "三、金丹震怒，飛劍索命",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "緊湊的生死懸念構圖中，廣場後方暴怒的金丹長老王海釋放如山威壓，赤紅靈浪震退眾人，本命赤焰斬神劍化作熾烈弧光自死角疾射而至。前景的柳清虛受威壓掣肘僅能遲滯半息急轉回劍格擋，遠處偏殿廊下顧淵依舊月白負手靜觀，氣氛緊繃至極。",
+      "prompt": "Dramatic cliffhanger on a bluestone plaza under crushing aura. Foreground: Liu Qingxu, snow-fair beauty with alert autumn-water eyes, black hair in a green-jade hairpin, moon-white cloud-patterned Hanfu, twists urgently raising her emerald-blue Qiushui lotus sword, slowed by heavy air. Streaking along a blazing curved arc from behind, a crimson-gold fiery flying sword rockets toward her back. Across the plaza, furious elder Wang Hai unleashes Core Formation shockwaves staggering guards, while Gu Yuan watches calmly in moon-white Hanfu under side-hall eaves"
+    },
+    {
+      "id": "01-007-01",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　老怪受挫，師尊託付",
+      "section_index": 1,
+      "section_heading": "一、飛劍索命，陣法反噬",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "本圖採取廣角構圖，前景呈現赤焰斬神劍在距離柳清虛後心僅一尺處，遭裂石間湧出的青金護山陣紋反噬而火焰滯澀；後方偏殿廊下陰影中，一襲月白漢服的顧淵負手而立，微垂星眸暗中引動陣眼，在冷冽山霧與劍火輝映間展現靜制全局的從容。",
+      "prompt": "Wide Xianxia battle scene in a misty mountain Daoist temple courtyard. A blazing crimson-gold flying sword hovers one foot behind Liu Qingxu, a graceful sect-master beauty in worn moon-white Daoist robes with a green-jade hairpin, its fiery light sputtering against cyan-gold array runes erupting from cracked bluestones. Beyond on a shadowy side veranda, Gu Yuan, a tall young cultivator in flowing moon-white Hanfu robes and white-jade hairpin, stands poised with hands behind his back, lowering his deep starry eyes"
+    },
+    {
+      "id": "01-007-02",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　老怪受挫，師尊託付",
+      "section_index": 2,
+      "section_heading": "二、三息之機，斷其手指",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "緊扣近身反擊的決斷瞬間，肩頭留下焦痕的柳清虛借勢搶攻，以秋水劍斬出淩厲青藍劍芒，精準斬斷金丹老怪王海持劍右手的三根手指；火花與血珠迸濺，王海面色慘白踉蹌退步，靈光驟減的赤金飛劍在側旁搖晃明滅，充滿張力。",
+      "prompt": "Dynamic Xianxia combat on a stone temple courtyard. Liu Qingxu, a graceful sect-master beauty in moon-white Daoist robes with a scorched shoulder and green-jade hairpin, lunges forward wielding her glowing emerald-blue Qiushui spirit sword. A sweeping cyan sword-light arc strikes a crimson-robed elder's right hand, severing three fingers amid sparks and blood droplets as he staggers back pale with shock, his crimson-gold flying sword flickering dimly beside him"
+    },
+    {
+      "id": "01-007-03",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　老怪受挫，師尊託付",
+      "section_index": 3,
+      "section_heading": "三、山門得守，師徒重逢",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "戰後青雲觀演武場霧氣漸散，山門石坊與蒼松依舊屹立，遠處弟子們正清理遺留的陣旗與碎石。前景中，道袍肩頭帶著焦痕、秋水劍歸鞘的柳清虛立於裂石間，與三步外神色沉靜的顧淵在天光微露中對視，無聲傳遞守住山門後的謝意與默契。",
+      "prompt": "Atmospheric Xianxia post-battle scene in Qingyun Temple's misty mountainside courtyard, an ancient stone archway and pine peaks rising behind. Amid cracked bluestones and faint battle smoke, Liu Qingxu, a graceful beauty in torn moon-white Daoist robes with a scorched shoulder, green-jade hairpin, and sheathed emerald-blue sword, looks gratefully at Gu Yuan. Standing three paces away, the tall young cultivator in pristine moon-white wide-sleeved Hanfu robes and white-jade hairpin meets her gaze calmly as distant disciples clear fallen banners"
+    },
+    {
+      "id": "01-007-04",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　老怪受挫，師尊託付",
+      "section_index": 4,
+      "section_heading": "四、祖印交付，觀主託付",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "後山密閣內光影溫潤沉靜，昏迷九日甦醒的沈玄清身著月白太極道袍虛弱倚於白玉榻上，雙眸清澈溫柔。柳清虛跪在榻前雙手捧起古樸沉玉雕刻的青雲觀祖印，師尊輕覆其手背鄭重託付，並將深意目光投向門檻旁靜立的顧淵，氛圍莊重而深遠。",
+      "prompt": "Serene Xianxia interior inside a wooden mountain secret pavilion. On a white jade bed draped in pale silk, Shen Xuanqing, a regal mature immortal beauty with alabaster skin, flowing black hair, and moon-white Taiji Daoist robes, rests weakly yet clearly awake. Kneeling beside her, Liu Qingxu, wearing worn moon-white robes and a green-jade hairpin, holds an ancient carved jade ancestral seal as Shen Xuanqing gently covers her hand. Near the threshold, Gu Yuan stands respectfully in moon-white Hanfu robes meeting her entrusting gaze"
+    },
+    {
+      "id": "01-007-05",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　老怪受挫，師尊託付",
+      "section_index": 5,
+      "section_heading": "五、黑霜再現，傷勢反噬",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "採直幅近景聚焦突如其來的傷勢反噬，昏暗密閣中，玉榻上的沈玄清面頰、頸側與手背驟然蔓延蛛網般的紫黑霜紋，唇邊溢出的黑色寒血如殘梅落在白錦上；柳清虛緊握師尊手腕強渡純陽真氣卻遭寒煞反吞，身後的顧淵神色沉凝俯瞰，察覺其元嬰深處古老印記的共鳴。",
+      "prompt": "Dramatic Xianxia crisis inside the dim secret pavilion. On a white jade bed, regal immortal beauty Shen Xuanqing in moon-white Taiji Daoist robes turns deathly pale as spiderweb purple-black frost cracks spread across her cheek, neck, and hand, dark icy blood staining white silk like a black plum blossom. Liu Qingxu, wearing a green-jade hairpin, clutches her wrist channeling warm golden pure-yang qi swallowed by swirling black frost miasma, while Gu Yuan in moon-white Hanfu gazes intently down from behind"
+    },
+    {
+      "id": "01-007-06",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　老怪受挫，師尊託付",
+      "section_index": 6,
+      "section_heading": "六、師徒求救，新的危局",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "昏沉密閣與門外清冷月夜形成對比：白玉榻旁，掌心緊握冷玉祖印的柳清虛挺直跪地，壓抑著無力與焦急抬首向顧淵求救；門檻邊，顧淵身著月白漢服半側身面向月光照亮的山道，遠眺夜霧深處被封禁纏繞的後山禁地，預示與大劫相關的新危局正等待揭曉。",
+      "prompt": "Moody nocturnal Xianxia scene inside the secret pavilion opening onto a moonlit mountain path. Kneeling upright beside the white jade bed where frosted Shen Xuanqing lies unconscious, Liu Qingxu, wearing a green-jade hairpin and worn moon-white Daoist robes, clutches the jade ancestral seal while gazing up in quiet desperation. At the threshold, Gu Yuan in flowing moon-white Hanfu pauses half-turned toward cool moonlight, facing ominous sealed dark peaks of the forbidden back mountain shrouded in night mist"
+    },
+    {
+      "id": "01-008-01",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　探鼎明因，生死抉擇",
+      "section_index": 1,
+      "section_heading": "一、後山探鼎，大劫之痕",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "深夜顧淵獨入青雲觀後山千丈地底熔洞，於佈滿黑寒冥霜的鐘乳石窟中央，以「萬化破妄真視」金芒法眼洞悉鎮靈九華鼎底座裂縫中的九幽濁魔煞與遠古大劫殘印。構圖採廣角對比，突出上古巨鼎蒼涼威壓與顧淵深沉從容的氣韻。",
+      "prompt": "Inside a frost-rimmed subterranean cavern, jagged stalactites loom over a towering ancient bronze tripod cauldron carved with nine dragons and shattered golden conduits. Standing before it, tall handsome young Chinese Xianxia scholar-cultivator Gu Yuan wears flowing moon-white and cyan wide-sleeved Hanfu robes, fair jade skin, ink-black hair tied with a white jade hairpin. Subtle golden chaos runes glow inside his calm starry eyes as his fingertip seals dark miasma tendrils and ancient calamity light leaking from the tripod's cracked base"
+    },
+    {
+      "id": "01-008-02",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　探鼎明因，生死抉擇",
+      "section_index": 2,
+      "section_heading": "二、黑霜攻心，命懸一線",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "後山密閣內寒霜徹骨、暖玉地磚龜裂，玉榻上的沈玄清面色慘白、道袍染血，猙獰黑霜煞紋自心脈攀上玉頸與雪頰。旁側林芷萱痛哭失聲，八品靈丹在黑煞寒煙中凍碎成灰；手持銅盆的柳清虛淚眼回望，定格顧淵跨入閣門時的生死危機。",
+      "prompt": "Inside a frost-crusted chamber with cracked jade flooring, regal mature immortal beauty Shen Xuanqing lies on a jade bed, flowing black hair, moon-white Taiji cloud-patterned robes bloodstained as ominous dark purple-black frost miasma creeps across her pale neck and cheek. Beside her, a weeping disciple watches an elixir shatter into black ice dust, while tearful Liu Qingxu, black hair pinned with a green-jade hairpin in moon-white Daoist robes, turns toward calm Gu Yuan entering the frosty doorway"
+    },
+    {
+      "id": "01-008-03",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　探鼎明因，生死抉擇",
+      "section_index": 3,
+      "section_heading": "三、柳清虛叩首，生死之託",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "寒意逼人的密閣石地之上，新任觀主柳清虛青絲如瀑散落、月白道袍鋪地，淚眼含悲地向顧淵叩首祈求拯救恩師。顧淵神態沉靜從容，俯身伸出溫熱手掌穩穩托住她微顫的手肘，以柔和暖金氣息襯托兩人於絕境中的生死相託。",
+      "prompt": "Inside a frosted stone chamber, graceful beauty Liu Qingxu kneels prostrate on icy dark stone, snow-fair skin, cascading black hair with a green-jade Daoist hairpin, moon-white cloud-patterned Daoist Hanfu robes flowing around her, tearful autumn-water eyes raised in pleading. Standing above her, tall handsome young Chinese Xianxia scholar-cultivator Gu Yuan wears flowing moon-white and cyan wide-sleeved Hanfu robes, white jade hairpin, calm starry dark eyes, gently lifting her trembling elbow with a warm hand amidst icy gloom"
+    },
+    {
+      "id": "01-008-04",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　探鼎明因，生死抉擇",
+      "section_index": 4,
+      "section_heading": "四、神識傳音，仙尊的抉擇",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "沈玄清識海深處化作狂風怒號的幽冥黑海，孤零冰蓮之上，她晶瑩卻佈滿裂紋、胸嵌殘印的元嬰靈體昂然微笑，盡顯仙尊傲骨。九天之上金霞破雲，顧淵負手立於虛空，身後顯化出橫跨星河的九層萬界風月樓巍峨虛影，氣勢磅礴。",
+      "prompt": "Inside a tempestuous dark miasma sea mindscape, a luminous spirit avatar of regal mature immortal beauty Shen Xuanqing stands atop a solitary ice lotus, translucent alabaster form bearing dark cracks, glowing chest rune, flowing black hair, moon-white Taiji cloud-patterned Daoist robes, fearless proud smile. Above, golden radiance parts storm clouds around Gu Yuan hovering in flowing moon-white and cyan wide-sleeved Hanfu robes, calm starry eyes, backed by a colossal starry cracked nine-story black-jade pagoda-palace with faded seal runes"
+    },
+    {
+      "id": "01-008-05",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　探鼎明因，生死抉擇",
+      "section_index": 5,
+      "section_heading": "五、布陣封閣，命運之門",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "萬年斷龍石大門轟然閉鎖，密閣四壁層層防禦與隔音禁制亮起，角落寒玉冰燈搖曳著幽藍微光。玉榻上黑霜再度湧動，沈玄清冷豔蒼白的臉頰泛起一抹坦然嫣紅，長睫輕顫望向榻前抬袖拂風的顧淵，預示水火既濟之局即將啟幕。",
+      "prompt": "Inside a sealed stone chamber, massive stone doors lock shut behind glowing barrier runes on frosted walls under a pale-blue cold-jade ice lamp. On the jade bed, regal mature immortal beauty Shen Xuanqing wears moon-white Taiji cloud-patterned Daoist robes, Taiji silk sash, flowing black hair, alabaster skin touched by dark purple-black frost miasma and a faint crimson blush, gazing resolutely up. Beside her stands Gu Yuan in flowing moon-white and cyan wide-sleeved Hanfu robes, calm starry eyes, raising a sweeping sleeve"
+    },
+    {
+      "id": "01-009-01",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　寒玉解霜，水火既濟",
+      "section_index": 1,
+      "section_heading": "一、羅裳輕褪，寒玉生溫",
+      "category": "雙修情節／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "密閉石室幽藍寒玉燈微光搖曳，沈玄清月白道袍輕褪肩頭、雪白冰蠶絲內襯輕覆，雪頸隱現暗紫寒霜魔煞；顧淵盤坐榻側，雙掌貼其後心傾注璀璨金色混沌純陽真元。",
+      "prompt": "Inside a sealed stone chamber lit by a blue cold-jade lamp and drifting icy mist, mature beauty Shen Xuanqing reclines on a white-jade bed, dark purple frost veins tracing her alabaster neck, loosened moon-white Daoist outer robe slipping gracefully off her shoulders over a flowing white silk inner gown. Tall young cultivator Gu Yuan, ink-black hair pinned with white jade, wears celadon Hanfu robes and sits beside her, palms pressed to her back, pouring radiant golden pure-yang qi into her meridians"
+    },
+    {
+      "id": "01-009-02",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　寒玉解霜，水火既濟",
+      "section_index": 2,
+      "section_heading": "二、神魂相引，坦誠相見",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "魔煞反撲之際，沈玄清果斷轉身環抱顧淵頸項，羞紅含淚的臉頰輕靠其青衫肩頭；柔紗帷幔後水霧與純陽金光流轉交織，兩人深情對望、氣息漸融。",
+      "prompt": "Intimate portrait behind translucent sheer white silk curtains bathed in warm golden glow and cool mist. Mature beauty Shen Xuanqing, draped in flowing white silk robes slipping gently off one porcelain shoulder, wraps her slender arms around Gu Yuan's neck, resting her flushed, tear-glistening cheek against his celadon Hanfu shoulder. Tall handsome cultivator Gu Yuan steadies her waist with starry dark eyes, their gazes meeting through trembling eyelashes as swirling ribbons of golden pure-yang light and cyan water mist entwine around them"
+    },
+    {
+      "id": "01-009-03",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　寒玉解霜，水火既濟",
+      "section_index": 3,
+      "section_heading": "三、水火既濟，煞消印融",
+      "category": "場景／雙修情節",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "密閣虛空異象橫生，巨大金黑陰陽太極神圖於白玉榻與霧紗上方旋轉，純陽金焰與極陰水霧水火既濟、化煞為雨；九層萬界樓虛影降下光柱，以九葉金蓮神紋鎮封暗金劫印。",
+      "prompt": "Mystical scene inside the mist-filled secret chamber: above two graceful silhouettes veiled in flowing silk drapery behind translucent white curtains on a white-jade bed, a colossal luminous black-and-gold Yin-Yang Taiji mandala rotates slowly in midair. Blazing golden pure-yang flames harmonize with cyan water mist, purifying dark frost wisps into shimmering sparks and spiritual rain. Above, a majestic phantom of the nine-story black-jade pagoda-palace projects a golden chaos pillar, stamping a glowing nine-petaled golden lotus seal onto a dark-gold bud sigil"
+    },
+    {
+      "id": "01-009-04",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　寒玉解霜，水火既濟",
+      "section_index": 4,
+      "section_heading": "四、本源反哺，神威暴漲",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "靈素"
+      ],
+      "zh_summary": "雙修本源反哺天地，萬界風月樓於混沌星空中再現神威，大道金霞升騰並點亮宏偉黑玉古樓第二層的璀璨神紋；白衣樓靈靈素欣喜浮現大殿，見證二層秘閣權限初啟。",
+      "prompt": "Vast starry chaos void panorama showing the colossal nine-story black-jade Myriad Realms Pavilion awakening: golden Dao-clouds surge across the white-jade grand hall as the entire second tier of the ancient pagoda-palace blazes with luminous celestial runes. In the foreground amid swirling golden stardust and glowing star-arrays, ethereal translucent spirit maiden Ling Su with snow-fair skin and waist-length black hair floats joyously in a wide-sleeved celestial white feather-silk Hanfu dress, looking in delight at the awakening divine hall"
+    },
+    {
+      "id": "01-009-05",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　寒玉解霜，水火既濟",
+      "section_index": 5,
+      "section_heading": "五、仙尊風骨，默契初成",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "密閣靈霧如細碎星光垂落，魔煞盡消的沈玄清重著月白太極雲紋道袍坐於玉榻，盡顯仙尊從容風骨與溫婉笑意；青衫玉帶的顧淵自然伸手為她將額前青絲挽至耳後，道侶默契初成。",
+      "prompt": "Serene portrait inside the tranquil chamber lit by a blue cold-jade lamp as spiritual mist drifts down like starlight. Healed mature immortal beauty Shen Xuanqing sits on a white-jade bed in pristine moon-white Taiji cloud-patterned Daoist robes with a Taiji silk sash, alabaster skin glowing warmly, wearing a poised knowing smile. Standing beside her in celadon Hanfu robes and white-jade belt, tall handsome Gu Yuan, ink-black hair pinned with white jade, gently tucks a stray lock behind her ear"
+    },
+    {
+      "id": "01-010-01",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　仙尊歸位，師徒同心",
+      "section_index": 1,
+      "section_heading": "一、石門大開，仙光耀世",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "萬年斷龍石門轟然滑開，紫金色純陽仙光沖霄照亮青雲九峰，枯木生芽、靈泉湧現。病癒重生的沈玄清一襲月白金絲道袍，與負手而立的青衫顧淵並肩踏出紫霞靈霧，氣韻超然。",
+      "prompt": "A colossal stone gate slides open in misty cliffs, unleashing a towering pillar of violet-gold light skyward. Springs gush from rock veins as pines sprout green buds and purple spirit mushrooms bloom. Emerging side by side through swirling violet mist are Shen Xuanqing, a regal mature immortal beauty with alabaster skin, serene phoenix eyes, white-jade pinned black hair, and moon-white gold-threaded Taiji Daoist robes, alongside tall composed Gu Yuan, fair skin, starry dark eyes, black hair tied with white jade, in cyan wide-sleeved Hanfu robes"
+    },
+    {
+      "id": "01-010-02",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　仙尊歸位，師徒同心",
+      "section_index": 2,
+      "section_heading": "二、全觀叩拜，仙尊之威",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "密閣石階前靈風輕拂，玉階上的沈玄清揮袖托起眾人，身旁青衫顧淵從容淡定。階下斷臂的陸遠單膝叩首、林芷萱落鋤泣喜，眾弟子齊跪山門；前方的柳清虛則雙頰微緋，撩袍行禮，眼神滿是欣喜與敬意。",
+      "prompt": "On a misty stone stairway of Qingyun Temple, Shen Xuanqing in moon-white Taiji Daoist robes stands atop the terrace beside cyan-robed Gu Yuan, sweeping one wide sleeve to lift the crowd with luminous wind. Across the steps, dozens of Daoist disciples kneel in awe, including a one-armed youth and a weeping maiden by a dropped herb hoe. In the foreground, graceful Liu Qingxu in moon-white cloud-patterned Daoist robes and green-jade hairpin lifts her hem to bow deeply, clear autumn-water eyes upturned, snow-fair cheeks softly blushing"
+    },
+    {
+      "id": "01-010-03",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　仙尊歸位，師徒同心",
+      "section_index": 3,
+      "section_heading": "三、師徒密會，恩威如初",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "檀香嫋嫋的偏殿靜室內暖光柔靜，沈玄清坐於蒲團輕撫伏在膝頭的愛徒柳清虛，師徒溫情交心，柳清虛耳根泛紅帶著幸福淚光。沈玄清眼波微動望向窗外迴廊，映出青衫顧淵負手觀雲的挺拔身影。",
+      "prompt": "Quiet Daoist study with warm light and curling sandalwood incense. Seated on woven cushions, regal mature immortal beauty Shen Xuanqing in moon-white Taiji Daoist robes and white-jade hairpin tenderly strokes the hair of adult beauty Liu Qingxu while gazing warmly toward the window. Resting shyly against her master's knee, Liu Qingxu wears moon-white cloud-patterned Daoist robes and a green-jade hairpin, her cheeks deeply flushed with happy tears. Beyond the lattice window, tall cyan-robed Gu Yuan stands on the veranda, hands behind his back, watching mountain clouds"
+    },
+    {
+      "id": "01-010-04",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　仙尊歸位，師徒同心",
+      "section_index": 4,
+      "section_heading": "四、太上客卿，號令青雲",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "演武場上空，沈玄清腳踏雪白冰晶蓮花向玉階上的青衫顧淵行最高稽首禮，冊封其為太上客卿尊主，顧淵拂袖承禮、威服全觀弟子。然而遠方山門外天色驟黑，十二桿百丈白骨魔幡伴隨滾滾墨雲悍然插落山脈。",
+      "prompt": "Martial plaza of misty Qingyun Temple. Hovering on a luminous snow-white ice-crystal lotus, Shen Xuanqing in moon-white Taiji Daoist robes bows solemnly toward Gu Yuan on the upper white-jade terrace. Tall, cyan-robed, with jade-pinned black hair and starry dark eyes, Gu Yuan lightly sweeps one sleeve as spiritual ripples lift dozens of kneeling disciples below. Beyond the distant stone archway and pines, ink-black clouds surge as twelve colossal white-bone demonic banners pierce the mountain ridges"
+    },
+    {
+      "id": "01-011-01",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　老祖親臨，奪魂死局",
+      "section_index": 1,
+      "section_heading": "一、白骨遮天，十二絕煞",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "青雲九峰上空黑雲壓境，十二桿百丈白骨「天絕鎖靈幡」鑿入地脈，放出灰黑煞氣鎖鏈鎮壓搖搖欲墜的護山光幕；九條玄鐵惡蛟拉拽的白骨法座上，枯槁陰森的王氏老祖王元晦手撫奪魂鼎，居高臨下逼迫青雲觀。",
+      "prompt": "Twelve colossal pale-bone demonic banners etched with writhing blood-red runes pierce misty Nine-Flower Peaks around an ancient mountainside Daoist temple, stone archway, and jade courtyard. Gray-black miasma chains cascade from pitch-black storm clouds, crushing a trembling blue protective dome. High atop a skull-inlaid black-bone throne dragged by nine dark-iron flood-dragons, a skeletal corpse-spotted elder in dark robes clutches a black ghost-carved cauldron with manic greedy eyes, flanked by a pale retainer missing three fingers"
+    },
+    {
+      "id": "01-011-02",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　老祖親臨，奪魂死局",
+      "section_index": 2,
+      "section_heading": "二、千寶急信，商海暗流",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "慕容玥"
+      ],
+      "zh_summary": "青雲觀偏殿迴廊內茶煙嫋嫋，青衫顧淵坐於石桌旁從容烹茶，握著秋水劍的柳清虛侍立一側；一隻染血殘破的紫玉傳音靈鶴破陣墜落，化作光幕映出緋紅織金長裙絕色商女慕容玥泣血求助的決絕身影。",
+      "prompt": "Inside a misty temple veranda, a composed young Chinese Xianxia scholar with jade skin, starry dark eyes, ink-black hair in a white-jade hairpin, and pale-cyan wide-sleeved Hanfu robes pours tea at a stone table. Beside him, a cold-elegance Daoist woman in moon-white cloud-patterned Hanfu robes and green-jade hairpin grips an emerald-blue lotus sword. A blood-stained purple-jade crane dissolves into a glowing projection of an alluring merchant beauty with peach-blossom cheeks, crimson gold-embroidered silk gown, and golden-jade step-shake hairpins"
+    },
+    {
+      "id": "01-011-03",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　老祖親臨，奪魂死局",
+      "section_index": 3,
+      "section_heading": "三、商女抉擇，因果暗伏",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "顧淵洞悉慕容玥以殘玉賭局背後的深遠因果後，修為圓滿出關的沈玄清一襲月白金絲仙袍自迴廊款步而出，玉手輕撫「寒玉霜華」劍柄，冷豔鳳眸望向山門外黑雲，殺意凜然。",
+      "prompt": "A regal mature Chinese Xianxia immortal beauty with alabaster jade skin and flowing ink-black hair steps gracefully from a shadowed temple corridor. Clad in moon-white gold-embroidered Taiji cloud-patterned wide-sleeved Daoist Hanfu robes with a Taiji silk sash, her jade hand rests lightly on the icy hilt of a cold-jade flying sword. Her phoenix eyes shimmer with freezing killing intent as she gazes past misty eaves toward ominous black clouds outside the gate"
+    },
+    {
+      "id": "01-011-04",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　老祖親臨，奪魂死局",
+      "section_index": 4,
+      "section_heading": "四、請君入甕，殺局已定",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛"
+      ],
+      "zh_summary": "顧淵負手立於迴廊邊緣，深邃黑眸中微現破妄真視的淡金混沌符文，目光穿透稀薄護山光幕直視陣外王元晦懷中奪魂鼎，隨即從容下令柳清虛敞開東側生門請君入甕。",
+      "prompt": "Standing with hands clasped behind his back at a temple veranda edge, a tall handsome young Chinese Xianxia scholar-cultivator with fair jade skin, ink-black hair in a white-jade hairpin, and pale-cyan wide-sleeved Hanfu robes gazes outward with sovereign poise. Subtle golden chaos runes glow within his calm starry dark eyes, piercing a shimmering blue protective barrier toward a distant elder on a bone throne cradling a black cauldron. Behind him in shadow, two graceful white-robed Daoist beauties listen attentively"
+    },
+    {
+      "id": "01-011-05",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　老祖親臨，奪魂死局",
+      "section_index": 5,
+      "section_heading": "五、大陣開口，直撲黃泉",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "青雲護山大陣東側裂開數十丈豁口，雪白道袍的柳清虛持秋水劍凌空點破殺局後飄然退入山門；王元晦狂笑率數百黑光魔修直撲絕境，後方峭壁之巔顧淵青衫獵獵、沈玄清按劍靜待獵物入網。",
+      "prompt": "Across misty Nine-Flower Peaks, a pale-blue dome barrier parts like water into a vast breach. Above it, a Daoist beauty in snow-white Hanfu robes and green-jade hairpin angles an emerald-blue lotus sword. Below, hundreds of cultivators streaking as black demonic light behind a bone throne surge into the valley trap. High on a foreground cliff, a young scholar in billowing pale-cyan Hanfu robes clasps hands behind him beside a moon-white Taiji-robed immortal beauty touching her cold-jade sword hilt"
+    },
+    {
+      "id": "01-012-01",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　掌滅金丹，王氏覆滅",
+      "section_index": 1,
+      "section_heading": "一、直奔後山，狂喜若癲",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "幽暗寬闊的地底溶洞深處，面容枯槁的王元晦狂喜癲狂地懸空結印，驅動漆黑巨化的奪魂鼎懸於九龍纏繞的鎮靈九華鼎上方，十二道猩紅法印刺入鼎底裂縫引動翻湧魔煞，王海與王家眾修在其身後貪婪跪拜。",
+      "prompt": "Vast shadowy subterranean cavern lit by eerie black spirit-vein springs. At the center rests a colossal ancient bronze tripod cauldron carved with nine coiled dragons glowing faintly in nine colors as dark demonic miasma surges from a base crack. Floating above looms a giant pitch-black cauldron. An emaciated old Chinese cultivator in dark robes hovers before it, face twisted in ecstatic madness, casting twelve blood-crimson talisman seals into the crack while greedy followers kneel behind on jagged rocks, dramatic chiaroscuro with crimson sparks"
+    },
+    {
+      "id": "01-012-02",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　掌滅金丹，王氏覆滅",
+      "section_index": 2,
+      "section_heading": "二、殘念暴走，道基崩碎",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "鎮靈九華鼎上九條盤龍雙眸驟亮純金神光，狂暴的灰黑色遠古劫火化作惡龍逆衝而出，瞬間焚毀奪魂鼎並貫入王元晦丹田，震碎其金丹與道基；周遭王家客卿被氣浪震飛撞裂岩壁，溶洞內金芒與劫火交織毀滅。",
+      "prompt": "Cataclysmic explosion inside the ancient subterranean cavern as the bronze cauldron's nine dragon reliefs ignite with cold, piercing golden divine eyes. A ferocious dragon-shaped torrent of ash-black tribulation fire surges backward along shattering crimson seals, reducing the black artifact cauldron to glowing embers and striking the hovering elder's dantian. Spiderwebs of ash-black calamity flames and shattering golden core fragments erupt around the collapsing, rapidly withering dark-robed elder, while shockwaves hurl injured rival cultivators violently against cracked basalt walls amidst falling dust and blinding light"
+    },
+    {
+      "id": "01-012-03",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　掌滅金丹，王氏覆滅",
+      "section_index": 3,
+      "section_heading": "三、仙尊降世，一劍削峰",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "沈玄清"
+      ],
+      "zh_summary": "璀璨的冰藍色劍氣如銀河倒瀉，將百丈高的後山玄岩穹頂一劍平削露出蒼穹；在漫天碎石與冰晶迷霧中，徹底痊癒的沈玄清赤足踏著凌空綻放的百丈寒冰道蓮降臨，月白金絲道袍隨風飄舞，元嬰大圓滿威壓將下方逃竄的王海等人死死壓伏在地。",
+      "prompt": "Sweeping wide scene as a luminous ice-blue sword beam slices clean through the basalt mountain roof, exposing a churning dark sky above severed cliffs. Amid flying stone debris and shimmering ice mist, Shen Xuanqing, a regal mature immortal beauty with alabaster skin and flowing black hair, descends barefoot atop a colossal blooming frost Dao lotus. Clad in moon-white Taiji cloud-patterned wide-sleeved Daoist robes with a Taiji silk sash, her majestic Nascent Soul aura crushes terrified enemy elders flat onto the ruins below"
+    },
+    {
+      "id": "01-012-04",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　掌滅金丹，王氏覆滅",
+      "section_index": 4,
+      "section_heading": "四、一掌拍死，東華除名",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "顧淵一襲青衫負手從容立於沈玄清身側，後方柳清虛執秋水劍率青雲弟子封鎖四方；沈玄清鳳眸冷冽輕抬玉掌，天地靈氣驟聚成一隻貫徹天穹的千丈極陰寒玉巨掌，無數冰川道紋流轉其上，伴隨純白仙光與風雪轟然拍落，將王氏殘部徹底抹除。",
+      "prompt": "Monumental climax above shattered ruins. Shen Xuanqing in moon-white Taiji cloud-patterned Daoist robes raises one jade hand, tearing dark clouds with pure white immortal light. Condensing overhead, a colossal translucent frost-jade palm carved with glowing glacial runes slams downward onto the ruined valley amid blinding frost storms. Beside her floats Gu Yuan, tall handsome scholar-cultivator with calm starry dark eyes and azure-cyan Hanfu robes, standing poised with hands behind his back; behind them, Liu Qingxu holds her emerald lotus sword leading sect disciples"
+    },
+    {
+      "id": "01-012-05",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　掌滅金丹，王氏覆滅",
+      "section_index": 5,
+      "section_heading": "五、東華天變，戰果豐碩",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "冰掌深坑晶瑩如鏡，魔霧散盡天朗氣清，青雲弟子歡呼雀躍；沈玄清溫柔斂去清冷氣勢，雙手將王氏儲物戒與玄金指環奉至顧淵身前，顧淵只取指環並抽出黑色借據玉簡，負手遠眺東南天際繁華浩瀚的落霞仙城輪廓，眼中深邃莫測。",
+      "prompt": "Bright clearing skies shine over a vast crystal-smooth ice palm crater housing the intact ancient bronze cauldron, while jubilant Qingyun disciples cheer behind. In the foreground, Shen Xuanqing in moon-white Taiji cloud-patterned Daoist robes gently offers luminous storage rings to Gu Yuan. Clad in azure-cyan Hanfu robes with ink-black hair pinned by white jade, tall handsome Gu Yuan holds a dark-gold ring and black jade-slip contracts with starry dark eyes and a knowing smile, gazing toward a distant immortal city along the sunlit horizon"
+    },
+    {
+      "id": "01-013-01",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　東華震動，商女危局",
+      "section_index": 1,
+      "section_heading": "一、東華震動，萬宗來朝",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛",
+        "沈玄清"
+      ],
+      "zh_summary": "俯瞰霧靄繚繞的九華山青雲觀，山門牌坊與漢白玉庭院間萬宗使節俯首朝拜、呈獻靈藥晶石；玉階上柳清虛一襲素雅道袍從容主事，主殿內沈玄清端坐綻放元嬰後期冰華威壓，盡顯青雲崛起氣勢。",
+      "prompt": "Ancient mountainside Qingyun Temple atop misty Nine-Flower Peaks, with stone archway, pines, and white-jade courtyard under golden dawn clouds. Humbled sect elders kneel on the steps offering glowing spirit chests. On the terrace, graceful Liu Qingxu in moon-white cloud-patterned Daoist Hanfu robes, green-jade hairpin, and emerald-blue lotus sword receives envoys calmly. Within the open hall, regal Shen Xuanqing in moon-white Taiji robes with silk sash sits barefoot on white jade, flowing black hair, radiating icy cyan immortal pressure"
+    },
+    {
+      "id": "01-013-02",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　東華震動，商女危局",
+      "section_index": 2,
+      "section_heading": "二、落霞仙城，千寶危局",
+      "category": "建築／場景",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "暴風雨前的暮色壓境落霞仙城，坊市緊閉、街頭肅殺；城央九層雕樑畫棟的千寶商樓防禦金陣明滅震顫，門外擠滿討債修士，最前方西陵魔煞宗黑袍長老周身翻湧慘綠魔焰，殺氣逼人。",
+      "prompt": "Dramatic twilight view of tense Luoxia Immortal City beneath heavy storm clouds, shuttered market stalls flanking a vast stone plaza. Dominating the center rises the opulent nine-story Thousand Treasures Pavilion with curved gilded eaves, red-lacquered carved beams, and a shimmering golden defensive barrier trembling under impact. Before the ornate gates surges an angry crowd of armed creditors, fronted by sinister black-robed demonic elders wreathed in billowing toxic emerald-green devil flames and frigid dark killing aura"
+    },
+    {
+      "id": "01-013-03",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　東華震動，商女危局",
+      "section_index": 3,
+      "section_heading": "三、族老逼婚，商女受辱",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "慕容玥"
+      ],
+      "zh_summary": "千寶商樓頂層昏暗密閣內，慕容博與貪婪族老拍案逼婚；長桌盡頭的慕容玥身著深緋織金長裙、頭戴金玉步搖，丹鳳眼含淚卻冷冽決絕，捏碎玉符迸發璀璨金光震退護衛，破窗欲遁。",
+      "prompt": "Tense confrontation in a dimly lit secret chamber around a long black-jade table piled with ledgers. At the head stands alluring curvaceous noble beauty Murong Yue, peach-blossom cheeks, fierce upturned eyes, wearing a dark-crimson and deep-purple silk gown with dark-gold embroidery, elaborate bun with golden-jade swaying step-shake hairpins. Crushing a talisman, she erupts in dazzling golden protective light blasting back two lunging guards and a snarling grey-robed elder slamming the table, while wooden lattice windows shatter behind her"
+    },
+    {
+      "id": "01-013-04",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　東華震動，商女危局",
+      "section_index": 4,
+      "section_heading": "四、商女決斷，攜寶夜奔",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "慕容玥"
+      ],
+      "zh_summary": "地底玄金暗庫中，慕容玥開啟塵封黑木匣，緊握閃耀幽微道紋的漆黑殘月古玉，唇畔帶血卻美眸燃起孤注一擲的烈焰；腳下血影破界傳送陣赤光沖霄，身後重門正遭魔煞強者轟碎。",
+      "prompt": "Inside a dark underground obsidian-gold vault beside a dusty black wooden box on a stone pedestal, alluring curvaceous beauty Murong Yue stands atop a blinding crimson teleportation array. With peach-blossom cheeks, fierce upturned eyes, and vital blood at her pale lips, she wears a billowing dark-crimson and deep-purple silk gown with dark-gold embroidery and golden-jade step-shake hairpins, tightly clutching a glowing crescent-moon black ancient jade with Dao runes as dark demonic silhouettes splinter the vault door behind"
+    },
+    {
+      "id": "01-014-01",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　夜奔青雲，自請為押",
+      "section_index": 1,
+      "section_heading": "一、古林喋血，山腳救美",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "慕容玥"
+      ],
+      "zh_summary": "深夜青雲山腳狂風松林中，重傷吐血、緋紅織金長裙撕裂的慕容玥手握自焚符背靠斷松，面對三名籠罩慘綠魔煞的魔修與撲面鬼爪；九天垂落一道碧藍秋水劍罡，瞬間橫掃斬滅魔煞與追兵，展現危機時刻的絕境營救。",
+      "prompt": "Midnight ancient pine forest at Qingyun Mountain foot under howling wind. Injured alluring Chinese Xianxia noblewoman Murong Yue leans weakly against a shattered pine in mud, dark-crimson gold-embroidered silk gown torn, black hair disheveled, blood-smudged face resolute clutching a glowing talisman. Three sinister black-robed demonic cultivators shrouded in eerie pale-green miasma lunge with a giant spectral claw, cleanly severed mid-strike by a blinding emerald-blue Qiushui sword aura descending from the night sky like a falling galaxy"
+    },
+    {
+      "id": "01-014-02",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　夜奔青雲，自請為押",
+      "section_index": 2,
+      "section_heading": "二、初見尊主，震撼拜謁",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "慕容玥"
+      ],
+      "zh_summary": "皎潔霜冷月色照耀林間，身著月白道袍的柳清虛持秋水劍飄然落地，身後青衫玉簪、氣度深不可測的顧淵負手而立；慕容玥於松針泥濘中俯首叩拜，顧淵拂袖以溫暖純陽金風將其輕柔托起。",
+      "prompt": "Under frosty moonlight in a pine forest, cold-elegance Liu Qingxu in moon-white cloud-patterned Daoist Hanfu robes with green-jade hairpin lands gracefully holding her emerald-blue Qiushui lotus sword. Behind her stands tall handsome scholar-cultivator Gu Yuan, fair jade skin, deep starry eyes, ink-black hair with plain jade hairpin, simple flowing azure wide-sleeved Hanfu robes, composed sovereign poise. Kneeling in kowtow, battered Murong Yue in torn dark-crimson gold-embroidered gown trembles as warm golden pure-yang wind lifts her"
+    },
+    {
+      "id": "01-014-03",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　夜奔青雲，自請為押",
+      "section_index": 3,
+      "section_heading": "三、攜寶為質，自請為押",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "暖玉生煙的青雲觀偏殿內，換上一襲淡紫錦緞襦裙的慕容玥跪於青石玉階前，玉案上方懸浮著玄金血印密冊與嵌於沉香木盒中的星芒殘月古玉；主位上青衫顧淵端坐品茗，沈玄清與柳清虛分坐兩側冷然審視。",
+      "prompt": "Inside warm incense-filled Qingyun Temple side hall, cleansed noble merchant beauty Murong Yue, pale with glistening upturned eyes, kneels before stone steps in a pale-purple silk Hanfu gown. Above the jade table float two treasures: a heavy dark-gold-woven ledger stamped with crimson seals, and a carved agarwood box holding a pitch-black crescent-moon ancient jade swirling with starlight and chaos runes. Seated centrally, composed Gu Yuan in azure Hanfu holds a teacup, flanked by regal Shen Xuanqing in moon-white Taiji Daoist robes and Liu Qingxu"
+    },
+    {
+      "id": "01-014-04",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　夜奔青雲，自請為押",
+      "section_index": 4,
+      "section_heading": "四、是道侶，非奴婢",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "溫煦燭光映照的偏殿近景中，青衫顧淵親手扶起慕容玥並許以「商道道侶」之尊，受盡委屈的商界女皇情緒潰堤撲入其懷中痛哭，顧淵溫柔輕撫其青絲，身後沈玄清與柳清虛相視微笑。",
+      "prompt": "Warm candlelit Qingyun Temple side hall, emotional close composition. Tall handsome Gu Yuan in flowing azure Hanfu robes stands gently embracing curvaceous noblewoman Murong Yue in her pale-purple silk Hanfu gown. Overwhelmed by years of hardship, she buries her tear-streaked face against his chest, trembling shoulders held tenderly as Gu Yuan softly strokes her long black hair with calm starry eyes and warm pure-yang glow. In the soft-focus background, regal Shen Xuanqing and Liu Qingxu in moon-white Daoist robes watch with gentle smiles"
+    },
+    {
+      "id": "01-014-05",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　夜奔青雲，自請為押",
+      "section_index": 5,
+      "section_heading": "五、萬界門開，神域相邀",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "青雲觀偏殿中央虛空如水波撕裂，一座刻滿星辰神芒的百丈太古青銅「萬界門」自虛無中巍峨升起；殘月古玉微光共鳴，顧淵立於門前青衫飄動、含笑向震撼仰望的慕容玥與沈、柳二人伸手相邀。",
+      "prompt": "Inside Qingyun Temple side hall, space tears open like water ripples as a colossal hundred-zhang ancient bronze and black-stone Myriad Realms Gate rises from the void, engraved with glowing starlight runes and pouring out celestial mist. As the black crescent-moon ancient jade resonates nearby, handsome Gu Yuan stands before the monumental portal, azure Hanfu robes fluttering, turning with a serene smile and extending his right hand in invitation. Murong Yue in pale-purple Hanfu gazes wide-eyed in awe beside amazed Shen Xuanqing and Liu Qingxu"
+    },
+    {
+      "id": "01-015-01",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　萬界初入，風月融情",
+      "section_index": 1,
+      "section_heading": "一、踏入神域，商女折服",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "慕容玥"
+      ],
+      "zh_summary": "廣角全景構圖展現星海神域的磅礴氣象：顧淵立於混沌白玉神橋上從容負手，身側慕容玥緊攥衣襟、滿眼震撼折服；前方鴻蒙紫氣翻湧，九座黑玉巨殿間流轉著諸天微縮世界投影，星輝燦爛。",
+      "prompt": "Wide panoramic view of a boundless starry void from a floating white-jade bridge past a colossal bronze realm gate. Composed young cultivator Gu Yuan, in moon-white wide-sleeved Hanfu robes with black hair pinned by white jade, stands calmly with hands behind him. Beside him, noble merchant beauty Murong Yue in a crimson-purple gold-embroidered silk gown and jade step-shake hairpins clutches her collar in breathless awe. Ahead, nine colossal black-jade palace halls soar through purple chaos mist, miniature worlds gleaming between pillars"
+    },
+    {
+      "id": "01-015-02",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　萬界初入，風月融情",
+      "section_index": 2,
+      "section_heading": "二、古玉歸位，天機重開",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "慕容玥"
+      ],
+      "zh_summary": "宏大建築與人物交織的廣角視角：天機閣內殘月古玉嵌入混沌星盤，三十六座遠古星宿神座與百丈金色諸天星圖驟然點亮；靈素於星光中現身向手捧木盒的顧淵行禮，一旁的慕容玥沐浴於大道金光之中重塑經脈。",
+      "prompt": "Grand interior of a colossal black-jade hall where a dark crescent-moon jade locks into a towering celestial-iron astrolabe. Thirty-six constellation thrones ignite across tiered domes, projecting a vast golden star map swirling with runes overhead. Ethereal spirit maiden Ling Su, waist-length black hair and white feather-silk Hanfu glowing in silvery stardust, bows gracefully from starlight toward composed moon-white robed Gu Yuan holding an agarwood box. Nearby, Murong Yue stands bathed in pure golden descending light, awakened radiance gleaming in her eyes"
+    },
+    {
+      "id": "01-015-03",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　萬界初入，風月融情",
+      "section_index": 3,
+      "section_heading": "三、風月宛內，理性知恩",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "慕容玥"
+      ],
+      "zh_summary": "靜謐雅致的豎幅人物構圖：風月苑白玉精舍內竹影搖曳、檀煙嫋嫋，顧淵坐於茶案後神色溫和清明；慕容玥跪坐其膝側，雙頰緋紅、長睫微顫，素手輕解紫裙繫帶，以理性與感激許下大道盟約。",
+      "prompt": "Inside a serene white-jade pavilion framed by bamboo lattice windows, pale incense curls beside jade teacups on a low table. Seated calmly in moon-white wide-sleeved Hanfu robes with black hair pinned in white jade, Gu Yuan gazes down with starry dark eyes. Kneeling beside him, graceful adult beauty Murong Yue, wearing golden-jade step-shake hairpins and a deep-purple gold-embroidered silk gown, looks up with flushed peach-blossom cheeks, trembling eyelashes, and resolute devotion as her fingers softly loosen her silk sash"
+    },
+    {
+      "id": "01-015-04",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　萬界初入，風月融情",
+      "section_index": 4,
+      "section_heading": "四、水乳交融，商道玄印",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "慕容玥"
+      ],
+      "zh_summary": "唯美含蓄的豎幅雙修意境：素白綃帳垂落、月影珠光柔暖，顧淵溫柔擁抱依偎懷中的慕容玥，微解的淡紫絲衣滑落香肩；溫煦金色純陽靈氣與水霧交融盤旋，於她鎖骨中央凝成一枚高貴的金色錢紋道印。",
+      "prompt": "Ethereal romantic dual-cultivation embrace on a warm white-jade cloud bed bathed in moon-pearl light behind translucent sheer silk curtains. Handsome adult cultivator Gu Yuan, in loosened moon-white robes, tenderly embraces graceful adult beauty Murong Yue. Flowing sheer purple silk outer robes slip softly off her porcelain shoulders as she rests beside him with closed eyes, trembling eyelashes, and flushed cheeks. Swirling ribbons of warm golden pure-yang light and gentle spirit mist entwine them, condensing a delicate luminous coin-patterned golden seal at her collarbone"
+    },
+    {
+      "id": "01-015-05",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　萬界初入，風月融情",
+      "section_index": 5,
+      "section_heading": "五、枕畔溫存，殺伐之謀",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "慕容玥"
+      ],
+      "zh_summary": "光影氤氳的寬幅臥榻場景：水汽微散的白玉雲榻上，慕容玥披著錦被半起身子，微濕青絲貼於紅暈猶存的臉龐，眼眸卻重燃冷冽銳氣；身旁顧淵披袍坐起從容微笑，枕畔溫存間已定下子夜清算之謀。",
+      "prompt": "Atmospheric misty white-jade bedchamber after cultivation, gentle spiritual vapor drifting past billowing sheer curtains in warm pearl light. On the cloud bed, adult beauty Murong Yue leans upright draped in a crimson gold-embroidered brocade quilt, porcelain shoulders gleaming with a delicate golden coin seal at her collarbone, damp black hair framing faintly flushed cheeks as her upturned eyes flash with fierce resolve. Beside her, Gu Yuan sits calmly with flowing moon-white Hanfu robes loosely draped around him, smiling with composed confidence"
+    },
+    {
+      "id": "01-016-01",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　雷霆滌城，商女稱后",
+      "section_index": 1,
+      "section_heading": "一、仙城逼宮，大限已至",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "描繪夜色下金碧輝煌卻殺氣森森的千寶商樓正廳，忠心老掌櫃被魔煞繩索捆綁在地，叛徒慕容博捧著契書向周身翻湧慘綠魔焰、手持骷髏酒盞的黑煞老祖諂媚獻寶；廳門之外夜空卻已撕裂出預示天威降臨的紫白雷霆。",
+      "prompt": "Wide dramatic interior scene inside the opulent gilded nine-story Thousand Treasures Merchant Hall at midnight. On the polished stone floor, loyal elderly Chinese stewards in weathered silk merchant robes are bound by glowing dark-purple demonic ropes. Before them, treacherous white-bearded clan elders bow obsequiously, offering stacked scrolls to a sinister elderly demonic cultivator wearing black skull-motif armor shrouded in swirling sickly pale-green flames, holding a bone-carved goblet. Beyond tall open lattice doors, blinding violet-white heavenly lightning suddenly shatters the dark night sky"
+    },
+    {
+      "id": "01-016-02",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　雷霆滌城，商女稱后",
+      "section_index": 2,
+      "section_heading": "二、尊主降臨，冰封仙城",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "展現極寒瞬間凍結落霞仙城街巷與飛檐的震撼奇景，裂開的冰藍天幕中，九朵冰蓮浮屠托舉的千丈寒玉法架緩緩降臨；青衫負手的顧淵攜盛裝緋紅織金、鎖骨閃耀商道金印的慕容玥居中而立，柳清虛與沈玄清分立左右，俯瞰滿城驚駭跪伏的眾人。",
+      "prompt": "Low-angle epic scene of a frozen Xianxia city beneath a sky split by ice-blue radiance, a colossal cold-jade platform lifted by nine glowing ice-lotus stupas descending. Centered atop stands tall handsome Gu Yuan in flowing cyan Hanfu robes, hands behind back; beside him, alluring Murong Yue in crimson-gold embroidered silk gown, ornate swaying hairpins, and glowing golden collarbone sigil; flanked by moon-white robed Liu Qingxu holding an emerald sword and regal Shen Xuanqing in billowing Taiji robes above kneeling crowds"
+    },
+    {
+      "id": "01-016-03",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　雷霆滌城，商女稱后",
+      "section_index": 3,
+      "section_heading": "三、雷霆掃穴，清理門戶",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "描繪霜雪未散的千寶商樓正廳內，慕容玥曳地緋紅金裙傲然立於跪地求饒的叛徒族老與靈石堆前，揮手展開散發金光的玄金密冊清理門戶；後方玉階上青衫顧淵與月白仙袍沈玄清並立，沈玄清指尖殘留劈碎空間裂隙、廢去黑煞老祖的極陰神雷餘韻。",
+      "prompt": "Wide dramatic scene inside the frosted Thousand Treasures Hall. Foreground, regal beauty Murong Yue in trailing crimson-gold embroidered gown stands imperiously over groveling clan elders and glowing spirit-stone piles, lifting one hand to unfurl a dark-gold ledger in radiant runes. Behind atop jade steps, calm cyan-robed Gu Yuan stands beside moon-white Taiji-robed Shen Xuanqing, whose poised fingertip trails fading ice-blue lightning from a shattered spatial rift above a fallen black-armored demonic elder on cracked tiles"
+    },
+    {
+      "id": "01-016-04",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　雷霆滌城，商女稱后",
+      "section_index": 4,
+      "section_heading": "四、天閣信諾，盟誓漸深",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "慕容玥"
+      ],
+      "zh_summary": "描繪夜色溫柔的千寶天閣頂層露台，遠處腳下是萬家燈火璀璨的落霞仙城；銀白月華灑落石几玉盞之間，換上絳紅流雲紗裙的慕容玥雙頰微紅、柔順依偎在青衫顧淵懷中，於相擁輕吻間許下同舟共濟的商道盟誓。",
+      "prompt": "Intimate vertical view on the lofty stone terrace of Thousand Treasures Pavilion at night, overlooking a lantern-lit Xianxia city far below. Under silver moonlight beside a low table with two jade wine cups, tall handsome Gu Yuan in flowing cyan Hanfu robes tenderly embraces alluring adult beauty Murong Yue. Wearing a delicate translucent crimson silk outer robe over inner silk, golden hairpins shimmering, flushed cheeks and softly closed eyes, she leans against his chest with arms around his neck as he gently kisses her forehead"
+    },
+    {
+      "id": "01-016-05",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　雷霆滌城，商女稱后",
+      "section_index": 5,
+      "section_heading": "五、諸天門開，指向滄瀾",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "慕容玥"
+      ],
+      "zh_summary": "描繪黎明微露的天閣露台邊緣，青衫獵獵的顧淵在遠處萬家燈火與含笑目送的慕容玥注視下，從容邁步踏入星盤光環交映的萬界門星海漩渦；白衣泛著銀白星塵微光的樓靈靈素浮現欠身，身邊展開雪峰劍影交織的滄瀾界星圖虛影。",
+      "prompt": "Wide scene on a pre-dawn terrace above a lantern-lit Xianxia city. Tall handsome Gu Yuan in billowing cyan Hanfu robes strides confidently toward a swirling starry cosmic portal framed by glowing astrolabe rings. Floating beside it, ethereal spirit maiden Ling Su with waist-length black hair and translucent white feather-silk Hanfu dress glows with faint silvery stardust, bowing gracefully beside a shimmering astral vision of snowy mountain peaks and soaring blades. Behind on the terrace, crimson-robed Murong Yue watches with a warm smile"
+    },
+    {
+      "id": "01-017-01",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　星門失控，殘影墜城",
+      "section_index": 1,
+      "section_heading": "一、裂縫，與意外",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素"
+      ],
+      "zh_summary": "萬界樓一號星門核心陣法受損，原本平靜的銀白位面之門驟然扭曲為狂暴漩渦，碧藍空間裂紋如蛛網炸裂。顧淵於湍急位面流中沉穩閉目，身旁靈素以半透明白衣靈體焦急示警，呈現傳送意外偏移的驚險瞬間。",
+      "prompt": "Within a starry chaos void, an ancient bronze realm gate's silver-white portal twists into a violent vortex, jagged cyan-blue spatial cracks spiderwebbing outward. Inside the turbulent current, a tall handsome young Chinese Xianxia scholar-cultivator with jade-fair skin, black hair pinned with white jade, and moon-white wide-sleeved Hanfu robes keeps his eyes calmly closed in sovereign poise. Nearby shimmers an ethereal translucent spirit maiden with snow-fair skin, waist-length black hair, and feather-silk white Hanfu in silvery stardust"
+    },
+    {
+      "id": "01-017-02",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　星門失控，殘影墜城",
+      "section_index": 2,
+      "section_heading": "二、承天城，一夕之變",
+      "category": "場景／建築",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "秋日暮靄籠罩北方石砌重鎮承天城，身穿月白長袍的顧淵平靜步入陰鬱的城門街道，身旁是低頭疾行的百姓、持刀盯梢的黑甲赤紋兵士與柱上赤紙禁令。遠處城北高台府邸被壓抑的暗紅金丹陣法籠罩，盡顯易主後的肅殺壓迫。",
+      "prompt": "A fortified ancient northern Chinese stone city under brooding autumn dusk mist. Entering the shadowed stone gate, a tall handsome young Xianxia scholar-cultivator in moon-white wide-sleeved Hanfu robes with black hair pinned in white jade walks calmly past hurried, head-bowed townsfolk. Flanking the street, menacing guards in black-and-crimson armor with curved sabers watch beside crimson proclamation notices nailed to stone pillars. Rising above the northern skyline, a towering high-terrace fortress mansion glows faintly beneath an oppressive, blood-tinged dark barrier"
+    },
+    {
+      "id": "01-017-03",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　星門失控，殘影墜城",
+      "section_index": 3,
+      "section_heading": "三、巷中女子",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "暮色斜照進窄深夯土小巷，牆縫野菊微搖。素衣插木釵的貂蟬懷抱盛滿白菊的荊條提籃背牆而立，眼神沉靜無畏；巷口月白長袍的顧淵僅憑指尖無形一扣，便令三名欺壓女子的黑甲兵士頹然跪地。",
+      "prompt": "In a narrow dusk-lit alley with weathered earthen walls sprouting wild chrysanthemums, a serene young adult Chinese classical beauty stands against the wall in pure white Hanfu robes, black hair pinned with a wooden hairpin, cradling a bamboo basket of white autumn chrysanthemums with a calm fearless gaze. Before her, three black-armored soldiers collapse to their knees under an unseen force. At the twilight alley entrance, a handsome young Xianxia scholar-cultivator in moon-white wide-sleeved Hanfu robes lowers one hand in sovereign poise"
+    },
+    {
+      "id": "01-017-04",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　星門失控，殘影墜城",
+      "section_index": 4,
+      "section_heading": "四、王允之家，蟬兒其人",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "王允"
+      ],
+      "zh_summary": "深秋寒夜裡，王允樸素宅院的正廳透出昏黃燭光，白鬚清矍的王允與從容品茗的顧淵對坐，映出沉重憂思與深不可測的平靜。廊下素衣的貂蟬靜望夜色中燦爛綻放的白菊，清澈眼底仍藏著一點未熄微光。",
+      "prompt": "In a quiet courtyard home on a chilly autumn night, warm candlelight glows inside a wooden hall where a lean white-bearded scholar-elder in grey-indigo robes sits deeply troubled opposite a composed young Xianxia scholar-cultivator in moon-white Hanfu sipping tea. Standing on the shadowy corridor, a serene young adult Chinese classical beauty in unadorned white Hanfu, black hair pinned with a wooden hairpin, gazes into the dark courtyard at blooming white chrysanthemums, a quiet glimmer in her clear eyes"
+    },
+    {
+      "id": "01-018-01",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　義父之謀，蟬兒請命",
+      "section_index": 1,
+      "section_heading": "一、深夜密談，連環之計",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "王允",
+        "董卓"
+      ],
+      "zh_summary": "深夜昏黃燈火下，白鬚灰青長袍的王允於木桌前攤開磨損的承天城輿圖，神色沉重地指向城北董卓府邸；對面的顧淵一襲月白寬袖漢服、手執茶盞從容端坐，在搖曳暗影中靜聽這場以弱博強的密謀。",
+      "prompt": "Late night inside a quiet wooden hall, a flickering oil lamp casting warm amber light across a table. Wang Yun, a lean white-bearded scholar-elder in plain grey-indigo robes, leans forward gravely, pointing at a northern fortress on a frayed scroll map of Chengtian City. Opposite him, Gu Yuan, a tall handsome young Chinese Xianxia scholar-cultivator with fair jade skin, calm deep starry dark eyes, ink-black hair tied with a white jade hairpin, and flowing moon-white wide-sleeved Hanfu robes, sits composed holding a teacup, chiaroscuro shadows"
+    },
+    {
+      "id": "01-018-02",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　義父之謀，蟬兒請命",
+      "section_index": 2,
+      "section_heading": "二、呂布其人，義子之勢",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "王允",
+        "董卓",
+        "呂布"
+      ],
+      "zh_summary": "王允道出呂布與董卓間「器與使器者」的脆弱制衡：高大孤傲的呂布身披暗鐵寶甲與赤紅戰袍、緊握方天畫戟立於冷霧石庭之中，身後暗紅黑魔煞氣裡浮現董卓如山岳般壓迫的巨影，隱喻忠畏交織與二虎相爭的暗湧危機。",
+      "prompt": "Vertical character portrait of Lv Bu, a towering fierce Chinese warrior general with a proud, guarded gaze, clad in dark iron armor and a billowing crimson battle cloak, gripping an ornate Fangtian Huaji halberd on cold stone. Swirling northern mist surrounds his isolated stance, while behind him in ominous dark crimson-black demonic qi looms the towering shadowy silhouette of heavily armored warlord Dong Zhuo, evoking fragile trust and latent conflict. Crisp metallic glint, dramatic cold rim light"
+    },
+    {
+      "id": "01-018-03",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　義父之謀，蟬兒請命",
+      "section_index": 3,
+      "section_heading": "三、蟬兒應命，義無反顧",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "王允"
+      ],
+      "zh_summary": "貂蟬踏入廳堂平靜應下連環之計，顧淵窺見她受先天封印的靈根後伸出溫暖掌心；素衣木簪的貂蟬迎著燭光抬眸相望，輕輕將微涼手掌放上他的手心，王允默立暗影之中，窗外秋風正輕搖院中白菊。",
+      "prompt": "Warm candlelit scene inside a quiet hall. Gu Yuan, a tall handsome young Chinese Xianxia scholar-cultivator in moon-white wide-sleeved Hanfu robes with black hair pinned in white jade, stands extending one steady open palm. Facing him, Diao Chan, a serene young adult Chinese classical beauty in unadorned pure white Hanfu robes with a plain wooden hairpin and calm fearless eyes, gently places her pale hand onto his palm. Elder Wang Yun watches silently in background shadow as autumn breeze stirs white chrysanthemums outside the window"
+    },
+    {
+      "id": "01-018-04",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　義父之謀，蟬兒請命",
+      "section_index": 4,
+      "section_heading": "四、城北望月，各懷心事",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "夜色深沉，承天城北高台方向烏雲蔽月、幾點星芒隱現於雲縫間；素衣貂蟬抱著盛有白菊的荊條提籃靜坐廂房窗前凝望暗夜天幕，宛若秋夜孤立的白菊，映照著顧淵神念中整座城池的壓抑暗流與各懷的心事。",
+      "prompt": "Beside an open dark-wood chamber window overlooking the stone rooftops of fortified Chengtian City, Diao Chan, a serene young adult Chinese classical beauty in unadorned pure white Hanfu robes with black hair pinned by white jade, sits motionless resting a woven bamboo basket of white autumn chrysanthemums on her knees. She gazes toward distant northern watchtowers weighed down by ominous dark miasmic clouds veiling a pale moon with sparse stars in cloud rifts, echoing a solitary white chrysanthemum"
+    },
+    {
+      "id": "01-019-01",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　秋晨破封，初聞道音",
+      "section_index": 1,
+      "section_heading": "一、晨露未晞，靜室解鎖",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "秋晨微霧籠罩靜室，清冷晨光自半開木窗斜落，照在素衣木釵的貂蟬與盤坐對面的顧淵身上。顧淵雙眸隱泛破妄金紋，並指虛點貂蟬眉心與丹田之間，溫潤氣機悄然化散其體內淡金色先天封印蛛網。",
+      "prompt": "Inside an unlit meditation room at misty autumn dawn, cool morning light slants through a half-open wooden window overlooking white chrysanthemums. On woven cushions, serene young adult Chinese beauty Diao Chan in unadorned pure white Hanfu robes and wooden hairpin sits with closed eyes. Across from her, tall handsome cultivator Gu Yuan, black hair in a white jade hairpin, flowing moon-white wide-sleeved robes, subtle golden chaos runes in deep eyes, extends a two-finger gesture near her brow as warm qi unravels a golden web seal into sparks"
+    },
+    {
+      "id": "01-019-02",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　秋晨破封，初聞道音",
+      "section_index": 2,
+      "section_heading": "二、初握微光，心念微瀾",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "破封初入煉氣一層後，素衣貂蟬低首凝望指尖首次凝聚出的淡白微光，神情透出久違的釋然與心緒微瀾；窗畔背光而立的顧淵靜靜注視著她，見證她真正握住屬於自己的第一縷修行微光。",
+      "prompt": "Close-up portrait in a dim morning meditation room. Young adult Chinese classical beauty Diao Chan, black hair pinned with a plain wooden hairpin, wearing unadorned pure white Hanfu robes, gazes down at her hand in trembling relief. Above her fingertip hovers a flickering pale-white wisp of spiritual light like an autumn firefly, illuminating her serene face and clear eyes. Behind her beside a wooden window, tall handsome cultivator Gu Yuan in flowing moon-white wide-sleeved robes stands backlit by cool misty daylight, watching calmly"
+    },
+    {
+      "id": "01-019-03",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　秋晨破封，初聞道音",
+      "section_index": 3,
+      "section_heading": "三、書房再議，棋局補漏",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "王允"
+      ],
+      "zh_summary": "近午時分，王允於書房攤開承天城輿圖細議連環之計，顧淵從容指點輿圖點出兩處破綻並定下以退為進之策。破封後的貂蟬立於案旁，氣質清亮從容，眼神堅定地望向顧淵，決意自己走完這一局。",
+      "prompt": "In an ancient Chinese study at midday, daylight illuminates wooden bookshelves and a scroll map of Chengtian City spread across a desk. Lean white-bearded scholar-elder Wang Yun in plain grey-indigo robes leans over the map. Opposite, tall handsome cultivator Gu Yuan, black hair pinned in white jade, flowing moon-white robes, calmly points at the map with sovereign poise. Beside them, young adult Chinese beauty Diao Chan in unadorned pure white Hanfu robes and wooden hairpin gazes at him with clear determination"
+    },
+    {
+      "id": "01-019-04",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　秋晨破封，初聞道音",
+      "section_index": 4,
+      "section_heading": "四、長街秋風，霸刀初現",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "呂布"
+      ],
+      "zh_summary": "午後承天城長街秋風拂過，行人避讓之際，唯有提著白菊竹籃的貂蟬靜立台階旁，神色平靜無懼地迎上赤馬玄甲、背負方天畫戟的呂布之凌厲目光；不遠處二樓茶肆窗邊，月白衣衫的顧淵靜觀兩人初遇落子。",
+      "prompt": "On a stone street in fortified Chengtian City, townsfolk cower under eaves as black-armored riders trail towering fierce general Lv Bu. Astride a crimson warhorse in dark iron armor and crimson battle cloak, ornate Fangtian Huaji halberd slung behind him, Lv Bu halts. Alone by the steps, young adult Chinese beauty Diao Chan in unadorned pure white Hanfu robes and wooden hairpin carries a bamboo basket of white autumn chrysanthemums, wind stirring her hair as she calmly meets his gaze, observed by Gu Yuan in moon-white robes from a teahouse above"
+    },
+    {
+      "id": "01-020-01",
+      "chapter": 20,
+      "chapter_file": "chap020.md",
+      "chapter_title": "第二十章　霸刀登門，暗流湧動",
+      "section_index": 1,
+      "section_heading": "一、秋夜叩門，不速之客",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "王允",
+        "呂布"
+      ],
+      "zh_summary": "秋日午後微斜的陽光映照承天城南簡樸小院，素衣灰袍的白鬚老者王允拱手迎於斑駁木門前，身著玄色錦袍卻未著甲冑的青年武將呂布踏入門檻、鋒芒迫人；後方石桌旁，身披尋常青衫的顧淵神色從容地低眸注水沏茶，暗中靜觀局勢。",
+      "prompt": "Warm autumn sunlight slanting into a quiet northern courtyard from a narrow stone alley. Beside an open weathered wooden gate, a lean white-bearded elder in plain grey-indigo robes bows toward a towering fierce young warrior in dark obsidian-black brocade robes without armor, radiating imposing presence. In the background at a stone table near white chrysanthemums, a tall handsome young scholar in understated cyan wide-sleeved Hanfu robes, fair jade skin, black hair pinned with white jade, calmly pours tea with deep starry dark eyes"
+    },
+    {
+      "id": "01-020-02",
+      "chapter": 20,
+      "chapter_file": "chap020.md",
+      "chapter_title": "第二十章　霸刀登門，暗流湧動",
+      "section_index": 2,
+      "section_heading": "二、奉茶相對，孤傲微融",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "貂蟬",
+        "王允",
+        "呂布"
+      ],
+      "zh_summary": "茶煙嫋嫋的簡樸正廳內，素衣白簪的貂蟬奉茶後不閃不避地迎向呂布目光，耳根微紅地伸手接過他解下的玄鐵虎紋玉佩；身著玄色錦袍的呂布眼神孤傲微融，旁側白鬚灰袍的王允與案上剛勁墨寶靜襯這場試探與託付。",
+      "prompt": "Inside a modest wooden Chinese hall filled with curling tea steam, a serene young adult classical beauty in unadorned pure white Hanfu robes and a plain white-jade hairpin stands beside a table with steaming porcelain tea and fresh brush calligraphy. With fearless tranquility and faintly flushed ears, she reaches out to receive a carved dark-iron tiger pendant from a towering warrior in dark obsidian-black brocade robes whose guarded gaze softens. Nearby, a lean white-bearded elder in grey-indigo robes watches quietly"
+    },
+    {
+      "id": "01-020-03",
+      "chapter": 20,
+      "chapter_file": "chap020.md",
+      "chapter_title": "第二十章　霸刀登門，暗流湧動",
+      "section_index": 3,
+      "section_heading": "三、庭院餘溫，信物微涼",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "暮色初降的庭院木廊下，素衣白簪的貂蟬低眸輕觸指間微涼的玄鐵虎佩，眼中一絲不忍漸轉為清亮堅定；身旁青衫玉簪的顧淵神色平靜沉穩，抬手遙指漸沉夜幕的城北方向，廊外白菊在秋暮中靜靜綻放。",
+      "prompt": "Under a quiet wooden courtyard veranda at twilight overlooking blooming white autumn chrysanthemums, a serene young adult Chinese beauty in pure white Hanfu robes with black hair pinned by white jade gazes down at a cold carved dark-iron tiger pendant in her fingertips, quiet hesitation turning to clear resolve. Beside her stands a tall handsome young scholar in understated cyan wide-sleeved Hanfu robes, fair jade skin, calm deep starry dark eyes, and white-jade hairpin, lifting one hand toward the darkening northern stone city horizon"
+    },
+    {
+      "id": "01-020-04",
+      "chapter": 20,
+      "chapter_file": "chap020.md",
+      "chapter_title": "第二十章　霸刀登門，暗流湧動",
+      "section_index": 4,
+      "section_heading": "四、城北密報，風雨欲來",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "董卓"
+      ],
+      "zh_summary": "夜幕下的城北侯府大殿香煙濃重，身形魁梧、身著暗金錦袍的董卓半倚虎皮大椅，佈滿血絲的雙眼閃爍猜忌與貪婪，指間猛然撞響兩顆泛著幽光的魔核，暗紅黑魔道煞氣轟然爆發，震得階下伏地的黑衣密探嘴角溢血。",
+      "prompt": "Inside a shadowy grand hall of a northern Chinese fortress at night filled with heavy incense smoke, a towering burly warlord in dark-gold brocade robes half-reclines on a tiger-skin throne. His bloodshot eyes glint with suspicion and greed as he violently clashes two eerily glowing demonic cores in his palm, erupting with swirling dark crimson-black demonic qi and blood-red mist. On the stone steps below, a kneeling black-clad spy trembles and coughs blood beneath the crushing pressure while dark storm clouds gather outside"
+    },
+    {
+      "id": "01-021-01",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　秋宴奪美，刀鋒初裂",
+      "section_index": 1,
+      "section_heading": "一、紅帖壓門，暗布退路",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "王允"
+      ],
+      "zh_summary": "清晨微光灑入簡樸正廳，顧淵神色從容地將蘊含護身禁制的溫潤素白玉佩遞給貂蟬，她腰間已換上顯眼絲縧繫著的玄鐵虎佩；一旁白鬚老者王允手握燙金大紅拜帖，目光銳利，暗布入夜赴宴的破局退路。",
+      "prompt": "Morning sunlight slants through lattice windows into a quiet Chinese courtyard hall. Gu Yuan, a tall handsome scholar-cultivator with fair jade skin, calm starry dark eyes, ink-black hair in a plain white-jade hairpin, and pale-cyan Hanfu robes, offers a glowing white-jade pendant to serene young adult beauty Diao Chan, wearing pure-white Hanfu, plain hairpin, and a dark-iron tiger pendant on a bright waist cord. Nearby, lean white-bearded elder Wang Yun in faded grey-indigo robes holds a gilded crimson invitation card"
+    },
+    {
+      "id": "01-021-02",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　秋宴奪美，刀鋒初裂",
+      "section_index": 2,
+      "section_heading": "二、高台秋宴，殺機四伏",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "貂蟬",
+        "王允",
+        "董卓",
+        "呂布"
+      ],
+      "zh_summary": "夜色下的城北承天殿燈火通明，主位虎皮大椅上的董卓身披暗金蟒袍、周身魔煞翻湧，貪婪盯著隨王允步入殿中、素雅如秋菊的貂蟬及其腰間玄鐵虎佩；下首呂布手握酒爵驀然僵住，背後方天畫戟寒光森森，席間殺機暗伏。",
+      "prompt": "Lantern-lit Chengtian Hall at autumn night with demonic guests. Entering beside bowing white-bearded elder Wang Yun in grey-indigo robes, serene young adult beauty Diao Chan wears unadorned moon-white Hanfu, white-jade hairpin, and a dark-iron tiger pendant. Atop the tiger-skin dais, towering Dong Zhuo in dark-gold python robes over dark armor radiates crimson-black demonic qi with greedy eyes. Below, fierce Lv Bu in black brocade and dark iron armor freezes mid-drink, ornate Fangtian Huaji halberd behind him"
+    },
+    {
+      "id": "01-021-03",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　秋宴奪美，刀鋒初裂",
+      "section_index": 3,
+      "section_heading": "三、當眾奪美，霸刀怒起",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "貂蟬",
+        "董卓",
+        "呂布"
+      ],
+      "zh_summary": "高台之上，董卓在貂蟬斟酒時驟然扣住她的手腕欲強行奪美，周身魔煞化作猙獰暗紅血虎虛影咆哮大殿；台下呂布雙目赤紅，震碎身前矮几，召來方天畫戟橫戟指天，沖霄殺氣爆發，徹底決裂。",
+      "prompt": "Explosive confrontation atop Chengtian Hall dais: tyrannical armored warlord Dong Zhuo in dark-gold python robes seizes the slender wrist of calm moon-white-clad young adult beauty Diao Chan beside a jade goblet, as a ferocious roaring dark-red blood-tiger demonic phantom erupts behind him in crimson-black qi. Below, towering red-eyed Lv Bu in dark iron armor and black brocade shatters his banquet table into dust, grasping his summoned ornate Fangtian Huaji halberd angled skyward while panicked guests flee"
+    },
+    {
+      "id": "01-021-04",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　秋宴奪美，刀鋒初裂",
+      "section_index": 4,
+      "section_heading": "四、亂局脫身，風雨將至",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "王允",
+        "董卓",
+        "呂布"
+      ],
+      "zh_summary": "承天殿內雙雄對撞、瓦飛柱裂，顧淵一襲青衫於漫天煙塵與魔煞餘波中從容信步，氣浪於身前三尺悄然湮滅；他一手輕護白衣貂蟬肩頭，一手隔空托起王允安然撤離，身後呂布橫戟劈開殿門化虹沖天，承天城風雨欲來。",
+      "prompt": "Amid flying dust and violent shockwaves inside collapsing Chengtian Hall, tall handsome Gu Yuan, with fair jade skin, ink-black hair in a plain white-jade hairpin, starry dark eyes, and pale-cyan scholar Hanfu, strides calmly as debris dissolves around him, shielding moon-white-clad young adult beauty Diao Chan and supporting white-bearded elder Wang Yun. Behind them, fierce Lv Bu's glowing crescent halberd-qi cleaves open the shattered hall gates against Dong Zhuo's crimson-black demonic storm into the autumn night"
+    },
+    {
+      "id": "01-022-01",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　城破血夜，霸刀斬魔",
+      "section_index": 1,
+      "section_heading": "一、夜襲高台，玄甲再起",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "王允"
+      ],
+      "zh_summary": "子夜時分，王允立於城南小院門前仰望夜空，老淚縱橫卻神色堅毅；暗紅色的玄甲門集結煙火在承天城上空綻放，遠處城東軍營火光沖天，鐵騎合圍城北高台。",
+      "prompt": "Midnight over fortified ancient northern Chinese stone Chengtian City shrouded in faint autumn mist. In the foreground, lean white-bearded scholar-elder Wang Yun in plain grey-indigo robes stands before a quiet stone courtyard gate, gazing upward with tearful yet resolute eyes. Across the dark sky above stone ramparts, dark-red Xuanjia Sect signal fireworks burst into crimson sparks. Beyond the rooftops, roaring orange flames erupt from the eastern military camp while torchlit armored cavalry surround the high watchtower terrace"
+    },
+    {
+      "id": "01-022-02",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　城破血夜，霸刀斬魔",
+      "section_index": 2,
+      "section_heading": "二、霸刀斬虎，承天易主",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "董卓",
+        "呂布"
+      ],
+      "zh_summary": "承天殿前高台廣場火把通明，呂布以左肩硬扛一擊，將全身靈力灌注方天畫戟，化作撕裂夜空的銀白長虹貫穿董卓護體魔煞，終結其對承天城的統治。",
+      "prompt": "Blazing torches illuminate the shattered stone high terrace plaza before Chengtian Hall, whose tiled roof lies torn open by violent spiritual shockwaves. Towering fierce warrior general Lv Bu in dark iron armor and a billowing crimson battle cloak charges forward despite taking a blow on his left shoulder, thrusting his ornate Fangtian Huaji halberd. A sky-rending silver-white radiance pierces straight through disheveled, towering tyrannical warlord Dong Zhuo's heavy armor and surging dark crimson-black demonic qi, shattering the chaotic miasma above cheering distant soldiers"
+    },
+    {
+      "id": "01-022-03",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　城破血夜，霸刀斬魔",
+      "section_index": 3,
+      "section_heading": "三、塵埃落定，月下道別",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "呂布"
+      ],
+      "zh_summary": "次日傍晚暮色沉沉，換上簡潔黑裝、左肩纏著滲血繃帶的呂布牽馬立於巷口，接過貂蟬雙手奉還的玄鐵虎佩並坦蕩辭別；院內青衫顧淵正於白菊旁靜心品茶。",
+      "prompt": "Sunset twilight deepens along a stone lane in Chengtian City under a pale rising moon. At a courtyard gate, serene young adult Chinese beauty Diao Chan in unadorned pure white Hanfu robes and a wooden hairpin calmly returns a dark-iron tiger pendant. Towering warrior Lv Bu, wearing a black martial outfit with a blood-stained shoulder bandage, stands beside his warhorse with an eased, dignified expression. Inside the courtyard, Gu Yuan in cyan-green Hanfu robes serenely sips tea beside white chrysanthemums"
+    },
+    {
+      "id": "01-022-04",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　城破血夜，霸刀斬魔",
+      "section_index": 4,
+      "section_heading": "四、星門將啟，秋夜心聲",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "清澈秋月灑落銀輝，城南小院白菊靜放；貂蟬在表明留守青玄界自立修煉的決意後，耳根微紅卻目光堅定地踏前一步，於月下輕握起青衫顧淵的手。",
+      "prompt": "Silver moonlight bathes a quiet Chengtian City courtyard where white autumn chrysanthemums bloom in cool night mist. Tall handsome young scholar Gu Yuan, wearing flowing cyan-green wide-sleeved Hanfu robes with ink-black hair pinned by plain white jade, gazes gently with calm starry dark eyes full of appreciation. Serene young adult Chinese beauty Diao Chan, in unadorned pure white Hanfu robes and a wooden hairpin, steps close with faintly flushed ears and earnest tender eyes, firmly holding his hand under the clear autumn moon"
+    },
+    {
+      "id": "01-023-01",
+      "chapter": 23,
+      "chapter_file": "chap023.md",
+      "chapter_title": "第二十三章　月下初契，星門歸樓",
+      "section_index": 1,
+      "section_heading": "一、月下清室，自願之契",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "未點燈的靜室夜色中，清冷月華透過半開木窗與窗外白菊傾瀉於青石地面；顧淵握著貂蟬微涼的指尖，貂蟬輕踮腳尖將額頭抵在顧淵胸前抬眸相望，以溫柔卻堅定的眼神表明今夜之約出於自願。",
+      "prompt": "Inside an unlit stone chamber at night, clear silver moonlight streams through a half-open wooden window framed by white autumn chrysanthemums onto the bluestone floor. Gu Yuan, a tall handsome Xianxia scholar-cultivator with deep starry dark eyes, ink-black hair pinned with white jade, and flowing moon-white wide-sleeved Hanfu robes, gently holds Diao Chan's fingertips. Diao Chan, a serene young adult beauty in pure white Hanfu with a wooden hairpin, rests her forehead tenderly against his chest, gazing upward with luminous trust"
+    },
+    {
+      "id": "01-023-02",
+      "chapter": 23,
+      "chapter_file": "chap023.md",
+      "chapter_title": "第二十三章　月下初契，星門歸樓",
+      "section_index": 2,
+      "section_heading": "二、太上玄奼，陰陽初鳴",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "貂蟬"
+      ],
+      "zh_summary": "靜室銀白月華如水漫過相擁的二人，鬆解的月白與素白絲袍輕滑過肩頭，貂蟬雙眸輕闔、頰泛微暈；溫潤金輝的純陽太初道韻與清冷銀白、淡青靈光交融流轉，映照兩人靈魂與經脈的初次共鳴。",
+      "prompt": "Ethereal romantic close-up in a moonlit stone chamber as cool silver moonlight bathes two adults in a tender embrace. Gu Yuan, handsome Xianxia cultivator with cascading ink-black hair, and Diao Chan, serene young adult beauty with closed eyes, trembling eyelashes, and softly flushed cheeks, lean together while loosened moon-white and pure-white silk outer robes slip off porcelain shoulders. Swirling ribbons of warm golden pure-yang radiance intertwine with silvery moonlight mist and delicate cyan water-wood spiritual aura, rising in luminous particles through the quiet chamber"
+    },
+    {
+      "id": "01-023-03",
+      "chapter": 23,
+      "chapter_file": "chap023.md",
+      "chapter_title": "第二十三章　月下初契，星門歸樓",
+      "section_index": 3,
+      "section_heading": "三、秋霧送行，白玉為約",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "貂蟬",
+        "王允"
+      ],
+      "zh_summary": "寅時末破曉的承天城外孤峰秋霧瀰漫、松影搖曳，顧淵將雕著白菊紋路的溫潤白玉佩置於貂蟬掌心，身旁灰藍長衫的白鬚長者王允肅立送別，後方空地一道銀白星門虛影正緩緩凝實。",
+      "prompt": "At pale dawn atop a misty pine-clad peak outside Chengtian City, Gu Yuan, tall Xianxia scholar-cultivator in moon-white wide-sleeved Hanfu robes with white-jade hairpin, places a chrysanthemum-carved white-jade pendant into Diao Chan's palms. Diao Chan, serene young adult beauty in unadorned pure white Hanfu with transcendent poise, cradles the pendant with glistening smiling eyes. Beside her stands lean white-bearded scholar-elder Wang Yun in grey-indigo robes, while a luminous silver-white Star Gate phantom coalesces in the autumn mist behind Gu Yuan"
+    },
+    {
+      "id": "01-023-04",
+      "chapter": 23,
+      "chapter_file": "chap023.md",
+      "chapter_title": "第二十三章　月下初契，星門歸樓",
+      "section_index": 4,
+      "section_heading": "四、星門重啟，歸返古樓",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素"
+      ],
+      "zh_summary": "宏偉靜謐的萬界樓主殿內，穹頂星河緩緩流轉、深處青銅星門與殘破古陣微光復甦；剛踏出歸位星門的顧淵立於青玉大殿中央仰望諸天星辰，周身泛著銀白星塵微光的白衣器靈靈素在光影中微笑斂衽相迎。",
+      "prompt": "Wide view inside the Myriad Realms Pavilion hall beneath a dome where a starry river revolves. On the cyan-jade floor beside a restored silver-white Star Gate, Gu Yuan, tall scholar-cultivator in moon-white wide-sleeved Hanfu with deep starry eyes, gazes up toward myriad stars. Deep within, chained bronze realm gates and a colossal cracked formation shimmer with awakened light. Before him, translucent spirit maiden Ling Su, with waist-length black hair, celestial white feather-silk dress, and silvery stardust glow, bows warmly"
+    }
+  ]
+}
