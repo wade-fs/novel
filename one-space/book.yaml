@@ -31,6 +31,11 @@ scale:
     - { volume: 10, name: "第十卷 萬界樓・返照本源", chapters: "001-046 (共 46 章)" }
     - { volume: 11, name: "第十一卷 文瀾界・女帝新紀", chapters: "001-046 (共 46 章，初稿)" }
 
+parts:
+  - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-15（暫估，第十一卷後約再 4 卷）", status: in_progress }
+  - { part: 2, name: "第二部 諸天・世界群（諸天遊記）", goal: "萬界樓修復後的旅行；不使用修復度，無貫穿全部卷數的必成任務；萬界樓本質與諸天蝕者僅作背景暗線", volumes: "待定", status: planned }
+  - { part: extra, name: "番外 萬界風月・異聞", goal: "歷史美女、神話傳說、他作世界觀借鑑、原創文明；短篇為主，不占正傳卷數、不影響修復度", status: open }
+
 structure:
   outline: README.md
   chapters: chapters/
