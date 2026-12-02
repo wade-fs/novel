@@ -1,7 +1,7 @@
 # 《萬界風月樓》劇情摘要（summary.md）
 
 > **當前進度**：第五卷《文瀾亂世・素琴歸途》（`chapters/volume5/chap001.md` ～ `chap048.md`，**48 章・全卷完稿**，萬界樓修復度達 **660/10000（6.60%）**，銜接第六卷《諸女相逢・萬界情緣》）
-> **總綱與分章大綱**：[docs/arcs/05/README.md](./docs/arcs/05/README.md)｜[docs/arcs/05/outline.md](./docs/arcs/05/outline.md)
+> **總綱與分章大綱**：[docs/arcs/05/README.md](./README.md)｜[docs/arcs/05/outline.md](./chapters_outline.md)
 > **世界設定**：文瀾界・大胤王朝末年（無修煉體系之原創凡俗亂世，純文學風月；「文瀾百美圖」5+N 長期世界觀，後續仍會重返探索）
 > **核心主題**：**失去依仗，重新認識自己——從掌控萬界，到理解凡人**（失去 → 依靠 → 理解 → 承擔 → 選擇）
 

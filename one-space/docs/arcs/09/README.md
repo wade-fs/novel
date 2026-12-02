@@ -10,7 +10,7 @@
 
 ## 一、本卷核心主題與世界定位
 
-> **與世界檔案 `06_youluo.md` 之銜接說明**：本卷對應諸天編號 `06｜幽羅界`（[世界檔案](../../worlds/06_youluo.md)），暗黑幽邃的建築美學與修煉氛圍可作參考；惟**本卷之「天序位階社會」、六種立場與利益網絡、雙女主（閻玄霜／夜千羅）身分與反差情感弧線、古代遺物（揭露後確認為萬界道標物）失蹤主線及「不拯救原界／不帶離女主」之結局架構，一律以本卷完稿定本為準（見 [summary.md](file:///opt/src/github/novel/one-space/docs/arcs/09/summary.md)、[characters.md](file:///opt/src/github/novel/one-space/docs/arcs/09/characters.md) 及 `chapters/volume9/`）**。
+> **與世界檔案 `06_youluo.md` 之銜接說明**：本卷對應諸天編號 `06｜幽羅界`（[世界檔案](../../worlds/06_youluo.md)），暗黑幽邃的建築美學與修煉氛圍可作參考；惟**本卷之「天序位階社會」、六種立場與利益網絡、雙女主（閻玄霜／夜千羅）身分與反差情感弧線、古代遺物（揭露後確認為萬界道標物）失蹤主線及「不拯救原界／不帶離女主」之結局架構，一律以本卷完稿定本為準（見 [summary.md](./summary.md)、[characters.md](./characters.md) 及 `chapters/volume9/`）**。
 
 ### 1. 核心主題：出生決定起點，選擇決定方向
 

@@ -15,21 +15,21 @@ project:
     - 紅顏養成
 
 scale:
-  total_volumes: 4
-  total_chapters: 124
+  total_volumes: 11
+  total_chapters: 449
+  note: "各卷獨立計數；第十一卷為初稿（待整稿）"
   volumes:
-    - volume: 1
-      name: 第一卷 仙門歸來・青玄風雲
-      chapters: "001-016 (共 16 章)"
-    - volume: 2
-      name: 第二卷 諸天第一步・滄瀾風雲
-      chapters: "001-036 (共 36 章，各卷獨立計數)"
-    - volume: 3
-      name: 第三卷 諸天回首・青玄歸途
-      chapters: "001-036 (共 36 章，各卷獨立計數)"
-    - volume: 4
-      name: 第四卷 九曜神域・神座之爭
-      chapters: "001-036 (共 36 章，各卷獨立計數)"
+    - { volume: 1, name: "第一卷 仙門歸來・青玄風雲", chapters: "001-023 (共 23 章，含卷一番外)" }
+    - { volume: 2, name: "第二卷 諸天第一步・滄瀾風雲", chapters: "001-043 (共 43 章，含卷二番外)" }
+    - { volume: 3, name: "第三卷 諸天回首・青玄歸途", chapters: "001-040 (共 40 章)" }
+    - { volume: 4, name: "第四卷 九曜神域・神座之爭", chapters: "001-036 (共 36 章)" }
+    - { volume: 5, name: "第五卷 文瀾亂世・素琴歸途", chapters: "001-048 (共 48 章)" }
+    - { volume: 6, name: "第六卷 諸女相逢・萬界情緣", chapters: "001-035 (共 35 章)" }
+    - { volume: 7, name: "第七卷 異界星途・魔法新生", chapters: "001-040 (共 40 章)" }
+    - { volume: 8, name: "第八卷 諾瓦星・生命之問", chapters: "001-046 (共 46 章)" }
+    - { volume: 9, name: "第九卷 幽羅界", chapters: "001-046 (共 46 章)" }
+    - { volume: 10, name: "第十卷 萬界樓・返照本源", chapters: "001-046 (共 46 章)" }
+    - { volume: 11, name: "第十一卷 文瀾界・女帝新紀", chapters: "001-046 (共 46 章，初稿)" }
 
 structure:
   outline: README.md
@@ -37,6 +37,9 @@ structure:
   characters: docs/characters/
   worlds: docs/worlds/
   arcs: docs/arcs/
+  rules: AGENTS.md
+  foreshadowing: docs/arcs/MASTER_FORESHADOWING.md
+  writing_guide: docs/arcs/writing_guide.md
 
 writing_policy:
   historical_accuracy: relaxed
