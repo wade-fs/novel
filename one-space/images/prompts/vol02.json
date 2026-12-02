@@ -1,0 +1,1900 @@
+{
+  "volume": 2,
+  "volume_name": "第二卷 諸天第一步・滄瀾風雲",
+  "default_style": "Chinese Xianxia and Wuxia fantasy illustration, refined semi-realistic painterly style, intricate Hanfu drapery and martial robes, volumetric lighting, high detail, 8k",
+  "count": 115,
+  "items": [
+    {
+      "id": "02-001-01",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　穿門踏虛，初履滄瀾",
+      "section_index": 1,
+      "section_heading": "一、萬界門開，跨界踏虛",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "萬界樓二層核心殿堂內，刻滿諸天星宿與日月篆紋的高聳青銅古門懸起銀藍色星漩；顧淵一襲月白暗紋長袍、腰繫羊脂玉墜與青竹折扇，伸指撥開如水銀般厚重的時空光幕，迎向彼端蒼茫淡金晚霞。",
+      "prompt": "Inside a vast white-jade second-tier hall of the Myriad Realms Pavilion, a towering ancient bronze realm gate carved with celestial constellations and sun-moon runes shimmers with a rippling silver-blue star vortex. Gu Yuan, a tall handsome Chinese Xianxia scholar wearing moon-white silk Hanfu robes with subtle woven patterns, a white-jade hairpin, white cloud waist sash, mutton-fat jade pendant, and holding a cyan-bamboo folding fan, parts the liquid silver barrier with slender pale fingers, stepping toward pale-golden dusk radiance beyond"
+    },
+    {
+      "id": "02-001-02",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　穿門踏虛，初履滄瀾",
+      "section_index": 2,
+      "section_heading": "二、落楓古道，天地法則異",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "荒僻起伏山谷中，高聳入雲的赤紅楓林將晚秋山徑鋪成烈火；一襲月白長袍的顧淵立於紅葉之上，雙指併劍訣催動的一縷淡青回風術，正被厚重濁煞與雙倍地心引力生生壓散。",
+      "prompt": "Vertical portrait in a secluded rugged mountain valley where towering red maple trees drop fiery crimson leaves blanketing an autumn mountain trail. Tall poised Gu Yuan, wearing moon-white woven Hanfu robes, white-jade hairpin, and calm deep starry eyes with slightly raised brows, holds two slender fingers in a sword seal; a delicate wisp of pale-cyan wind magic spiraling at his fingertips bends and disperses under the heavy golden-red haze and oppressive gravity of a foreign martial world"
+    },
+    {
+      "id": "02-001-03",
+      "chapter": 1,
+      "chapter_file": "chap001.md",
+      "chapter_title": "第一章　穿門踏虛，初履滄瀾",
+      "section_index": 5,
+      "section_heading": "五、遠眺雄城，天武臨凡",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "漢白玉古橋橫跨百丈天險，顧淵輕展繪有潑墨遠山圖的青竹折扇立於橋頭遠眺；盡頭百丈黑玄石城垣巍峨入雲，大乾玄鳥旗與武極太極旗獵獵翻飛，城外百座演武擂台氣勁衝霄。",
+      "prompt": "Wide panorama from a white-marble bridge spanning a deep misty chasm outside red maple cliffs. In the foreground, Gu Yuan in flowing moon-white Hanfu robes opens his cyan-bamboo folding fan showing an ink-wash mountain painting, smiling serenely. Across the central plains looms colossal Tianwu City with hundred-zhang black-iron stone walls, a towering sixteen-horse gate arch, snapping black-gold Xuanniao and Taiji banners, bustling martial crowds, and hundreds of exterior bluestone sparring rings bursting with qi shockwaves"
+    },
+    {
+      "id": "02-002-01",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　天武雄風，三道爭鳴",
+      "section_index": 1,
+      "section_heading": "一、玄武門前，三道量天",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "高達三十丈的天武城南玄武門前，三座三人高測試巨器並立；月白長袍、搖扇漫步經過中門的顧淵毫未伸手，卻引得萬鈞血罡碑頂端九重暗金刻線微亮、九龍測元靈晶星河翻湧，驚煞高台赤金甲偏將。",
+      "prompt": "Grand daylight view of the thirty-zhang bronze-trimmed Xuanwu Gate of Tianwu City flanked by heavy-armored axe-wielding guards. Three towering monuments stand at the central arch: a dark-red heavy-iron stele whose top nine lines ignite in deep dark gold, a floating diamond crystal atop a nine-dragon bronze base churning like a starry nebula, and an ancient bronze mirror. Serene Gu Yuan in moon-white Hanfu casually carrying a cyan-bamboo fan walks past untouched, stunning a crimson-gold armored officer sweating atop the watch platform"
+    },
+    {
+      "id": "02-002-02",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　天武雄風，三道爭鳴",
+      "section_index": 2,
+      "section_heading": "二、聽雨茶樓，燒刀烈酒",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "四層飛簷的聽雨茶樓二樓臨窗雅座，桌上置著粗陶黑瓷酒壺與薄如蟬翼的熱氣醬牛肉；月白長袍的顧淵舉粗陶酒盅品飲烈酒燒刀子，竹扇橫置桌角，窗外朱雀大街繁華盡收眼底。",
+      "prompt": "Vertical slice-of-life portrait beside a carved wooden window on the second floor of the bustling Tingyu Teahouse. Gu Yuan in neat moon-white woven Hanfu robes sits relaxedly raising a coarse black-pottery wine cup filled with clear steaming fiery liquor, his cyan-bamboo fan resting on the table corner beside a black pottery flagon and a plate of paper-thin steaming spiced beef. Warm daylight streams through the lattice window overlooking lively Zhuque Avenue rooftops below"
+    },
+    {
+      "id": "02-002-03",
+      "chapter": 2,
+      "chapter_file": "chap002.md",
+      "chapter_title": "第二章　天武雄風，三道爭鳴",
+      "section_index": 4,
+      "section_heading": "四、長街私鬥，異能爭鳴",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "聽雨茶樓下朱雀長街火浪衝天，赤金雙瞳的烈狂歌凌空托起烈焰火鳥炙熔青石路面，赤膊虯髯的宋烈揮動三百斤黑鐵鬼頭大刀劈出十丈狂暴刀罡；二樓窗邊顧淵端盞靜觀三道爭鳴。",
+      "prompt": "Explosive street duel on sunlit Zhuque Avenue beneath Tingyu Teahouse. Hovering mid-air in blazing crimson-gold brocade robes, fiery-eyed Lie Kuangge summons a roaring crimson flame bird in his palm as intense heatwaves melt the bluestone paving. Below, bare-chested bearded warrior Song Lie swings a massive black-iron ghost-head greatblade, unleashing a ten-zhang gale of blade-qi that bisects the fire sea amid cheering onlookers, while Gu Yuan watches serenely from the upper wooden window with a pottery cup"
+    },
+    {
+      "id": "02-003-01",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　酒旗獵獵，折扇化罡",
+      "section_index": 4,
+      "section_heading": "四、折扇輕拂，以巧化罡",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "十丈血色雷蟒刀芒失控劈開青石街道，直撲抱著半截糖葫蘆呆立街心的雙辮小女孩；茶樓簷下月白身影顧淵左手負後、右腕微轉青竹折扇輕拂，無形太極陰陽漩渦於毫釐之間將毀滅刀罡靜音湮滅。",
+      "prompt": "Dramatic rescue in the sunlit shadow of a wooden teahouse colonnade on Zhuque Avenue. A towering ten-zhang blood-red lightning python blade-qi tearing a trench through stone surges toward a terrified little girl with twin braids clutching half a candied hawthorn skewer. Gu Yuan in moon-white Hanfu robes stands calmly beside a wooden pillar, left hand behind his back as a gentle flick of his cyan-bamboo fan spins an air-warping Yin-Yang vortex that silently dissolves the roaring crimson lightning mere inches from the child, startling nearby scarred blade-master Lei Lie"
+    },
+    {
+      "id": "02-003-02",
+      "chapter": 3,
+      "chapter_file": "chap003.md",
+      "chapter_title": "第三章　酒旗獵獵，折扇化罡",
+      "section_index": 5,
+      "section_heading": "五、莫失仁心，孤傲目光",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "百丈外茶樓三層紅木窗櫺旁，雪白束袖劍袍、高綰凌霄流雲髻的洛寒衣凝視樓下緩步遠去的月白背影，冷冽冰眸燃起熾熱戰意；她素手按在粗白布包裹的三尺三寸斷星古劍劍柄，布內隱隱透出銀藍星輝。",
+      "prompt": "Vertical over-the-shoulder portrait inside an elevated mahogany-framed teahouse chamber overlooking sunlit Zhuque Avenue far below. Luo Hanyi, a tall slender cold-elegant sword maiden in pristine snow-white fitted-sleeve sword robes, black hair high-pinned in a sleek cloud bun, watches Gu Yuan's distant receding moon-white silhouette down in the street. Ice-calm eyes ignite with fierce martial curiosity as her pale jade fingers grip the hilt of a coarse white-cloth-wrapped ancient sword radiating a faint pure silver-blue starlight glow through the fabric"
+    },
+    {
+      "id": "02-004-01",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　星脈吐納，初融武意",
+      "section_index": 2,
+      "section_heading": "二、青竹留韻，刀意殘痕",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "未點燭火的幽篁居靜室，清冷月華透過木窗傾瀉在紅木茶几與千年沉香蒲團之上；月白長袍的顧淵盤膝靜坐，右手食指指尖輕點竹骨折扇扇骨頂端那縷如小火蛇般遊走的微弱血色電芒。",
+      "prompt": "Vertical moonlit interior inside a quiet unlit wooden courtyard study. Cool silver moonlight spills through carved lattice windows across a millennium agarwood meditation cushion and a mahogany low table. Gu Yuan in flowing moon-white Hanfu sits cross-legged in serene contemplation, touching one pale index fingertip lightly to the upper rib tip of his resting cyan-bamboo fan, where a hair-thin thread of blood-red lightning sword-qi coils and flickers like a tiny fiery serpent"
+    },
+    {
+      "id": "02-004-02",
+      "chapter": 4,
+      "chapter_file": "chap004.md",
+      "chapter_title": "第四章　星脈吐納，初融武意",
+      "section_index": 5,
+      "section_heading": "五、觸碰枷鎖，暗夜微瀾",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "深夜竹海隨風沙沙作響，顧淵推開雕花木窗負手仰望蒼穹，眼瞳深處金紋與紫紅雷芒共映；遙遠夜空城心聖武廣場燈火如晝，天際高處隱現若隱若現、束縛諸天武聖前路的漆黑無形枷鎖輪廓。",
+      "prompt": "Wide nighttime vista from an open carved wooden window surrounded by a whispering bamboo grove beneath a vast cold moonlit sky. Gu Yuan in moon-white Hanfu robes stands looking skyward with hands behind his back, subtle golden truth-seeing runes and faint crimson lightning glinting within his starry dark eyes. Across the distant glowing metropolis of Tianwu City and torchlit Shengwu Square, ethereal translucent black cosmic chains shimmer faintly across the upper firmament like an invisible world shackle"
+    },
+    {
+      "id": "02-005-01",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　天機引動，青雲新令",
+      "section_index": 1,
+      "section_heading": "一、天機推演，指向東南",
+      "category": "場景／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "清晨微曦透過幽篁居翠竹投下斑駁碎金，青衫隨風微動的顧淵負手立於流泉石池畔凝思；身後晨霧間虛幻浮現萬界樓周天星盤天儀投影，指針鋒銳直指東南未知迷霧方位。",
+      "prompt": "Vertical morning scene beside a clear stone courtyard pool framed by lush green bamboo in pale dawn sunlight. Gu Yuan wears flowing celadon-cyan scholar Hanfu robes swaying gently in morning breeze, standing calmly with hands behind his back as dewdrops drip from bamboo leaves onto dappled bluestone. Behind him in subtle golden-translucent mist floats a phantom ancient bronze celestial armillary sphere whose glowing gold-crimson pointer aims sharply toward the southeast"
+    },
+    {
+      "id": "02-005-02",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　天機引動，青雲新令",
+      "section_index": 4,
+      "section_heading": "四、通天峰頂，九品天道劫",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "青玄界青雲觀通天峰頂黑雲萬里壓城，九品天道水火金丹大劫漩渦狂湧紫電與赤火；月白廣袖法袍、挽青玉髮簪的柳清虛右手緊握青翠青雲祖印、半拔秋水青蓮神劍傲立風雷，對峙雲端兩艘百丈挑釁靈舟。",
+      "prompt": "Epic tribulation atop misty Tongtian Peak in Qingxuan Realm beneath pitch-black storm clouds swirling with violet divine lightning, crimson celestial fire, and fierce black astral winds. Sect-master Liu Qingxu stands resolute in billowing moon-white wide-sleeved Daoist robes with her green-jade hairpin, clutching the glowing emerald Qingyun Ancestral Seal in her right hand while half-drawing emerald-blue lotus sword Qiushui. Below crowd hundreds of kneeling disciples; towering across the clouds hover two colossal hundred-zhang flying spirit warships"
+    },
+    {
+      "id": "02-005-03",
+      "chapter": 5,
+      "chapter_file": "chap005.md",
+      "chapter_title": "第五章　天機引動，青雲新令",
+      "section_index": 5,
+      "section_heading": "五、青雲新令，道門女魁",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "柳清虛"
+      ],
+      "zh_summary": "柳清虛揮秋水青蓮神劍劃出陰陽太極水火劍弧斬碎第九重紫金神雷，霎時三千里紫氣浩蕩東來、九峰枯木抽芽；一顆刻有九道天道水火神紋的無瑕琉璃金丹自她頂門升起，盡顯東華道門女魁首威儀。",
+      "prompt": "Vertical triumphant Xianxia portrait above shattered peak cliffs as rolling three-thousand-li violet auspicious qi sweeps in from the eastern horizon and golden spirit rain revives ancient pines. Snowy-white robed Liu Qingxu lifts emerald-blue lotus sword Qiushui after cleaving the final purple-gold tribulation bolt with a radiant Yin-Yang water-fire sword arc. Above her serene transcendent crown floats a luminous crystal-clear Nine-Grade Golden Core etched with nine rotating water-fire divine runes, projecting peerless sect-master majesty"
+    },
+    {
+      "id": "02-006-01",
+      "chapter": 6,
+      "chapter_file": "chap006.md",
+      "chapter_title": "第六章　論武大會，群雄畢至",
+      "section_index": 1,
+      "section_heading": "一、聖武晨曦，萬人空巷",
+      "category": "建築／場景",
+      "aspect_ratio": "16:9",
+      "characters": [],
+      "zh_summary": "金陽晨曦灑落十里方圓聖武廣場，中央十丈高玄金青石主擂台與四方甲乙丙丁分台氣勢恢宏；廣場外圍十二尊高達百丈、各執重刀長劍或腳踏祥雲的太古武神石雕靜立，十萬武者人山人海戰旗如林。",
+      "prompt": "Grand morning architectural panorama of the ten-li Shengwu Square in Tianwu City bathed in warm dawn sunlight. At the center stands a colossal ten-zhang-high bluestone main martial arena ringed by four smaller sub-arenas over array-carved black-gold paving. Encircling the outer perimeter loom twelve towering hundred-zhang carved stone statues of ancient martial saints hoisting greatblades, swords, and clouds. Steep tiered grandstands packed with a hundred thousand warriors wave dense forests of colorful sect war banners"
+    },
+    {
+      "id": "02-006-02",
+      "chapter": 6,
+      "chapter_file": "chap006.md",
+      "chapter_title": "第六章　論武大會，群雄畢至",
+      "section_index": 2,
+      "section_heading": "二、震天鐘響，武極威儀",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "楚烈天"
+      ],
+      "zh_summary": "北側百丈高台之上，九幽震天古鐘轟鳴震開朝雲；武極殿大長老楚烈天一身深紫色太極武袍、鬚髮皆白、雙眉如雪白鋼刀倒插天穹，負手俯瞰萬人演武場，雙眸電弧與空間微瀾隱現武皇威儀。",
+      "prompt": "Vertical authoritative portrait atop the high northern dais of Shengwu Square beneath a colossal ancient bronze warning bell sending visible golden sound ripples through morning clouds. Martial-Limit Elder Chu Lietian stands before a gold-threaded dragon throne in heavy deep-purple Taiji martial robes, towering like a craggy peak with white hair and beard, steel-blade-like snow-white eyebrows, and subtle sparks of lightning and spatial distortion flickering inside his stern tiger eyes as he surveys the arena below"
+    },
+    {
+      "id": "02-006-03",
+      "chapter": 6,
+      "chapter_file": "chap006.md",
+      "chapter_title": "第六章　論武大會，群雄畢至",
+      "section_index": 4,
+      "section_heading": "四、散修席畔，酒暖觀棋",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "西側冷清散修石階角落，顧淵盤膝坐在粗糙長條青石旁，膝蓋邊置著一壺溫熱燒刀子與青筍乾果，一手輕拍竹扇、一手舉粗陶酒盅靜品，雙眼微泛淡金破妄微光遠觀後方擂台紛亂氣浪。",
+      "prompt": "Vertical portrait in a quiet stone corner of the western rogue-cultivator stands contrasting the distant blurred commotion of fighting arenas. Gu Yuan in neat moon-white woven Hanfu sits calmly cross-legged beside a bare bluestone slab holding a warm clay jug of Shaodaozi liquor and crisp dried shoots, gently tapping his cyan-bamboo fan against one knee while raising a coarse pottery cup, subtle golden rune-glints illuminating his tranquil dark eyes"
+    },
+    {
+      "id": "02-007-01",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　霜刃斷星，寒衣臨凡",
+      "section_index": 2,
+      "section_heading": "二、天外飛仙，踏雪臨凡",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "洛寒衣"
+      ],
+      "zh_summary": "大日高懸下六角白雪驟降，洛寒衣踏白色劍虹如天外飛仙墜落，雪白雲靴輕盈足尖點在十五丈高純青銅戰旗桿頂端；銀絲流雲劍紋白袍與粗白布長劍隨風揚起，半座千步擂台瞬間凝出三寸透藍玄冰。",
+      "prompt": "Vertical dramatic entrance under swirling snow flurries cutting through blazing sunlight above Shengwu Main Arena. Descending along a blinding white sword-rainbow, Luo Hanyi lands tiptoe in snow-white cloud boots atop the slender finial of a fifteen-zhang solid bronze flagpole, wearing silver-cloud-embroidered fitted snow-white sword robes and sleek high cloud bun with a coarse cloth-wrapped sword on her back. Freezing blue-white frost explodes outward from the flagpole base, coating half the vast bluestone arena in thick translucent ice"
+    },
+    {
+      "id": "02-007-02",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　霜刃斷星，寒衣臨凡",
+      "section_index": 3,
+      "section_heading": "三、拔劍三寸，烈陽崩碎",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣"
+      ],
+      "zh_summary": "三十丈狂暴金烏火蟒撲面咬落，凌空墜下的洛寒衣玉手輕按劍柄僅拔劍三寸；薄如蟬翼、泛著深邃銀藍星屑的極寒劍芒瞬間綻放，將赤金火蟒自頭顱至蛇尾一分為二，赤金重鎧狂徒甲冑崩碎吐血飛跌。",
+      "prompt": "Wide high-contrast action scene mid-air above the icy main arena. Plunging gracefully like a lone swan, Luo Hanyi in billowing snow-white sword robes draws her white-cloth-wrapped ancient sword only three inches from its scabbard; a razor-thin blinding silver-blue stardust sword beam erupts from the gap, cleanly slicing a colossal thirty-zhang blazing golden-crow fire python down its spine. Beneath the shattering golden flames and swirling ice mist, a burly crimson-gold armored challenger is blasted backward off the shattered platform"
+    },
+    {
+      "id": "02-007-03",
+      "chapter": 7,
+      "chapter_file": "chap007.md",
+      "chapter_title": "第七章　霜刃斷星，寒衣臨凡",
+      "section_index": 5,
+      "section_heading": "五、收劍入鞘，星芒初動",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "十萬名武者屏息死寂，洛寒衣傲立全面冰封的千步主擂台中央推劍歸鞘，粗白布內泛起微弱純粹銀藍星芒；她迎著飄落冰屑抬眸穿過百丈人海，正與遠處西側散修石階邊微笑舉杯的顧淵視線交會。",
+      "prompt": "Wide atmospheric standoff across the frozen mirror-like bluestone main arena amidst gently falling ice crystals and ten thousand silent spectators. At arena center stands Luo Hanyi in spotless snow-white cloud-embroidered sword robes, sliding her ancient sword back into its sheath as faint silver-blue starlight pulses through the coarse cloth wrapping. Turning her glacial eyes a hundred zhang westward across the stands, she locks gazes with Gu Yuan in moon-white Hanfu casually smiling with his bamboo fan and pottery cup"
+    },
+    {
+      "id": "02-008-01",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　孤傲劍心，拔劍邀戰",
+      "section_index": 2,
+      "section_heading": "二、步步踏雪，穿透人海",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "剛橫掃全場的洛寒衣無視歡呼，執劍步下高台穿過自動左右分開的萬千武者人潮，每步落處在青石階上留下一條筆直晶瑩的寒霜小徑，徑直走向散修角落石條旁搖扇飲酒的青衫月白身影。",
+      "prompt": "Wide cinematic crowd scene at Shengwu Square where thousands of awe-struck martial artists part cleanly to left and right forming a broad corridor. Dressed in pristine snow-white sword robes with her cloth-wrapped sword on her back, Luo Hanyi ascends the rugged western stone stands, every footstep of her white boots leaving a crisp sparkling frost trail up the stairs directly toward relaxed Gu Yuan seated casually in moon-white Hanfu with his bamboo fan and wine cup in the upper corner"
+    },
+    {
+      "id": "02-008-02",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　孤傲劍心，拔劍邀戰",
+      "section_index": 4,
+      "section_heading": "四、純粹劍心，登台邀戰",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "三步之外，洛寒衣俯身反手將粗白布包裹的斷星古劍直直釘入顧淵腳前三寸青石之中，冰潭雙眸燃燒熊熊求道戰意；寒霜裂紋止於鞋底一寸被無形道韻化解，石條後端坐的顧淵合攏折扇淡然微笑。",
+      "prompt": "Intense close confrontation on the western stone steps. Three paces away, tall snow-white-clad Luo Hanyi leans slightly forward, driving her coarse cloth-wrapped ancient sword three inches vertically into the bluestone right before Gu Yuan's feet; frost cracks sprint across the stone before halting abruptly one inch from his shoe sole, her clear icy eyes ablaze with pure seeker's battle-intent. Seated serenely behind the stone slab, Gu Yuan closes his cyan-bamboo fan with a warm appreciative smile"
+    },
+    {
+      "id": "02-008-03",
+      "chapter": 8,
+      "chapter_file": "chap008.md",
+      "chapter_title": "第八章　孤傲劍心，拔劍邀戰",
+      "section_index": 5,
+      "section_heading": "五、杯酒置案，從容登天",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "楚烈天"
+      ],
+      "zh_summary": "顧淵放下酒盅輕展遠山墨畫竹扇，白袍／青衫飄舉間竟無半點真氣外洩、以無形氣勁蓮華承足凌空虛渡蒼穹邁向主擂台，方圓十里元氣為之下沉；身後洛寒衣拔劍化白虹長嘯追隨，高台楚烈天震碎金扶手。",
+      "prompt": "Soaring skyward vista above ten thousand stunned spectators at Shengwu Square. Stepping effortlessly out across empty mid-air on invisible rippling qi-lotus treads with his hands behind his back and his opened ink-mountain bamboo fan resting calmly, Gu Yuan in flowing moon-white and pale-cyan Hanfu ascends gracefully toward the distant main arena as ambient heaven-earth energy dips beneath him. Behind him, Luo Hanyi pulls her sword free and launches skyward as a blazing white rainbow"
+    },
+    {
+      "id": "02-009-01",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　星河撞雪，實戰試錯",
+      "section_index": 2,
+      "section_heading": "二、斷星出鞘，劍域籠罩",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "八根青銅陣柱撐起淡金色九天結界光幕，洛寒衣先天劍骨全開震碎劍上粗布化作漫天齏粉，首度亮出深邃銀藍色、佈滿凹凸星辰古紋的斷星古劍真身；方圓五十丈斷星劍域降臨，百丈銀河劍罡劈裂冰原撲向顧淵。",
+      "prompt": "Spectacular battle inside the vast translucent pale-gold Nine-Heavens Barrier dome supported by eight towering bronze array pillars. Coarse cloth shreds into swirling powder as Luo Hanyi unleashes her innate sword-bone, fully drawing Duanxing—a deep silver-blue meteorite blade etched with raised rotating constellation runes. Her fifty-zhang Sword Domain transforms falling snow into billions of tiny swirling silver-blue qi-blades as she unleashes a blinding hundred-zhang Milky Way cold star-beam cleaving the frozen bluestone arena toward composed Gu Yuan"
+    },
+    {
+      "id": "02-009-02",
+      "chapter": 9,
+      "chapter_file": "chap009.md",
+      "chapter_title": "第九章　星河撞雪，實戰試錯",
+      "section_index": 5,
+      "section_heading": "五、平分秋色，星脈同頻",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "第九十九至一百零八招巔峰對撞！半空人劍合一的洛寒衣化為百丈銀藍星辰彗星俯衝而下；地面右袖下擺撕裂寸許的顧淵右掌推出暗金血氣與青色真元交融的太極陰陽無極神印，刺目白光震裂蒼穹結界頂端。",
+      "prompt": "Climax explosion at the ninety-ninth clash inside the trembling Nine-Heavens golden barrier dome. Plunging vertically from above, breathless snow-white-clad Luo Hanyi merges with silver-blue Duanxing into a blinding hundred-zhang descending star-comet. Stepping firmly on cracked ice below, Gu Yuan in billowing moon-white Hanfu (a small one-inch tear at his right sleeve hem) thrusts forward a spinning Taiji Yin-Yang Wujie seal woven of dark-gold pure-yang blood-qi and cyan immortal aura, blasting white shockwaves that rip a three-zhang tear across the dome sky"
+    },
+    {
+      "id": "02-010-01",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　一語點穴，劍心微瀾",
+      "section_index": 1,
+      "section_heading": "一、殘垣對峙，倔強發問",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "金色大陣化光雨散去後，殘破玄冰主擂台中央青石龜裂；白衣染塵、髮鬢微鬆的洛寒衣持顫抖的銀藍斷星古劍而立，雙頰微白咬唇強忍不甘發問；十丈外袖口破寸的顧淵從容立於冰霧殘垣間，手中素白絲帕拭去指尖寒霜。",
+      "prompt": "Vertical aftermath portrait atop the scarred ice-splattered main arena as golden barrier motes dissolve like fading rain. Luo Hanyi stands proud yet pale, snow-white fitted sword robes dusted with crushed ice, sleek cloud bun slightly loosened with stray locks across her neck, gripping trembling silver-blue Duanxing horizontally while biting her lip in fierce unyielding pride. Across cracked ice trenches in the dim depth of field, Gu Yuan in moon-white Hanfu with a one-inch torn right sleeve cuff wipes frost from his fingertips with a white silk handkerchief"
+    },
+    {
+      "id": "02-010-02",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　一語點穴，劍心微瀾",
+      "section_index": 4,
+      "section_heading": "四、承諾再戰，傲骨歸鞘",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "被一語點破右肩琵琶骨千年隱疾後，洛寒衣眼圈微紅卻脊背如劍般挺直；她於漫天殘雪寒風中錚然推劍入鞘，對白衣／青衫微笑而立的顧淵許下三日後百兵神宮再戰之約，如傲雪白鶴般轉身絕塵。",
+      "prompt": "Vertical character resolution atop the ruined icy arena amidst blowing snowflakes and fierce highland wind. After having her secret right-shoulder meridian flaw diagnosed, snow-white-clad Luo Hanyi stands spine-straight with faintly reddened eyes burning with solemn respect and fierce determination, sliding glowing silver-blue Duanxing firmly back into its scabbard. Facing Gu Yuan's serene encouraging smile across three paces of frost, she exchanges a crisp three-day duel vow like a proud cold white crane ready to soar"
+    },
+    {
+      "id": "02-010-03",
+      "chapter": 10,
+      "chapter_file": "chap010.md",
+      "chapter_title": "第十章　一語點穴，劍心微瀾",
+      "section_index": 5,
+      "section_heading": "五、全場震駭，帝師之名",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "楚烈天"
+      ],
+      "zh_summary": "十萬武者看台掌聲與歡呼震動天武城雲霄；鬚髮皆白、身著深紫太極武袍的武極殿大長老楚烈天親自步下高台，在五步外滿臉敬重向顧淵拱手行禮，青衫微動執扇回禮的顧淵淡然接受「帝師」尊望。",
+      "prompt": "Wide triumphant gathering at the scarred Shengwu Arena beneath clearing snowy skies as a hundred thousand martial spectators erupt in roaring cheers across tiered grandstands. Martial-Limit Elder Chu Lietian in regal deep-purple Taiji martial robes with white beard and blade-like eyebrows strides down to bow his cupped fists in deep respect five paces before composed Gu Yuan, wearing fluttering pale-cyan scholar robes and holding his cyan-bamboo fan while bowing slightly in modest courtesy"
+    },
+    {
+      "id": "02-011-01",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　凶宿伏誅，古仙封魔",
+      "section_index": 1,
+      "section_heading": "一、凶宿偷襲，純陽伏魔",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "血煞老魔",
+        "楚烈天"
+      ],
+      "zh_summary": "論武散場剎那，黑道武王血煞老魔自裁判席下青石地縫破土暴起，墨黑利爪暴漲幽綠屍火與化血鉤偷襲傷員；青衫顧淵背對敵蹤未曾回首，揚袖虛空一叩迸發旭日純陽真罡消融魔爪，半空楚烈天十丈金剛巨印緊隨鎮殺。",
+      "prompt": "Sudden ambush at Shengwu Arena's bluestone steps. Gaunt skeletal Blood-Fiend Elder bursts upward through split stone in blood-stained black robes, ink-black claws flaring with eerie green corpse-fire and a cursed Blood-Melting Hook aimed at a wounded youth. Stepping down calmly without even turning back, cyan-robed Gu Yuan flicks a pale finger from his sweeping sleeve, firing a pure golden sun-like Yang sword-wind that melts the green claws and shatters the hook, while towering purple-robed Chu Lietian slams a colossal ten-zhang golden Vajra palm-seal downward through black smoke"
+    },
+    {
+      "id": "02-011-02",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　凶宿伏誅，古仙封魔",
+      "section_index": 2,
+      "section_heading": "二、仙閣披卷，魔網驚蹤",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "沈玄清"
+      ],
+      "zh_summary": "青玄界青雲禁地萬丈九天藏經閣內，素白月華長裙、挽碧玉簪的太上仙尊沈玄清立於懸浮紫玉書架間；她玉手輕觸泛黃古卷《太素天變錄》，清冷鳳眸震驚倒映出吞噬諸天星辰、標有八十一處魔樞節點的恐怖黑網圖騰。",
+      "prompt": "Vertical mystic portrait inside the towering Nine-Heavens Scripture Pavilion in Qingxuan Realm, where endless violet-jade bookshelves float amidst revolving stardust mist. Regal mature immortal beauty Shen Xuanqing stands barefoot on jade in snow-white moon-splendor Daoist robes with black hair pinned by a single emerald-jade hairpin, faint crimson flush touching her alabaster face as her trembling fingers touch a floating ancient silk scroll. Reflected clearly in her startled phoenix eyes swirls a star map engulfed by a pitch-black web of eighty-one demonic nodes"
+    },
+    {
+      "id": "02-011-03",
+      "chapter": 11,
+      "chapter_file": "chap011.md",
+      "chapter_title": "第十一章　凶宿伏誅，古仙封魔",
+      "section_index": 3,
+      "section_heading": "三、古鼎揭秘，九天封魔",
+      "category": "建築／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "沈玄清"
+      ],
+      "zh_summary": "青雲後山地底數千丈靈淵靈霧如海，百丈太乙精金鎮靈九華鼎沉浮其間；鼎座萬年靈泥剝落，露出數百丈星隕鐵古仙陣盤，九條如龍鎖鏈刺入虛空鎖住刻著「九天封魔」四字的遠古石碑，素白身影沈玄清振袖拓印秘圖。",
+      "prompt": "Subterranean revelation deep beneath Qingyun Ancestral Spirit Vein amidst seas of luminous spiritual mist. Floating above cascading spirit springs towers the hundred-zhang golden-bronze Zhenling Jiuhua Cauldron; beneath its crumbling ancient mud pedestal spreads an immense hundred-zhang celestial meteorite-iron formation etched with ancient runes, where nine dragon-thick iron chains pierce into spatial rifts binding a golden stone stele carved with antique runes. Standing tiny before the colossal ancient sealing array, white-robed Shen Xuanqing raises one sleeve to copy the patterns onto a jade slip"
+    },
+    {
+      "id": "02-012-01",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　千峰器海，萬兵同鳴",
+      "section_index": 1,
+      "section_heading": "一、器海初臨，寒梅遇扇",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "段百狂",
+        "洛寒衣"
+      ],
+      "zh_summary": "南嶺太古活火山口赤霞漫天、懸崖插滿萬千名兵如鋼鐵狂林；背負七尺暗紅巨錘、赤膊銘金火符紋的百兵宮主段百狂豪笑引路，淡青長衫執扇的顧淵纖塵不染，擦肩迎面而來在熱浪中踏出十丈冰霜雪路的銀簪白衣洛寒衣。",
+      "prompt": "Grand entrance up the blazing red stone steps of Hundred-Armory Palace carved inside an ancient South Ridge volcano crater whose surrounding red cliffs bristle with tens of thousands of inlaid blades, spears, and giant axes. Bare-chested giant forge-master Duan Baikuang, etched with dark-gold fire runes and carrying a seven-foot crimson hammer on his back, laughs heartily beside poised Gu Yuan in spotless pale-cyan Hanfu untouched by heat. Coming opposite, snow-white-clad Luo Hanyi with a silver sword hairpin carves a crisp ten-zhang frost corridor through the sulfur heatwaves"
+    },
+    {
+      "id": "02-012-02",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　千峰器海，萬兵同鳴",
+      "section_index": 2,
+      "section_heading": "二、雙色天池，炎戟懾狂",
+      "category": "建築／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "段百狂",
+        "洛寒衣"
+      ],
+      "zh_summary": "七十二座百丈黑耀玄晶火柱環繞數千丈火山巨坑，幽藍寒魄液與暗金真金髓在天池內呈太極雙色旋流，上空懸浮炎龍破天戟等百柄通靈神兵；紅袍赤雲子十丈火蟒遭戰戟震退吐血，高台段百狂與觀景台洛寒衣注視淡青步入的顧淵。",
+      "prompt": "Wide volcanic caldera arena of the Spirit-Weapon Trial Pool ringed by seventy-two hundred-zhang black crystal pillars projecting roaring crimson-gold fire beams across the sky. Inside the basin swirls a colossal Yin-Yang vortex of icy cobalt spirit liquid and molten dark-gold essence beneath hundreds of hovering heirloom blades and a blazing Flame-Dragon Halberd at the center. Crimson-robed Elder Chiyunzi stumbles back spitting blood from his shattered ten-zhang fire python as Gu Yuan descends the white-marble steps watched by Duan Baikuang and cold Luo Hanyi"
+    },
+    {
+      "id": "02-012-03",
+      "chapter": 12,
+      "chapter_file": "chap012.md",
+      "chapter_title": "第十二章　千峰器海，萬兵同鳴",
+      "section_index": 3,
+      "section_heading": "三、萬兵朝宗，星盤裂隙",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "段百狂",
+        "洛寒衣"
+      ],
+      "zh_summary": "顧淵負手立於天池石磯眼閃星芒，雙色靈液翻起百丈驚濤；連綿百里千峰器海十萬古刀殘劍齊齊自岩壁震拔半寸、刀尖俯首朝拜，洛寒衣死按鞘內狂顫噴吐十丈星輝的斷星古劍，池底更暗現一絲太古星盤血裂黑煙。",
+      "prompt": "Awe-inspiring 'Myriad Weapons Paying Homage' spectacle at the twin-colored Trial Pool. Standing calmly on a lakeside rock in fluttering pale-cyan robes, Gu Yuan sparks with faint starry pupil-light as the cobalt-gold pool surges in giant waves and tens of thousands of ancient blades, halberds, and swords embedded across miles of crimson cliffs vibrate half-unsheathed, all tilting tips downward in reverence toward him. Beside the stands, Luo Hanyi sweats holding down her quivering starlight-spouting sword, while red cracks seep faint black smoke deep beneath the caldera"
+    },
+    {
+      "id": "02-013-01",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　斷星之謎，道心昇華",
+      "section_index": 1,
+      "section_heading": "一、月夜劍閣，寒衣求醫",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "懸崖之巔迎賓劍閣月色如洗，窗外雲海與洗劍冷泉倒映千峰刃光；淡青長衫的顧淵盤坐紫砂煮茗的青玉几前，對面蒲團上的勝雪白衣少女洛寒衣垂眸微帶淚霧，雙手將劍鞘泛起妖異暗紅微光的斷星古劍平置案上求醫。",
+      "prompt": "Moonlit cliffside Guest Sword Pavilion overlooking swirling sea-clouds and a distant washing pool reflecting thousands of cold canyon blades. Inside beside a steaming dark-clay spirit-tea brazier on a cyan-jade table, calm pale-cyan-robed Gu Yuan holds a jade cup facing Luo Hanyi, kneeling gracefully on a cushion in snow-white silk sword robes with silver hairpin and blue sword-tassel. Tears misting her usually cold eyes, she places the scabbarded Duanxing sword flat between them, its white wrap pulsing uneasily with sinister dark-crimson light and flickering sapphire hilt crystals"
+    },
+    {
+      "id": "02-013-02",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　斷星之謎，道心昇華",
+      "section_index": 2,
+      "section_heading": "二、破妄窺凰，道心問罪",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "顧淵雙指點劍彈指鎮壓紅光，透視神識倒映出斷星古劍星核深處慘遭數十條漆黑魔煞倒刺緊纏的一尊百丈殘破遠古星光天凰；道心震動溢出一絲唇血的洛寒衣扶心低首，青年自窗前月光中移步扶住她香肩坐於身後。",
+      "prompt": "Mystical night study interior bathed in silver moonlight as Gu Yuan in pale-cyan Hanfu presses two fingers to Duanxing's hilt with golden truth-seeing star-wheels spinning in his pupils. Above the blade shimmers a translucent spirit projection of the sword's inner core: a majestic hundred-zhang starry celestial phoenix coiled in dark corners, wings tattered and bound by dozens of sinister living black abyssal thorns. Stricken by her bond with the sword, pale Luo Hanyi presses a hand to her heart with a crimson trace at her lip as Gu Yuan steps tenderly to steady her shoulders"
+    },
+    {
+      "id": "02-013-03",
+      "chapter": 13,
+      "chapter_file": "chap013.md",
+      "chapter_title": "第十三章　斷星之謎，道心昇華",
+      "section_index": 3,
+      "section_heading": "三、星力滌煞，道心昇華",
+      "category": "雙修情節／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "月華將並坐蒲團的二人身影緊緊相疊；顧淵右手按住古劍、左手穿過少女如瀑青絲精準按在她右後背琵琶骨，兩道奔騰純陽星河湧入洗滌魔血黑箭射出窗外，璀璨太古星輝籠罩輕咬下唇耳垂染紅的洛寒衣，助她破開瓶頸。",
+      "prompt": "Glowing ethereal healing resonance in the moonlit wooden pavilion where moonlight weaves two overlapping silhouettes. Seated directly behind consenting adult beauty Luo Hanyi, cyan-robed Gu Yuan rests his right palm atop Duanxing on the table while his left palm passes gently beneath her cascading ink-black hair onto the back of her snow-white silk-clad right shoulder blade. Twin rivers of warm golden star-qi surge through both blade and meridian, expelling dark poisonous black-mist arrows out the half-open window into the moonlit canyon while pure radiant starlight washes her softly blushing face"
+    },
+    {
+      "id": "02-014-01",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　黑煞襲山，祭壇劇變",
+      "section_index": 1,
+      "section_heading": "一、黑煞襲山，閣內辨蹤",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "千丈地裂巨響震碎迎賓劍閣雕花楠木窗櫺！一襲勝雪白衣的洛寒衣橫抱新生斷星古劍跨前半步護於案前，與雙瞳金輪旋轉、淡青長衫獵獵作響的顧淵並肩望向窗外洞穿七十二重火陣、直衝夜空的百丈漆黑魔煞巨柱，隨即化青白雙虹撲向後山。",
+      "prompt": "Explosive midnight disaster seen through shattered nanmu lattice windows of the cliffside pavilion as wooden splinters fly in hot black gale winds. Snow-white-clad Luo Hanyi steps forward half a pace holding luminous reborn Duanxing protectively, standing alongside pale-cyan-robed Gu Yuan whose robes billow wildly as golden star-wheels spin in his eyes piercing the earth. Across the volcanic gorge outside, a colossal hundred-zhang pitch-black demonic pillar erupts straight through seventy-two glowing crimson protective barriers into the starry sky"
+    },
+    {
+      "id": "02-014-02",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　黑煞襲山，祭壇劇變",
+      "section_index": 2,
+      "section_heading": "二、魔尊臨壇，狂錘垂危",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "厲九幽",
+        "段百狂"
+      ],
+      "zh_summary": "地底三千丈沸騰岩漿火海之上，形如乾屍、猩紅滾邊黑魔袍的幽冥教大長老厲九幽眼燃森白鬼火凌空傲立，右手傾倒魔骨玉瓶黑血腐蝕中央青銅星盤祭壇，左手遮天百丈魔眼鬼爪壓頂，把胸口深陷冒黑煙的段百狂砸凹護法青銅巨鼎。",
+      "prompt": "Hellish subterranean magma cavern three thousand zhang underground beneath jagged black-iron stalactites. Hovering above a sinking ancient bronze star-armillary altar suspended over boiling crimson lava, gaunt corpse-like abyssal Elder Li Jiuyou in crimson-trimmed black demon robes with pale ghost-fire eyes pours viscous black blood from a skull-carved crimson vial while summoning a hundred-zhang obsidian claw studded with crimson eyes. Crashed into a dented giant bronze cauldron below, bare-chested forge-master Duan Baikuang coughs black blood from a festering black palm-wound across his chest"
+    },
+    {
+      "id": "02-014-03",
+      "chapter": 14,
+      "chapter_file": "chap014.md",
+      "chapter_title": "第十四章　黑煞襲山，祭壇劇變",
+      "section_index": 3,
+      "section_heading": "三、雪劍破爪，蟒令現形",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵",
+        "段百狂",
+        "厲九幽"
+      ],
+      "zh_summary": "洛寒衣化作白虹銀河自溶洞穹頂直劈而下，一劍斷星斬碎百丈黑爪並凝出漫天冰霜護住段百狂；淡青長衫的顧淵凌空踏至「啪」地一腳踩碎偷襲黑袍半步武皇墜入熔岩，俯身於焦黑殘骸中夾起刻著三爪金蟒與「翊」字的深海玄鐵暗令。",
+      "prompt": "Dramatic twin rescue in the molten-lit underground cavern. Plunging through a ceiling fissure like a blinding silver-blue snow rainbow, Luo Hanyi cleaves the giant demonic claw apart in bursts of crystalline frost, landing between wounded Duan Baikuang and masked black-robed assassins. Simultaneously appearing mid-air, cyan-robed Gu Yuan snaps his fan shut and stomps an ambushing assassin down into lava before bending to pinch a scorched deep-iron imperial token carved with a three-clawed golden python and ancient seal from the altar ashes"
+    },
+    {
+      "id": "02-015-01",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　劍引流星，並肩破陣",
+      "section_index": 1,
+      "section_heading": "一、背脊相託，算盡連斬",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "段百狂"
+      ],
+      "zh_summary": "崩碎青銅祭壇正中，袖角帶血的勝雪洛寒衣與搖扇破妄、金輪閃耀的淡青顧淵**緊緊背靠著背**並肩禦敵，護住身後傷重長老；星光流星劍瀑與純陽折扇勁氣交織，瞬息將撲來的六名眼現血紅、揮舞白骨毒火的狂化魔宗大宗師凍成冰雕墜入火海。",
+      "prompt": "Thrilling back-to-back tactical stand atop the crumbling bronze magma-cavern altar behind battered Duan Baikuang. Pale-cyan-robed Gu Yuan, spinning golden truth-seeing star-wheels in his eyes while snapping his cyan-bamboo fan to disperse eerie green poison flames, stands pressed spine-to-spine with snow-white-clad Luo Hanyi whose torn sleeve bears faint bloodstains. Guided by his instant predictions, her silver-blue Duanxing unleashes cascading meteor-ice arcs that freeze and shatter six berserk red-eyed demon grandmasters mid-leap into the fiery abyss below"
+    },
+    {
+      "id": "02-015-02",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　劍引流星，並肩破陣",
+      "section_index": 2,
+      "section_heading": "二、星拳撼印，流星貫魔",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "厲九幽"
+      ],
+      "zh_summary": "厲九幽召喚百丈三頭六臂青面魔神虛影壓下百丈血煞魔印；跨步護前的顧淵周身透出太古星辰琉璃光澤，嘴角溢出一絲淡金仙血卻以一記右拳硬撼轟開三寸星光裂縫，身化白虹流星的洛寒衣順縫挺劍貫穿魔尊心脈化作漫天飛灰。",
+      "prompt": "Peak combo finisher inside the quaking cavern. Behind frenzied Li Jiuyou rises a colossal hundred-zhang three-headed six-armed green-faced demon phantom slamming down a hundred-zhang blood-crimson palm seal. Stepping boldly ahead of Luo Hanyi, pale-cyan-robed Gu Yuan blazes with crystalline star-glazed skin, a faint drop of pure gold blood at his lip as his right punch cracks a radiant three-inch starry rift straight through the giant palm; seizing the split-second opening, Luo Hanyi turns into a streaking white star-comet piercing cleanly through Li Jiuyou's heart"
+    },
+    {
+      "id": "02-015-03",
+      "chapter": 15,
+      "chapter_file": "chap015.md",
+      "chapter_title": "第十五章　劍引流星，並肩破陣",
+      "section_index": 3,
+      "section_heading": "三、餘燼重逢，萬界碑現",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "段百狂"
+      ],
+      "zh_summary": "魔灰消散，顧淵輕拭唇角金血含笑對上前輕扶他衣袖、微帶薄紅心疼相望的洛寒衣；後方段百狂與長老跪地泣謝，而西北角塌陷岩壁之間露出一座佈滿刀痕銅鏽、以諸天仙篆深深烙印【萬界】二字的太古青銅巨碑。",
+      "prompt": "Poignant quiet victory inside the scorched cavern overlooking settled magma glow. Pale-cyan-robed Gu Yuan wipes a faint golden trace from his lip with a gentle reassuring smile as Luo Hanyi, snow-white robes stained softly with battle dust and eyes filled with tender concern, steps up to hold his sleeve. Behind weeping kneeling elders and Duan Baikuang, a collapsed northwest terrace edge reveals an ancient battle-scarred colossal bronze stele deeply engraved with two glowing primordial characters for 'Myriad Realms'"
+    },
+    {
+      "id": "02-016-01",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　太古星盤，萬界銘文",
+      "section_index": 1,
+      "section_heading": "一、秘辛託付，步登古壇",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "段百狂",
+        "洛寒衣"
+      ],
+      "zh_summary": "高達數丈的【萬界】青銅古碑矗立岩壁，狂暴極陽熔岩繞碑三尺溫順流淌；傷痕累累的段百狂率長老撩袍屈膝下拜，淡青長衫的顧淵揮袖以柔和無形力道虛托眾人起身，隨即轉身孤傲步向染滿魔血的太古青銅星盤祭壇，身後洛寒衣收劍凝眸。",
+      "prompt": "Solemn ancient secret beneath the red magma cavern as swirling lava respectfully parts three chi around a towering patina-covered bronze stele carved with 'Myriad Realms'. Blood-stained forge-master Duan Baikuang and surviving elders drop to their knees bowing deeply, gently lifted by an unseen soft breeze from a flick of cyan-robed Gu Yuan's sleeve. Calmly turning toward the blackened bronze star-plate altar stained by abyssal blood, Gu Yuan ascends the steps while snow-white-clad Luo Hanyi watches quietly with sheathed Duanxing"
+    },
+    {
+      "id": "02-016-02",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　太古星盤，萬界銘文",
+      "section_index": 2,
+      "section_heading": "二、神工歸位，星海重塑",
+      "category": "建築／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "段百狂",
+        "洛寒衣"
+      ],
+      "zh_summary": "顧淵停步青銅星盤中央，抬手將樓主真靈印記化作純澈太初星輝印入陣眼！霎時千丈漆黑溶洞化為深邃宇宙星海，崩石倒懸、岩漿轉為溫潤火玉長河，穹頂鋪展出以日月星辰為爐的萬界「神工鑄兵殿」太古星圖。",
+      "prompt": "Breathtaking cosmic transformation inside the colossal underground volcano cavern. Standing calmly before the central zhang-wide bronze star-armillary disk, cyan-robed Gu Yuan presses a luminous primordial star-seal into the core socket. Instantly, the dark cavern blooms into a shimmering starry universe where shattered stones float weightlessly, boiling lava turns into luminous flowing fire-jade rivers, and the cavern vault unfolds a grand ancient celestial blueprint of the Myriad Realms Forge Hall smelting suns and moons above prostrate Duan Baikuang and entranced Luo Hanyi"
+    },
+    {
+      "id": "02-016-03",
+      "chapter": 16,
+      "chapter_file": "chap016.md",
+      "chapter_title": "第十六章　太古星盤，萬界銘文",
+      "section_index": 3,
+      "section_heading": "三、血線指京，魔蟒現兆",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "段百狂"
+      ],
+      "zh_summary": "青銅星盤光斂剎那，底層裂隙驟射一道刺目暗紅因果血線貫穿岩壁指向極北，於半空幻化為張牙舞爪的三爪金蟒隨即被無盡黑煞同化為太古魔蟒；立於一青一白並肩的顧淵輕撫掌中【翊】字玄鐵令，謝絕段百狂請戰獨視北方。",
+      "prompt": "Chilling prophetic omen just as the restored bronze star-disk dims. From a deep underlying crack shoots a piercing crimson causal blood-line piercing northward through the cavern vault, coalescing mid-air into a fierce three-clawed golden python instantly swallowed and warped by surging black miasma into an abyssal demon serpent. Cyan-robed Gu Yuan fingers the scorched dark-iron python token calmly while snow-white-clad Luo Hanyi flashes swiftly beside him gazing frostily north ahead of eager Duan Baikuang"
+    },
+    {
+      "id": "02-017-01",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　商盟崛起，萬界重聚",
+      "section_index": 1,
+      "section_heading": "一、萬寶立盟，紅顏應召",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "慕容玥"
+      ],
+      "zh_summary": "青玄界落霞仙城萬寶閣暖玉內室，緋紅暗金留仙長裙的慕容玥斜倚雕鳳暖榻輕撫開蓋紫金寶匣，匣內靜躺著泛淡藍微光、銘刻奇異蛛網電路紋路的未知星紋晶石與合金構件；龍涎香煙間她光潔眉心紅顏印記陡綻璀璨混沌星輝。",
+      "prompt": "Sumptuous candlelit inner chamber of Wanbao Pavilion in Luoxia Immortal City, Qingxuan Realm, drifting with curling dragon-saliva incense. Alluring merchant leader Murong Yue in a crimson gold-embroidered Liuxian flowing gown and swaying golden-jade hairpins sits poised beside a glowing open purple-gold sea-metal chest holding unfamiliar faintly blue-glowing star-patterned crystals and alien alloy circuits like spiderweb pathways. Lost in longing thoughts, the subtle star-anchor sigil at the center of her smooth forehead suddenly blazes with radiant chaos starlight"
+    },
+    {
+      "id": "02-017-02",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　商盟崛起，萬界重聚",
+      "section_index": 2,
+      "section_heading": "二、乾坤重聚，仙武共謀",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "萬界樓樞紐大殿混沌星河如瀑垂落，歸來的淡青顧淵展開雙臂擁抱重聚的柳清虛與慕容玥，迎向溫婉微笑的沈玄清；隨後四人圍坐萬載溫玉雲床共商諸天，案上鋪開《太素天變錄》黑網古陣圖、三爪金蟒暗令與神秘星晶。",
+      "prompt": "Warm joyful reunion atop the towering white-jade Qiankun Dao Platform inside the grand hall of the Myriad Realms Pavilion beneath waterfalls of swirling starlight. Cyan-robed Gu Yuan smiles affectionately as he welcomes crimson-gowned Murong Yue and snow-white Daoist-robed Liu Qingxu alongside serene moon-white-clad Shen Xuanqing. Later seated together around a warm jade cloud-bed, the four share intelligence over ancient black-web sealing diagrams, the dark-iron three-clawed python token, and glowing blue star-circuit crystals"
+    },
+    {
+      "id": "02-017-03",
+      "chapter": 17,
+      "chapter_file": "chap017.md",
+      "chapter_title": "第十七章　商盟崛起，萬界重聚",
+      "section_index": 3,
+      "section_heading": "三、星幕交泰，破虛赴京",
+      "category": "雙修情節／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "乾坤道台純淨星辰光幕化作朦朧輕紗籠罩溫玉雲床，緋紅、雪白與素月羅裳輕曳間，四位成年道侶完成陰陽乾坤共鳴並促成青玄天道反哺（修復度跳升至 30/10000）；隨即柳清虛含笑為整理好衣冠的青衫顧淵正領，送別他獨步邁入二號青銅星漩。",
+      "prompt": "Sacred ethereal double-cultivation harmony veiled behind a shimmering translucent curtain of starry chaos light over the warm jade cloud-bed. Flowing silk drapery of crimson, snow-white, and moon-splendor hues interleaves gently as four consenting adults harmonize pure yin-yang essence, pouring radiant golden feedback streams into the Qiankun Dao Platform's glowing restoration core. Beside the bronze Number-Two Star Gate afterward, serene Liu Qingxu tenderly adjusts the collar of departing pale-cyan-robed Gu Yuan as Shen Xuanqing and Murong Yue bid warm farewell"
+    },
+    {
+      "id": "02-018-01",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　承天雄京，深宮暗流",
+      "section_index": 1,
+      "section_heading": "一、雄京氣象，正陽論局",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "深秋大乾皇都承天京巍峨氣象震撼人心！逾百丈黑耀玄武岩城垣盤踞如墨龍、誅神重弩森列烽火台、九天雲海巡天雷舟巡弋、蒼穹倒扣浩瀚紫金龍氣玉碗；正陽大道白玉磚上，淡青搖扇顧淵與銀簪勝雪負劍洛寒衣並肩邊走邊密語。",
+      "prompt": "Magnificent autumn arrival before Chengtian Capital of the Great Qian Dynasty. Looming hundred-zhang black basalt-iron city walls stretch like a sleeping black dragon under snapping dragon banners, lined with heavy rune-crossbows as colossal bronze Thunder Airships patrol stormy golden skies beneath an immense translucent dome of purple-gold imperial dragon qi. Strolling along the ten-zhang white-marble Zhengyang Imperial Avenue below, pale-cyan-robed Gu Yuan waves his cyan-bamboo fan calmly while conversing closely with snow-white-clad sword maiden Luo Hanyi"
+    },
+    {
+      "id": "02-018-02",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　承天雄京，深宮暗流",
+      "section_index": 2,
+      "section_heading": "二、蟒衛攔關，雪劍生寒",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "正陽門御道突生殺機，八尺黑鐵重甲、胸繡三爪金蟒的統領趙虎狂笑揮闊刀砸碎玉磚，數十名黑蟒衛死士潮湧壓下丈二幽藍血槽破罡長槍陣；勝雪白衣洛寒衣怒意冰封御道一步橫身護前，斷星古劍出鞘清鳴掀捲萬丈霜霧。",
+      "prompt": "Tense gate blockade before Zhengyang Gate's white-marble avenue as terrified travelers scramble back. Towering eight-foot Commander Zhao Hu in black heavy armor embossed with a three-clawed golden python smashes the stone with a broad saber, unleashing dozens of ruthless black-armored guards leveling twelve-foot blue-grooved qi-piercing spears. Stepping fearlessly ahead of calm cyan-robed Gu Yuan, frost-faced Luo Hanyi in billowing snow-white sword robes draws Duanxing slightly, freezing the imperial avenue in crystalline white frost against dark-steel spearpoints"
+    },
+    {
+      "id": "02-018-03",
+      "chapter": 18,
+      "chapter_file": "chap018.md",
+      "chapter_title": "第十八章　承天雄京，深宮暗流",
+      "section_index": 3,
+      "section_heading": "三、天令碎槍，地脈窺魔",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "槍尖距身三尺之際，顧淵輕撫洛寒衣手背並自青袖擲出黑沉【百兵天令】！暗紅百兵始祖炎威震得數十精鋼長槍寸碎融鐵，趙虎胸甲深陷半尺雙膝跪穿御道；入城後顧淵破妄金眸洞穿千丈地底，驚見一條太古骨刺黑魔蟲正大口啃噬紫金真龍命脈逆鱗。",
+      "prompt": "Two-layered dramatic power reveal at Zhengyang Gate. Resting one reassuring hand atop Luo Hanyi's sword hand, cyan-robed Gu Yuan flicks a heavy black-iron 'Hundred-Armory Heaven Token' whose roaring crimson forge-aura melts dozens of steel spears into glowing filings and slams armored Commander Zhao Hu onto shattered knees cracking the marble road beneath the hovering token. Beyond the gate ahead, subtle split-view vision from Gu Yuan's golden-rune pupils reveals an obsidian thorny abyssal worm gnawing deep beneath Chengtian's luminous purple-gold dragon vein"
+    },
+    {
+      "id": "02-019-01",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　鳳目含威，帝女邀宴",
+      "section_index": 1,
+      "section_heading": "一、攬月水榭，帝女試威",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月",
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "夜色深沉，天策府太液池畔百盆金絲寒菊簇擁著深海夜光珠映照的【攬月水榭】；主榻上暗紅描金玄鳥雲錦長袍、戴九尾金鳳銜珠玉簪的姬明月鳳眸迸發紫電帝威審視試探，右側青衫顧淵慵懶執盞微笑品醪，左側勝雪洛寒衣橫劍冷肅端坐。",
+      "prompt": "Nocturnal imperial elegance inside Lanyue Waterside Pavilion surrounded by calm Taiye Pond, golden silk autumn chrysanthemums, and pearl palace lanterns. Reclining atop a purple-gold nine-phoenix divan in regal crimson gold-embroidered Xuanniao court robes and nine-phoenix golden pearl hairpin, elder princess Ji Mingyue fixes Gu Yuan with sharp lightning-glinting phoenix eyes filled with intimidating majesty while caressing a white-jade wine cup. Opposite her, pale-cyan-robed Gu Yuan reclines lazily savoring imperial wine beside cold snow-white-clad Luo Hanyi resting her hand on Duanxing"
+    },
+    {
+      "id": "02-019-02",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　鳳目含威，帝女邀宴",
+      "section_index": 2,
+      "section_heading": "二、一叩弭殺，紫龍應脈",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月"
+      ],
+      "zh_summary": "顧淵食指於青玉案輕叩「篤」地弭散滿殿森然殺氣紫電，隨即起身與走下御階端金盤御酒敬客的暗紅錦袍姬明月近身相對；近距剎那帝女體內暴躁反噬的紫霄真龍血脈竟溫順浮現紫金小龍虛影共鳴，令絕世女帝首次為之失神戰慄。",
+      "prompt": "Magnetic intellectual tension inside Lanyue Pavilion after cyan-robed Gu Yuan casually taps one finger on a cyan-jade table, silently calming all surrounding violet lightning pressure. Stepping down from the dais bearing a golden tray of imperial wine cups in crimson gold-trimmed robes, haughty Ji Mingyue pauses half a pace away as her turbulent inner Purple-Cloud True Dragon bloodline resonates warmly toward him—a delicate violet-gold lightning dragon phantom coiling serenely around her aura, making the poised imperial beauty tremble slightly in startled awe"
+    },
+    {
+      "id": "02-019-03",
+      "chapter": 19,
+      "chapter_file": "chap019.md",
+      "chapter_title": "第十九章　鳳目含威，帝女邀宴",
+      "section_index": 3,
+      "section_heading": "三、玉匙結盟，九鐘血警",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月",
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "侍衛退盡，姬明月自錦袖雙手捧出紫金龍晶雕琢的三寸【玄龍玉匙】遞入顧淵掌心結盟，絕美容顏才因觸指泛起微霞，遠處紫禁城摘星樓陡響九聲喪鐘，滔天漆黑魔焰自皇宮御花園沖霄撕裂並染紅秋夜圓月。",
+      "prompt": "Abrupt shift from tender secret alliance to imperial crisis inside Lanyue Pavilion. Holding out a glowing three-inch purple-gold dragon-crystal 'Mystic Dragon Jade Key', crimson-robed Ji Mingyue flashes faint surprise blush as her fingers touch cyan-robed Gu Yuan's palm—only for her face to go cold with fury, shattering a jade cup in her grip as nine distant warning bells toll and pitch-black demonic flames erupt across distant Imperial Forbidden City rooftops, splitting and staining the bright autumn full moon crimson red while Luo Hanyi rises alertly"
+    },
+    {
+      "id": "02-020-01",
+      "chapter": 20,
+      "chapter_file": "chap020.md",
+      "chapter_title": "第二十章　血夜變宮，三王之亂",
+      "section_index": 1,
+      "section_heading": "一、鐘鳴血雨，女武披鎧",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月",
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "九龍驚神鐘響徹血雨夜空，皇宮西北地脈探出千丈魔爪；聞訊震怒的姬明月身後升起百丈紫霄九爪雷龍，玉手撕裂褪去暗紅宮袍顯露龍首吞口【紫金真龍戰鎧】與九龍鳳翅鎏金盔，按住鎮國神劍紫電奔雷與青衫顧淵、出鞘寸許的洛寒衣並肩奔赴血夜皇城。",
+      "prompt": "Dramatic battle transformation inside shattering Lanyue Pavilion beneath blood-red autumn rain and roaring warning bells from distant Star-Plucking Tower. Tearing away her crimson outer court robes as a colossal hundred-zhang purple-gold nine-clawed lightning dragon roars behind her, Ji Mingyue reveals fitted purple-gold True-Dragon battle armor with dragon-maw chestplate, nine-dragon gold-winged helmet, and lightning sword Zidian Benlei. Standing ready beside calm pale-cyan-robed Gu Yuan and white-clad Luo Hanyi half-drawing glowing Duanxing, the trio prepares to streak toward the burning Forbidden City"
+    },
+    {
+      "id": "02-020-02",
+      "chapter": 20,
+      "chapter_file": "chap020.md",
+      "chapter_title": "第二十章　血夜變宮，三王之亂",
+      "section_index": 2,
+      "section_heading": "二、血階對峙，萬魂壓境",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月",
+        "洛寒衣",
+        "姬凌翊"
+      ],
+      "zh_summary": "紫宸殿前九百階漢白玉御階血霧漫天！殿頂左臉爬滿漆黑魔紋的三皇子姬凌翊以黑鱗魔爪托著滴血魔藤纏繞的傳國玉璽癲笑，三位灰白骨袍魔煞太上長老催動數百丈漆黑【萬魂煞陣】壓碎雷霆；階下紫金鎧姬明月與勝雪洛寒衣身側，淡青顧淵雙眼燃起純陽金色星瞳踏階迎敵。",
+      "prompt": "Monumental night standoff on the blood-slick nine-hundred-step white-marble staircase before Zichen Palace. At the summit amidst five myriad black-armored rebels and skull-masked cultists stands twisted Third Prince Ji Lingyi in golden python robes and nine-tassel crown, left face crawling with writhing black devil markings as his scaled claw lifts an imperial jade seal bound in bleeding black thorns. Flanking three skeletal bone-robed demon elders summoning a towering Ten-Thousand Souls Miasma Array full of screaming black faces, armored Ji Mingyue and white-clad Luo Hanyi watch cyan-robed Gu Yuan step calmly upward with blazing golden sun-pupils"
+    },
+    {
+      "id": "02-021-01",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　紫霄破煞，龍雀齊鳴",
+      "section_index": 1,
+      "section_heading": "一、琉璃擒龍，一掌破煞",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月",
+        "洛寒衣",
+        "姬凌翊"
+      ],
+      "zh_summary": "九百階漢白玉梯正中，淡青顧淵單手施展「大周天擒龍手」！夜空墨雲撕裂降下一隻方圓百丈、由純陽星火交織且掌心旋轉太極道輪的琉璃星辰巨手，一把捏爆萬魂煞陣陣盤與三眼魔魂巨首，三位骨袍老魔震血撞飛金柱，全城亮如白晝。",
+      "prompt": "Staggering celestial strike lighting up Chengtian City like daylight above Zichen Palace's nine-hundred marble steps. Cyan-robed Gu Yuan raises one hand calmly, tearing apart the ink-black sky as a colossal hundred-zhang translucent star-glazed hand woven of golden pure-yang fire and spinning starry Taiji runes descends, effortlessly gripping and crushing the giant blood-miasma array disk and three-eyed demon skull. Three bone-robed elders blast backward bleeding against gilded dragon pillars while stunned Ji Lingyi collapses at the top ahead of awed Ji Mingyue and Luo Hanyi"
+    },
+    {
+      "id": "02-021-02",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　紫霄破煞，龍雀齊鳴",
+      "section_index": 2,
+      "section_heading": "二、龍雷清逆，霜劍封喉",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月",
+        "洛寒衣",
+        "顧淵",
+        "姬凌翊"
+      ],
+      "zh_summary": "魔陣破滅剎那三重立體合擊並起！中軍紫金鎧姬明月背後升起紫金神環、率玄甲天策近衛並揮紫電奔雷化雷霆神龍斬穿階頂叛首；側翼白衣洛寒衣步步生蓮，斷星霜線於十餘名魔修咽喉凝出冰晶霜花；顧淵拂袖一縷金芒指風穩穩點碎失控自爆的魔化玉璽黑藤。",
+      "prompt": "Triple coordinated counter-assault surging up the nine-hundred-step Zichen Palace stairs. In the center, radiant Ji Mingyue in purple-gold True-Dragon armor with a blazing halo leads armored royal guards, driving lightning-wreathed Zidian Benlei straight through Ji Lingyi atop the summit. Along the side colonnade, snow-white-clad Luo Hanyi weaves like lotus petals, silver-blue Duanxing painting frosty lines that seal demon cultist throats in crystal ice blooms. Calmly watching below, cyan-robed Gu Yuan flicks a thin golden finger-beam shattering black thorns atop the falling imperial seal"
+    },
+    {
+      "id": "02-021-03",
+      "chapter": 21,
+      "chapter_file": "chap021.md",
+      "chapter_title": "第二十一章　紫霄破煞，龍雀齊鳴",
+      "section_index": 3,
+      "section_heading": "三、百官朝賀，龍脈反噬",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "姬明月",
+        "顧淵"
+      ],
+      "zh_summary": "下方廣場文武百官在血泊餘燼中振臂跪呼萬歲之際，立於高階頂端的紫金戰鎧姬明月卻面覆異常潮紅、白皙玉頸皮肉下突現無數扭曲紫黑雷紋狂亂亂竄、神劍險些脫手前栽；青衫顧淵眼疾手快跨步穿過冰冷龍鎧緊緊攬住她滾燙柳腰。",
+      "prompt": "Vertical dramatic close-up atop the lantern-lit Zichen Palace summit while hundreds of white-robed courtiers kneel cheering in the distant plaza below. Exhausted inside her golden-winged helmet and purple-gold dragon armor, imperial regent Ji Mingyue stumbles forward with flushed crimson cheeks, gasping as ominous twisted dark-purple and black lightning veins surge violently beneath her pale neck. Stepping swiftly beside her, cyan-robed Gu Yuan catches and cradles her trembling slender armored waist securely, staring sharply as extreme subterranean furnace heat radiates from her body"
+    },
+    {
+      "id": "02-022-01",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　春風化煞，帝女同心",
+      "section_index": 1,
+      "section_heading": "一、深宮魔煞，帝女垂淚",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月"
+      ],
+      "zh_summary": "深宮攬月行宮御寢殿紫金織錦帷幔低垂，蟠龍銅爐青煙嫋嫋；卸去紫金戰鎧、僅著半貼濕透素白極品天蠶宮紗的姬明月青絲散亂，九尾金鳳玉簪碎落漢白玉磚，玉頸鎖骨浮現紫黑扭曲魔紋，一向冷傲的女帝第一次鳳眸含霧抓緊青衫顧淵衣袖。",
+      "prompt": "Moody dim candlelit royal bedchamber of Lanyue Traveling Palace draped in heavy purple-gold brocade curtains beside curling bronze dragon censers. Having shed heavy battle armor, adult beauty Ji Mingyue reclines on a carved rosewood-dragon divan in a perspiration-dampened pure-white imperial silk inner robe, loose black hair spilling across bare shoulders while her shattered nine-phoenix jade hairpin lies on the white-jade floor. Dark violet-black chaotic markings crawl across her collarbone as the proud princess sheds rare vulnerable tears, clutching pale-cyan-robed Gu Yuan's sleeve as he bends to steady her pulse"
+    },
+    {
+      "id": "02-022-02",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　春風化煞，帝女同心",
+      "section_index": 2,
+      "section_heading": "二、星河真龍，大道交泰",
+      "category": "雙修情節／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月"
+      ],
+      "zh_summary": "紫金織錦帷幔半掩龍榻間，兩位成年強者於清輝青煙中交融道韻；寢殿虛空綻放璀璨九天星輝，通體如紫水晶雕琢、電弧繞身的太古紫霄真龍法相與顧淵背後混沌玄黃星河法相於星雲間盤旋相擁，純陽星火淨化最後一絲魔煞、凝聚真龍神環。",
+      "prompt": "Majestic mystical double-cultivation vision inside the veiled royal chamber. Behind semi-sheer flowing brocade and silk curtains bathing two consenting adults in moonlit mist and gentle robes, the high palace ceiling blooms into a swirling starry sky: a crystalline violet-gold ancient Thunder Dragon phantom and Gu Yuan's sweeping primordial golden-ochre star-river spirit coil together harmoniously amidst clouds. Luminous pure-yang sparks dissolve lingering wisps of black miasma into warm spring rain, lighting a radiant purple-gold dragon halo behind them"
+    },
+    {
+      "id": "02-022-03",
+      "chapter": 22,
+      "chapter_file": "chap022.md",
+      "chapter_title": "第二十二章　春風化煞，帝女同心",
+      "section_index": 3,
+      "section_heading": "三、春雨初歇，江山為聘",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "姬明月"
+      ],
+      "zh_summary": "風停雨歇的深宮暖榻間紅燭垂淚、降真香輕繞；烏黑長髮如瀑鋪展錦被與顧淵臂彎的姬明月卸盡千年帝王孤寒，玉頰染著動人酡紅、水波瀲灩的鳳眸滿是柔情依戀，纖指輕撫微敞青衫的顧淵胸膛，在低首一吻中定下江山同盟。",
+      "prompt": "Vertical tender post-resonance portrait in the hushed candlelit bedchamber glowing with soft red taper light and sweet incense mist. Two consenting adults rest peacefully amidst cascading crimson-gold silk quilts and brocade curtains: radiant Ji Mingyue, ink-black hair spilling over Gu Yuan's arm and alabaster cheeks kissed with soft rose blush, gazes up with luminous tender phoenix eyes resting delicate fingers against his loosely draped pale-cyan chest robes as handsome Gu Yuan bends gently to kiss her forehead in silent shared sovereignty"
+    },
+    {
+      "id": "02-023-01",
+      "chapter": 23,
+      "chapter_file": "chap023.md",
+      "chapter_title": "第二十三章　九幽古圖，老魔甦醒",
+      "section_index": 1,
+      "section_heading": "一、萬寶秘庫，九幽天圖",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月",
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "地底千丈玄冰隕星鐵皇家萬寶秘庫九重神紋亮起，九龍紫晶石台緩緩升起萬年雷擊棗木寶匣；重披暗紅金鳳九章宮袍、高挽流蘇步搖的姬明月取出並由搖扇淡青顧淵與背劍勝雪洛寒衣共同展開丈許暗紅太古獸皮【九幽天圖】，圖中黑水魔海與斷裂血刃赫然在目。",
+      "prompt": "Deep subterranean Imperial Treasure Vault constructed of millennium cold-jade and dark star-iron engraved with glowing royal sealing arrays around a nine-dragon purple-crystal dais. Regal Ji Mingyue, gleaming freshly radiant in crimson gold-phoenix court robes with pearl-tasseled golden step-shake hairpin, watches pale-cyan-robed Gu Yuan and snow-white swordswoman Luo Hanyi unroll a zhang-wide ancient dark-crimson hide scroll—the Nine-Nether Sky Map—depicting black-water demon rivers, a colossal shattered crimson war-blade of ancient martial god Dugu Jue, and a hidden abyssal forge hall"
+    },
+    {
+      "id": "02-023-02",
+      "chapter": 23,
+      "chapter_file": "chap023.md",
+      "chapter_title": "第二十三章　九幽古圖，老魔甦醒",
+      "section_index": 2,
+      "section_heading": "二、西陲血祭，枯骨破封",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "枯骨老魔"
+      ],
+      "zh_summary": "青玄界西陲八百里碧綠毒瘴深淵，白骨祭壇上方陰風怒號、群魔叩拜；伴隨叛徒墮入翻湧百丈慘白骨爪的腐骨血海，深淵底部高達十丈、晶瑩如黑玉的【枯骨老魔】眼窩燃起兩團焚天猩紅魔焰，崩斷萬道九幽鐵鏈、黑骨爪緊握遠古黑色傳送骨牌甦醒。",
+      "prompt": "Chilling gothic Xianxia horror deep in the eight-hundred-li emerald-green toxic miasma abyss of Western Qingxuan. Beneath cliffside bone altars where crimson-robed cultists prostrate amid boiling corrosive bone-seas sprouting ghostly white claws, a colossal ten-zhang skeletal demon patriarch forged of glistening black-jade bone—Withered-Bone Demon—awakens, igniting twin blazing scarlet flame-orbs inside empty eye-sockets while snapping myriad black iron sealing chains and gripping an ancient dark teleportation bone plaque"
+    },
+    {
+      "id": "02-024-01",
+      "chapter": 24,
+      "chapter_file": "chap024.md",
+      "chapter_title": "第二十四章　永夜遮天，東南魔變",
+      "section_index": 1,
+      "section_heading": "一、觀星永夜，三州陸沉",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "三百丈高玄冰晶玉欽天監觀星台之巔，背插黑箭的傳令兵泣血撲跪玉欄；遠方東南正午蒼穹竟遭墨黑魔霧吞沒化作永夜，遮天蔽日的太古魔網黑刺觸角壓境；台上淡青顧淵瞳映金芒、暗紅宮袍姬明月扣緊劍柄、白衣洛寒衣背後斷星古劍震碎黑煞成冰晶。",
+      "prompt": "Atop the three-hundred-zhang translucent cold-jade Royal Observatory rising over trembling Chengtian Capital, a bloodied scout pierced by black arrows collapses before the marble balustrade. Across the distant southeastern noon horizon, pitch-black eternal night swallows the daylight sky beneath an immense encroaching silhouette of barbed abyssal web tentacles. Pale-cyan-robed Gu Yuan gazes afar with blazing gold-runed eyes beside grim crimson-robed Ji Mingyue gripping her sword hilt and cold Luo Hanyi whose singing Duanxing blade shatters dark winds into ice crystals"
+    },
+    {
+      "id": "02-024-02",
+      "chapter": 24,
+      "chapter_file": "chap024.md",
+      "chapter_title": "第二十四章　永夜遮天，東南魔變",
+      "section_index": 2,
+      "section_heading": "二、武林令出，千舟親征",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "楚烈天",
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "赤銅戰甲染血、虯髯如戟的楚烈天單膝跪獻銘刻五大聖地圖騰的玄金【天下武林令】！隨即千艘百丈覆青銅雷甲的漆黑大乾「巡天雷舟」自雲海拔地升空；領頭三百丈真龍旗艦船頭，青衫顧淵、紫金龍鎧大氅獵獵的姬明月與握劍勝雪洛寒衣並肩破開血雨直撲東南魔雲。",
+      "prompt": "Rousing aerial expedition skyward from Chengtian Capital as a thousand colossal hundred-zhang dark bronze-plated Lightning Warships rise majestically out of sea-clouds in roaring formation toward distant southeastern black storm clouds. Upon the prow of the three-hundred-zhang lead True-Dragon Flagship stand cyan-robed Gu Yuan with hands behind his back, valiant Ji Mingyue in purple-gold True-Dragon armor and billowing crimson cape lifting lightning sword Zidian Benlei, and crisp white-clad Luo Hanyi holding Duanxing—answering Chu Lietian's golden All-Realm Martial Token summons"
+    },
+    {
+      "id": "02-025-01",
+      "chapter": 25,
+      "chapter_file": "chap025.md",
+      "chapter_title": "第二十五章　天下勤王，聯軍立寨",
+      "section_index": 1,
+      "section_heading": "一、落日連營，魔音困局",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "楚烈天",
+        "段百狂",
+        "姬明月",
+        "劍無塵"
+      ],
+      "zh_summary": "落日峽谷百里鋼鐵軍寨旗幡遮空；百丈金色天策中軍大帳靈石沙盤前氣氛壓抑如鉛，纏滿繃帶的段百狂橫刀立坐、重鎧楚烈天剛以金剛印鎮住兩名七竅溢黑血的發瘋斥候，紫金鎧姬明月按劍肅立，灰白陰陽道袍長鬚老劍皇劍無塵雙眸微闔劍芒暗蘊。",
+      "prompt": "Heavy war-council tension inside the hundred-zhang gilded Tiance Command Tent anchored inside Sunset Gorge's hundred-li fortified army camp beneath distant menacing black sky-nets. Surrounding a sprawling luminous spirit-stone terrain sandbox illuminated by glowing pearls, bandaged giant Duan Baikuang broods grimly, heavy-armored Chu Lietian restrains two crazed bleeding-eyed scouts with golden seal runes, armored princess Ji Mingyue stands sternly with hand on sword, and silver-bearded Sword Patriarch Jian Wuchen sits calmly in grey-white Taiji robes amid crackling three-foot sword-aura"
+    },
+    {
+      "id": "02-025-02",
+      "chapter": 25,
+      "chapter_file": "chap025.md",
+      "chapter_title": "第二十五章　天下勤王，聯軍立寨",
+      "section_index": 2,
+      "section_heading": "二、破煞神露，拜將統軍",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "姬明月",
+        "劍無塵",
+        "楚烈天",
+        "段百狂"
+      ],
+      "zh_summary": "青衫搖扇的顧淵立於沙盤前揮袖召出數十隻泛碧綠星芒仙霧的溫玉【清心破煞露】玉瓶！服露後身上綻放琉璃純陽金光的段百狂狂喜拍腿，白鬚老劍皇劍無塵整理道袍深深拜謝，紫金龍鎧姬明月拔劍高舉共尊青衫青年為聯軍總帥。",
+      "prompt": "Turning point inside the packed Tiance Command Tent as cooling emerald-mint mist pours from dozens of glowing jade vials of Mind-Clearing Demon-Breaking Dew summoned by calm pale-cyan-robed Gu Yuan standing before the war sandbox. Bare-chested giant Duan Baikuang roars with joy as radiant golden purification light expels black smoke from his crown; dignified white-bearded Jian Wuchen bows respectfully in grey Taiji robes alongside armored Chu Lietian, while triumphant Ji Mingyue in purple-gold armor raises her sword commissioning Gu Yuan as Allied Supreme Marshal next to supportive Luo Hanyi"
+    },
+    {
+      "id": "02-025-03",
+      "chapter": 25,
+      "chapter_file": "chap025.md",
+      "chapter_title": "第二十五章　天下勤王，聯軍立寨",
+      "section_index": 3,
+      "section_heading": "三、劍皇揭秘，天地枷鎖",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "劍無塵"
+      ],
+      "zh_summary": "夜深帳空，手按拂塵的老劍皇劍無塵滿臉蒼涼悲壯向青衫顧淵揭露「百年無武神、天地有鎖」之血劫辛密；隨後獨步走出帳簾的顧淵握緊手中青玉折扇仰望黑夜天穹無形天地巨鎖，雙眸冷冽燃起不屈純陽金焰。",
+      "prompt": "Poignant twilight outside the quietened command tent curtains separating warm interior lantern glow from cold battlefield gloom. Aged silver-bearded swordmaster Jian Wuchen, clutching a horsetail whisk with solemn sorrow, bows slightly as he confides the tragic century-old secret of the 'World Shackle' to Gu Yuan. Stepping outside alone beneath rolling black distant abyssal clouds and faint colossal cosmic shackles hanging across the twilight firmament, cyan-robed Gu Yuan grips his cyan-jade fan tightly as cold fiery golden-sun resolve blazes in his upward-gazing eyes"
+    },
+    {
+      "id": "02-026-01",
+      "chapter": 26,
+      "chapter_file": "chap026.md",
+      "chapter_title": "第二十六章　雙界同調，神魂傳訊",
+      "section_index": 1,
+      "section_heading": "一、雙界共振，燃魂通幽",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "沈玄清"
+      ],
+      "zh_summary": "青玄界寒玉峰頂冰原清冷月夜，素白月華長裙、墨髮翻飛如雪的沈玄清盤坐丈許萬年玄冰陣盤之上；面前泛黃《太素天變錄》血色星圖大亮，她透明蒼白、朱唇溢血卻鳳眸決絕結【神魂通幽秘印】，燃燒元嬰精血射出一縷貫穿諸天星河的純金神魂細線。",
+      "prompt": "Vertical heartbreaking Xianxia sacrifice atop the freezing white-jade glacier peak of Qingxuan Realm under cold silver moonlight. Seated centered upon a shimmering ten-foot frozen formation plate before the hovering blood-illuminated ancient silk scroll Taixu Tianbianlu, regal Shen Xuanqing in flowing moon-white Daoist robes with wildly billowing jet-black hair turns translucently pale, bright crimson blood trailing down her chin as she forms secret soul-seals and ignites her nascent essence into a piercing thread of pure gold soul-light shooting across starry dimensional voids"
+    },
+    {
+      "id": "02-026-02",
+      "chapter": 26,
+      "chapter_file": "chap026.md",
+      "chapter_title": "第二十六章　雙界同調，神魂傳訊",
+      "section_index": 2,
+      "section_heading": "二、雪海傳訊，點破魔樞",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "沈玄清"
+      ],
+      "zh_summary": "無垠雪白紫府識海中央，淡青長衫的顧淵伸手欲接住正寸寸如琉璃星塵般碎裂消散的沈玄清雪白神念虛影；仙尊唇角帶血卻鳳眸清亮深情，在消散最後半息點破「九宮逆位之中央魔樞，須至陽龍氣與純陽仙武同破」之破局真機。",
+      "prompt": "Wide poignant spiritual dreamscape inside Gu Yuan's boundless snow-white mind-sea sparkling with drifting golden stardust. Cyan-robed Gu Yuan lunges out a reaching hand in fierce tenderness toward the fading, semi-translucent alabaster silhouette of Shen Xuanqing, whose lovely form fractures gracefully into floating crystal-glass shards of light. Bearing crimson blood at her lips yet glowing with luminous unwavering devotion in her phoenix eyes, she whispers the vital secret of the central demonic pivot in her final dissolving second"
+    },
+    {
+      "id": "02-026-03",
+      "chapter": 26,
+      "chapter_file": "chap026.md",
+      "chapter_title": "第二十六章　雙界同調，神魂傳訊",
+      "section_index": 3,
+      "section_heading": "三、孤峰定策，三心同契",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "滄瀾界黑沼前哨千仞望月峰頂古松迎風而立；青衫顧淵斂起悲意，抬指遙指遠處血光翻滾的漆黑九幽天塹裂谷，左側身披暗紅大氅與紫金戰鎧的姬明月堅定緊扣他大手，右側勝雪洛寒衣反手拔劍三寸綻放月華霜芒，三人戰意直衝夜霄。",
+      "prompt": "Resolute mountain-peak trio atop towering Moon-Gazing Peak overlooking the distant glowing crimson-black chasm of the Nine-Nether Abyss beneath bruised night clouds. Framed by gnarled ancient pines whipping in fierce wind, pale-cyan-robed Gu Yuan points decisively toward the abyss with quiet fiery conviction. Beside him, valiant Ji Mingyue in purple-gold True-Dragon armor and billowing crimson cape clasps his strong hand firmly in unspoken solidarity, while snow-white-clad Luo Hanyi draws silver-blue Duanxing three inches, gleaming with icy moonlight sword-aura"
+    },
+    {
+      "id": "02-027-01",
+      "chapter": 27,
+      "chapter_file": "chap027.md",
+      "chapter_title": "第二十七章　天塹浴血，劍骨破芒",
+      "section_index": 1,
+      "section_heading": "一、黑石血戰，神炮轟魔",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月"
+      ],
+      "zh_summary": "殷紅血色晨曦刺破魔霧，高達兩百丈的黑曜石長城烽火箭樓之上，紫金龍鎧、暗紅大氅狂舞的姬明月手執金龍令旗劈落，身後紫金雷龍仰天咆哮；八百門青銅「紫霄神武炮」齊鳴轟出紫金流星火雨，將爬牆吐酸的變異骨刺魔獸炸成漫天火海血浪。",
+      "prompt": "Epic fortress siege battle under a blood-crimson dawn along the towering two-hundred-zhang Black Obsidian Great Wall bordering the black mire. Standing atop the central watchtower in purple-gold True-Dragon armor and whipping crimson cape beneath a roaring illusory lightning dragon, Empress Ji Mingyue slashes down her golden dragon command banner while drawing Zidian Benlei. Eight hundred massive bronze Dragon-Lightning cannons fire synchronized barrages of violet-gold meteor fireballs, obliterating surging swarms of spiky mutated abyssal beasts scaling the soot-stained ramparts"
+    },
+    {
+      "id": "02-027-02",
+      "chapter": 27,
+      "chapter_file": "chap027.md",
+      "chapter_title": "第二十七章　天塹浴血，劍骨破芒",
+      "section_index": 2,
+      "section_heading": "二、青白雙影，劍雪破潮",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "長城外無盡黑泥獸潮腹地，一青一白兩道絕塵身影並肩如神錐破陣！青衫顧淵右搖竹扇、左袖拂出數十丈金色純陽神浪碾壓魔潮，身旁青絲飛舞的勝雪洛寒衣凌空挽出盛開的百丈星光冰蓮「斷星・雪落千山」，瞬息將數百頭雙頭魔狼凍作結晶碎屑。",
+      "prompt": "Blistering vanguard charge deep inside a surging black mire monster tide beneath storm clouds. Cutting effortlessly side by side as a cyan-and-white spearhead without taking a single drop of blood on their hems, pale-cyan-robed Gu Yuan serenely waves his bamboo fan with one hand while sweeping out colossal golden pure-yang qi-waves with the other. Beside him with flying black hair in snow-white robes, Luo Hanyi twists mid-air blooming a hundred-zhang celestial crystal lotus of starlight frost that instantly freezes and shatters hundreds of two-headed demonic wolves"
+    },
+    {
+      "id": "02-027-03",
+      "chapter": 27,
+      "chapter_file": "chap027.md",
+      "chapter_title": "第二十七章　天塹浴血，劍骨破芒",
+      "section_index": 3,
+      "section_heading": "三、手撕骨龍，劍斬魔核",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "距離十丈寬天塹深淵黑洞僅十步！一頭五十丈四翼慘白生鐵骨龍自黑泥暴起突襲洛寒衣後心；瞬移閃現的顧淵右手綻放太古琉璃神光硬生生抓住並撕碎半隻骨龍巨爪與白骨龍翼，洛寒衣借勢如白鶴騰空回首一劍百丈星芒匹練劈碎骨龍頭顱與幽冥魔核。",
+      "prompt": "Visceral high-speed monster kill right at the brink of a bottomless pitch-black abyssal canyon chasm. As a colossal fifty-zhang four-winged bone-dragon of forged pale iron erupts out of splattering mud behind Luo Hanyi with ghostly green eye-fire, cyan-robed Gu Yuan flashes directly behind her—his right arm gleaming with radiant star-glazed light as he catches and violently rips off the beast's jagged skeletal claw and bone wing. Spinning gracefully upward like a white crane, Luo Hanyi cleaves downward with a hundred-zhang silver-blue Duanxing slash splitting the dragon skull and glowing dark core"
+    },
+    {
+      "id": "02-028-01",
+      "chapter": 28,
+      "chapter_file": "chap028.md",
+      "chapter_title": "第二十八章　武神殘念，三千載英魂",
+      "section_index": 1,
+      "section_heading": "一、地宮匯合，太古殘兵",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "九幽最底層萬丈漆黑地宮無風無光，腳下冰冷凍土散落著三千年前風化折斷的太古長矛、殘盾與鏽劍；鎧甲殘留乾涸黑血的姬明月攜十二名天策黑甲死士快步走出幽暗通道，緊握淡青長衫顧淵大手，旁側白衣洛寒衣微微頷首匯合。",
+      "prompt": "Eerie ancient subterranean wilderness at the lowest abyssal stratum under heavy dark rock vaults, where frost-bitten soil lies littered with weathered three-thousand-year-old broken spears, shattered shields, and rusted bronze swords. Emerging swiftly from dark tunnels with twelve stoic black-armored royal guards, Ji Mingyue in purple-gold battle armor smudged with dried black monster blood strides over to clasp cyan-robed Gu Yuan's hand warmly in relief beside composed white-clad Luo Hanyi"
+    },
+    {
+      "id": "02-028-02",
+      "chapter": 28,
+      "chapter_file": "chap028.md",
+      "chapter_title": "第二十八章　武神殘念，三千載英魂",
+      "section_index": 2,
+      "section_heading": "二、八卦玄冰，武神鎮魔",
+      "category": "建築／人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "燕驚鴻",
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "千丈玄冰白玉太古八卦石台中央，高達百丈、披殘破太古百戰金甲的武神燕驚鴻金色獅髮怒張，右手死按暗紅斷刃、雙足紮根石台將萬丈漆黑魔網死死踩於腳下，縱遭千根魔刺扎身仍巍峨射出日月金眸凝視台下敬拜的三道微小身影。",
+      "prompt": "Vertical mythical tableau atop a colossal thousand-zhang octagonal cold-jade and ochre-stone altar deep inside the gloomy abyss. Towering a hundred zhang high stands the radiant golden battle-spirit of ancient Martial God Yan Jinghong in battle-torn bronze armor with wild golden lion-mane hair, gripping a massive shattered dark-crimson blade while planting immovable feet atop a sprawling pit of writhing black demon-nets studded with thousands of black bone-spikes piercing his luminous torso. Looking down with blazing sun-moon golden eyes, he gazes at tiny cyan-robed Gu Yuan, armored Ji Mingyue, and white-clad Luo Hanyi bowing far below"
+    },
+    {
+      "id": "02-028-03",
+      "chapter": 28,
+      "chapter_file": "chap028.md",
+      "chapter_title": "第二十八章　武神殘念，三千載英魂",
+      "section_index": 3,
+      "section_heading": "三、三千載殤，魔網暴走",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "燕驚鴻",
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "百丈燕驚鴻金色戰魂胸口心脈浮現出磨盤大小、流轉玄黃母氣與混沌星光的菱形【第二塊大劫核心碎片】，含淚託付歸位之際，腳下千丈八卦玄冰石台驟然龜裂崩碎，沉寂三千年的漆黑魔網暴走湧出滔天血煞魔霧與陰森鬼影。",
+      "prompt": "Tragic turning point on the cracking octagonal ice-jade altar as colossal golden spirit Yan Jinghong's radiant form flickers amidst misty eyes; within his hollowed bronze-armored chest levitates a millstone-sized diamond crystal shimmering with chaos starlight and ochre earth-essence—the second core pavilion fragment. Before he passes it down to solemn upward-gazing Gu Yuan and tearful Ji Mingyue and Luo Hanyi below, the entire thousand-zhang ice platform splits open, erupting in furious crimson-black mist and screaming abyssal phantoms from the awakening demon net"
+    },
+    {
+      "id": "02-029-01",
+      "chapter": 29,
+      "chapter_file": "chap029.md",
+      "chapter_title": "第二十九章　魔網復甦，宗師狂化",
+      "section_index": 1,
+      "section_heading": "一、魔觸穿空，聯軍大亂",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "劍無塵",
+        "楚烈天",
+        "段百狂"
+      ],
+      "zh_summary": "地表落日峽谷百里軍寨地面劇烈塌陷！無數粗如黑龍、長滿不斷眨動森白魔眼與倒刺吸盤的漆黑魔觸撕裂空間暴湧而出，數名雙眼變黑、皮膚暴突黑色蜈蚣紋的長老狂化叛變自爆；老劍皇劍無塵浴血撐起太極劍幕，楚烈天與段百狂竭力血戰抵禦。",
+      "prompt": "Chaotic battlefield horror above ground across Sunset Gorge's ruined fortified army camp as cracked soil collapses under erupting colossal dragon-thick black abyssal tentacles studded with blinking pale eyes and barbed suckers. Several martial elders with blackened eyes and dark centipede curse-veins turn berserk in bloodied explosions, forcing silver-bearded Jian Wuchen—spitting blood in torn Taiji robes—to raise a vast glowing sword-curtain shielding disciples alongside battered Chu Lietian and staggering fire-rune blacksmith Duan Baikuang lifting his heavy hammer"
+    },
+    {
+      "id": "02-029-02",
+      "chapter": 29,
+      "chapter_file": "chap029.md",
+      "chapter_title": "第二十九章　魔網復甦，宗師狂化",
+      "section_index": 2,
+      "section_heading": "二、三首魔皇，戰魂自解",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "黑天魔皇",
+        "燕驚鴻",
+        "顧淵",
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "地宮穹頂崩塌，魔霧凝出數百丈三頭六臂、六目燃燒慘綠死火的黑鱗【黑天魔皇】投影拍落千丈幽冥魔臂！危急關頭百丈武神燕驚鴻仰天噴金血毅然自解戰魂，化為撕裂永夜的億萬純金神霞與巨手，將玄黃菱形核心碎片護送推向祭壇邊起身的青衫顧淵。",
+      "prompt": "Colossal clash of light and abyssal dark deep inside the collapsing underground palace. From choking storm miasma looms the three-hundred-zhang three-headed six-armed obsidian-scaled projection of Black-Heaven Demon Emperor, six eerie green eyes blazing as six mountain-sized flaming arms crash down. Unyielding golden Martial God Yan Jinghong sprays pure gold blood and detonates his entire spirit into blinding clouds of billions of golden divine sparks and one protective giant golden hand shoving the glowing ochre-starry diamond fragment straight toward rising cyan-robed Gu Yuan, Ji Mingyue, and Luo Hanyi"
+    },
+    {
+      "id": "02-030-01",
+      "chapter": 30,
+      "chapter_file": "chap030.md",
+      "chapter_title": "第三十章　碎片交託，生死決然",
+      "section_index": 1,
+      "section_heading": "一、碎片歸位，演武初啟",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "黑天魔皇"
+      ],
+      "zh_summary": "撕裂三千年永夜的太古金霞籠罩破敗祭壇！閉目接引星輝菱形碎片的顧淵頭頂升起巍峨萬界樓【乾坤道台】虛影，碎片化流光嵌入東方凹槽，背後混沌深處悄然浮現太古青銅星金鑄就的【萬法演武殿】宏偉道碑；上方三首黑天魔皇六爪撲空狂怒暴吼。",
+      "prompt": "Luminous cosmic revelation beneath the caving cavern dome pierced by lingering golden aura of the vanished martial god. Eyes peacefully closed as he absorbs the hovering palm-sized starry diamond fragment into his chest, cyan-robed Gu Yuan manifests a towering phantom Qiankun Dao Platform above his crown; as the crystal snaps into the eastern slot, an ancient bronze-and-star-gold colossus—the shadowy stele of the Myriad Laws Martial Hall—rises in golden mist behind him while six massive black claws of the roaring three-headed Demon Emperor swipe in blind fury overhead"
+    },
+    {
+      "id": "02-030-02",
+      "chapter": 30,
+      "chapter_file": "chap030.md",
+      "chapter_title": "第三十章　碎片交託，生死決然",
+      "section_index": 2,
+      "section_heading": "二、斷星碎骨，三息護道",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵",
+        "黑天魔皇",
+        "姬明月"
+      ],
+      "zh_summary": "黑天魔皇三首噴出百丈滅世黑雷、六臂合抱千丈幽冥魔山直砸融合中的顧淵！白衣染滿猩紅心血的洛寒衣毅然踏前半步以背相護，燃燒先天劍骨親手震碎【斷星古劍】化為數萬枚璀璨星辰碎片，織成百丈萬古冰蓮星幕死扛魔山，唇角滲血回眸安寧一笑「這三息，我為你守住！」",
+      "prompt": "Heart-stopping heroic sacrifice at the cracked sealing altar. As the towering Black-Heaven Demon Emperor breathes hundred-zhang black annihilation lightning and slams a thousand-zhang obsidian abyssal mountain downward onto meditating Gu Yuan, blood-soaked white-clad Luo Hanyi steps firmly half a pace ahead to shield him. Burning her radiant innate sword-bone, she shatters silver-blue Duanxing into tens of thousands of brilliant starry shards weaving a towering hundred-zhang cosmic ice-lotus barrier holding back the falling demon mountain—glancing back with bloodied lips in serene unyielding devotion as frantic Ji Mingyue charges behind"
+    },
+    {
+      "id": "02-031-01",
+      "chapter": 31,
+      "chapter_file": "chap031.md",
+      "chapter_title": "第三十一章　破而後立，劍骨重生",
+      "section_index": 1,
+      "section_heading": "一、火海攬月，長生護脈",
+      "category": "人物／場景",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "崩碎太古封魔石台上空翻湧萬丈幽冥魔火；雙眸燃起純陽神芒、眉心流轉混沌星輪的淡青顧淵瞬移出現半空，將如折翼雪蝶般下墜、勝雪羅裙染滿猩紅卻微揚嘴角微笑的洛寒衣緊緊擁入懷中，右手溫柔渡入如春陽般長生生機逼退四週魔火。",
+      "prompt": "Vertical dramatic airborne embrace above the shattering altar and roaring black-purple abyssal flames. Cyan-robed Gu Yuan, pure-yang golden light blazing in his eyes and a chaos star-wheel spinning at his brow, teleports cleanly through wind-blades to catch falling Luo Hanyi—like a broken-winged snow butterfly in crimson-stained snow-white sword robes yet smiling serenely with glistening eyes. Pressing his warm palm gently beneath cascading ink-black hair to her heart, a tranquil dome of spring-golden longevity light pushes back encroaching demonic fires"
+    },
+    {
+      "id": "02-031-02",
+      "chapter": 31,
+      "chapter_file": "chap031.md",
+      "chapter_title": "第三十一章　破而後立，劍骨重生",
+      "section_index": 2,
+      "section_heading": "二、涅槃武王，青蓮重鑄",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "顧淵"
+      ],
+      "zh_summary": "地宮穹頂天道神雷轟鳴，懷中的洛寒衣破碎先天劍骨綻放九色琉璃太古星芒重鑄【無上琉璃星辰劍骨】，雙眸睜開射出撕裂萬里黑煞的千丈純陽森白劍芒踏入武王境；散落祭壇的數萬枚斷星碎片騰空捲成銀河旋渦，重鑄為白玉劍柄刻著【混沌青蓮道紋】的新生星玉神劍。",
+      "prompt": "Transcendent nirvana breakthrough beneath thunder-lit dark cavern vaults as crystalline nine-colored starry glazed light blooms from inside Luo Hanyi's chest, forging her Supreme Starry Glazed Sword-Bone while her opening eyes unleash a thousand-zhang cold white sword beam splitting dark clouds overhead. Rising smoothly from the ruined altar stone, tens of thousands of shattered Duanxing fragments spiral into a glowing galactic vortex, fusing into an immaculate crystal-jade star-blade rippling with flowing nebula galaxies and a carved green-lotus emblem upon its white-jade hilt"
+    },
+    {
+      "id": "02-031-03",
+      "chapter": 31,
+      "chapter_file": "chap031.md",
+      "chapter_title": "第三十一章　破而後立，劍骨重生",
+      "section_index": 3,
+      "section_heading": "三、寒梅傲雪，劍為君開",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "洛寒衣",
+        "姬明月",
+        "顧淵",
+        "黑天魔皇"
+      ],
+      "zh_summary": "洛寒衣翩然起立於廢墟之上，白衣猩紅血跡化為點點傲雪寒梅，素手穩握流轉銀河星輝的新生斷星神劍斜指蒼穹，清冷玉容露出自信淺笑；紫金鎧姬明月帶著天策死士驚喜上前握住她手腕並肩祝賀，與青衫顧淵共峙震怒驚駭的三首黑天魔皇。",
+      "prompt": "Radiant triad moment amidst the ruined altar as newly crowned Martial-King Luo Hanyi rises from cyan-robed Gu Yuan's embrace, crimson stains on her spotless snow-white skirt transformed into vivid winter plum-blossom accents while she points reborn galactic crystal Duanxing skyward with a rare poised smile. Joyful Ji Mingyue in purple-gold armor rushes forward with her black-armored guards to clasp Luo Hanyi's wrist warmly in mutual respect beneath the glaring fury of the towering three-headed Black-Heaven Demon Emperor"
+    },
+    {
+      "id": "02-032-01",
+      "chapter": 32,
+      "chapter_file": "chap032.md",
+      "chapter_title": "第三十二章　混沌星脈，仙武法相",
+      "section_index": 1,
+      "section_heading": "一、步踏青蓮，直面魔洞",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "黑天魔皇"
+      ],
+      "zh_summary": "安頓眾人於玄黃光幕後，淡青長衫的顧淵孤身逆著萬丈黑煞罡風踏空登天，足底虛空每一步皆綻放一朵純陽星火青蓮；正對面三首六臂黑天魔皇引動收縮的萬古魔網化作數千丈吞噬星光與空間碎片的漆黑毀滅黑洞兜頭壓下。",
+      "prompt": "Awe-inspiring lone stand of one mortal-framed sovereign facing cosmic annihilation inside the collapsing Nine-Nether Chasm. With allies shielded behind a distant golden-ochre barrier, pale-cyan-robed Gu Yuan calmly walks straight upward through tearing black gale winds, every empty air step blooming a luminous golden starry green lotus beneath his shoes. Directly ahead, the three-headed six-armed Demon Emperor collapses the ancient black web into a roaring thousand-zhang void-devouring black hole swallowing space shards toward the solitary pale-cyan-robed figure"
+    },
+    {
+      "id": "02-032-02",
+      "chapter": 32,
+      "chapter_file": "chap032.md",
+      "chapter_title": "第三十二章　混沌星脈，仙武法相",
+      "section_index": 2,
+      "section_heading": "二、演武熔道，仙武合一",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵"
+      ],
+      "zh_summary": "立於抹平皇都般的毀滅風暴正中心，淡青獵獵的顧淵雙臂虛托九霄霍然睜眼！左眼演繹太古玄黃星辰生滅、右眼燃燒至純金烏神火；虛實疊影間呈現識海【萬法演武殿】萬盞長明燈齊亮與混沌道碑將修真金丹、高武氣血雙道銘文熔煉為一爐的破界異象。",
+      "prompt": "Mystical mid-storm enlightenment framed at the dead calm center of roaring obsidian annihilation winds. Hovering serene with billowing pale-cyan wide sleeves and arms lightly raised as if upholding nine heavens, Gu Yuan opens transcendent eyes—his left pupil revolving gold-ochre birth-and-death constellations, his right pupil ablaze with pure Golden-Crow sunfire. Reflected as a sacred translucent halo behind him stands the phantom bronze Myriad Laws Martial Hall lit by ten thousand lamps, fusing Qingxuan Daoist runes and Canglan martial star-runes on a giant central stele"
+    },
+    {
+      "id": "02-032-03",
+      "chapter": 32,
+      "chapter_file": "chap032.md",
+      "chapter_title": "第三十二章　混沌星脈，仙武法相",
+      "section_index": 3,
+      "section_heading": "三、千丈法相，萬兵朝聖",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "黑天魔皇",
+        "劍無塵",
+        "楚烈天",
+        "段百狂"
+      ],
+      "zh_summary": "一尊高達千丈、日月為冠、星河為帶、披掛混沌星甲並左手托青蓮印、右手握滅世紫霄神雷的【混沌武仙法相】拔地而起！顧淵青衫負手立於法相眉心太極星輪正中俯瞰驚恐三首魔皇，東南萬里永夜撕裂現出九天星河，天地枷鎖發出崩響、全界刀劍出鞘朝聖。",
+      "prompt": "Colossal sky-splitting arrival of the thousand-zhang Chaos Martial-Immortal Dharma Avatar rising over the Nine-Nether Abyss, wearing sun and moon as its crown and starry galaxies as its sash, gleaming in golden-glazed starlight armor while holding a primordial green-lotus seal in left hand and purple annihilation thunder in right. Standing minuscule yet supreme inside its forehead Taiji star-wheel, cyan-robed Gu Yuan gazes down upon the terrified Demon Emperor as southeastern eternal night tears open to reveal glittering galaxies, cracking sky shackles above kneeling grandmasters far away"
+    },
+    {
+      "id": "02-033-01",
+      "chapter": 33,
+      "chapter_file": "chap033.md",
+      "chapter_title": "第三十三章　一劍開天，斬滅魔皇",
+      "section_index": 1,
+      "section_heading": "一、魔皇斷臂，血祭魔網",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "黑天魔皇"
+      ],
+      "zh_summary": "萬丈絕壁崩塌、赤紅熔岩墜落深淵，三頭六臂黑天魔皇投影雙目赤紅吐出森綠涎液，在極端狂怒下悍然將六條生滿倒刺黑鱗的千丈魔臂反折自斷，黏稠漆黑源血化為腥雨灑落，瞬間催動覆蓋萬里山河、翻湧冤魂魔臉的暗紫血紅【太古九幽魔網】徹底絞合。",
+      "prompt": "Terrifying desperate counterplay over crumbling lava-filled chasms opposite Gu Yuan's soaring golden-ochre dharma avatar. Snarling crazily with crimson-lit three heads and dripping eerie green saliva, the giant obsidian-scaled Black-Heaven Demon Emperor violently snaps all six of its mountain-long barbed demonic arms in half, raining viscous black source-blood into the vast crimson-violet Nine-Nether Demon Net spanning ten thousand li—tightening countless writhing tortured phantom faces and barbed chains into an inescapable cage"
+    },
+    {
+      "id": "02-033-02",
+      "chapter": 33,
+      "chapter_file": "chap033.md",
+      "chapter_title": "第三十三章　一劍開天，斬滅魔皇",
+      "section_index": 2,
+      "section_heading": "二、雙姝破網，龍吟劍嘯",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "姬明月",
+        "洛寒衣"
+      ],
+      "zh_summary": "兩翼外圍雙姝並肩裂網！左翼玄金紫紋龍鎧大氅狂舞的姬明月雙手托起十丈金色受命寶璽、背顯千丈紫霄真龍率九條萬丈紫金雷龍焚碎魔觸；右翼白裙點染梅紅血跡與冰霜的洛寒衣揮動青蓮道紋斷星神劍劈出三千丈極寒劍瀑，露出正中央數十丈漆黑【中央魔樞】。",
+      "prompt": "Electrifying dual-wing assault ripping apart the vast crimson-violet Demon Net from opposite sides over boiling chasm lava. On the left flank, regal Ji Mingyue in purple-gold dragon armor and streaming crimson cape raises the ten-zhang glowing imperial gold jade seal beneath a thousand-zhang lightning dragon phantom leading nine dragon bolts through dark tentacles. On the right flank, snow-white-gowned Luo Hanyi swings crystal green-lotus-engraved Duanxing to unleash a three-thousand-zhang icy starlight cataract, tearing open the net to expose a huge pulsing obsidian core"
+    },
+    {
+      "id": "02-033-03",
+      "chapter": 33,
+      "chapter_file": "chap033.md",
+      "chapter_title": "第三十三章　一劍開天，斬滅魔皇",
+      "section_index": 3,
+      "section_heading": "三、仙武開天，魔劫盡散",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "黑天魔皇"
+      ],
+      "zh_summary": "千丈混沌武仙法相眉心青衫顧淵並指如劍下揮！法相揮落刃脊刻滿日月星辰、纏繞紫霄雷紋的九千丈【太上仙武開天神劍】，一劍將萬里魔網與中央魔樞連同三首黑天魔皇焚化為漫天潔白光點，東方朝陽破開三千年黑暗灑滿靈雨，焦石縫抽嫩綠新芽。",
+      "prompt": "Ultimate world-saving sword strike across tearing night clouds above the Nine-Nether Chasm. Inside the forehead wheel of the thousand-zhang Chaos Martial-Immortal Avatar, Gu Yuan sweeps two sword-fingers downward—the colossus swings a nine-thousand-zhang Sky-Cleaving Chaos Sword etched with stars and thunderbolts straight down through the black core pivot and screaming Demon Emperor, dissolving both into showers of pure white sparkles. Across the breaking eastern horizon, blazing golden dawn bursts through three millennia of darkness, showering restorative spirit rain over sprouting rocky soil"
+    },
+    {
+      "id": "02-034-01",
+      "chapter": 34,
+      "chapter_file": "chap034.md",
+      "chapter_title": "第三十四章　天下俯首，武神之尊",
+      "section_index": 1,
+      "section_heading": "一、雲端撫傷，晨曦初照",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣",
+        "姬明月"
+      ],
+      "zh_summary": "金陽晨光灑落下方披回翠綠生機的九幽平川與長城；雲端柔和光雨間，青衫執素面竹扇的顧淵立於二女正中——左側微垂長睫染極淺緋紅的勝雪洛寒衣任他搭脈；右側披紫金鎧大氅的姬明月板著威嚴玉顏任他以寬袖暗擋視線拭唇邊血痕，大氅下素手卻悄悄勾住他小指。",
+      "prompt": "Tender humorous respite drifting atop sunlit golden dawn clouds above lush freshly sprouted green valleys along the Black Stone Wall as soft golden rain drifts down. Pale-cyan-robed Gu Yuan stands warmly between both weary heroines: on his left, snow-white-gowned Luo Hanyi lowers her blushing gaze calmly while offering her wrist for a pulse check; on his right, armored Ji Mingyue maintains an imperious stony expression while letting his wide cyan sleeve discreetly shield her as he wipes a faint blood trace from her lip—while unseen beneath her crimson cape her fingers hook softly around his pinky"
+    },
+    {
+      "id": "02-034-02",
+      "chapter": 34,
+      "chapter_file": "chap034.md",
+      "chapter_title": "第三十四章　天下俯首，武神之尊",
+      "section_index": 2,
+      "section_heading": "二、三皇俯首，萬軍拜神",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "劍無塵",
+        "楚烈天",
+        "段百狂",
+        "洛寒衣",
+        "姬明月"
+      ],
+      "zh_summary": "黑石長城外新生青草原野上晨輝萬道，收扇落地的青衫顧淵溫聲扶起單膝跪拜的卸劍白首老劍皇劍無塵、頓玄金降魔杵單膝重叩的赤膊傷疤楚烈天與伏地泣謝白髮段百狂；後方三十萬玄甲天策軍與百宗武者漫山遍野單膝拜伏，刀槍頓地仰呼「真武神」。",
+      "prompt": "Grand sweeping homage across newly bloomed emerald grasslands outside the Black Stone Great Wall washed in golden sunrise. Stepping gently back onto soft grass with fan tucked in his sleeve, cyan-robed Gu Yuan reaches to raise silver-bearded Jian Wuchen kneeling beside his sheathed Taie sword, bare-chested scar-marked Chu Lietian planting his golden demon-subduing pestle on one knee, and weeping Duan Baikuang kneeling by his giant forge hammer. Stretching across endless hills behind them with Luo Hanyi and Ji Mingyue smiling half a pace back, three hundred thousand battered soldiers and sect warriors kneel striking weapons into grass in awe"
+    },
+    {
+      "id": "02-034-03",
+      "chapter": 34,
+      "chapter_file": "chap034.md",
+      "chapter_title": "第三十四章　天下俯首，武神之尊",
+      "section_index": 3,
+      "section_heading": "三、枷鎖崩碎，天路重開",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "姬明月",
+        "洛寒衣",
+        "劍無塵",
+        "楚烈天",
+        "段百狂"
+      ],
+      "zh_summary": "萬里晴空極頂隱匿的漆黑「天地枷鎖」爬滿億萬純金裂紋後轟然崩散，傾瀉出九天銀河般靈氣光雨與青綠地脈生機！群雄之中劍無塵白鬢返青突破半步武神、楚烈天透現丈六金身佛光、段百狂腰間神兵出鞘齊鳴；前景青衫顧淵迎風負手，身後姬明月與洛寒衣並肩相視淺笑。",
+      "prompt": "Sky-shattering rebirth across clear blue Canglan heavens as colossal invisible obsidian 'World Shackles' stretched across the upper stratosphere split apart with millions of glowing gold fractures and shatter into radiant Milky Way starlight rain. Amid cheering crowds below, silver-haired Jian Wuchen blazes with transcendent sword-aura dark streaks returning to his temples, Chu Lietian manifests a towering golden Vajra-Buddha silhouette, and Duan Baikuang's belt blades sing upward. In the sunlit foreground, cyan-robed Gu Yuan faces the restorative breeze while Ji Mingyue and Luo Hanyi exchange knowing warm smiles behind him"
+    },
+    {
+      "id": "02-035-01",
+      "chapter": 35,
+      "chapter_file": "chap035.md",
+      "chapter_title": "第三十五章　演武殿啟，九曜星圖",
+      "section_index": 1,
+      "section_heading": "一、神識歸樓，雙片交泰",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素"
+      ],
+      "zh_summary": "修復重輝的萬界樓主殿白玉長廊溫潤流金、穹頂星河垂霧；九階乾坤道台前青衫顧淵微笑輕揉梳著星珠雙丸子頭、身著淡粉色流光蝶袖羽衣、赤著小巧玉足歡呼轉圈的小器靈靈素，道台上方青玄青玉蓮瓣與滄瀾赤金琉璃兩塊核心碎片如陰陽雙魚輪轉交泰。",
+      "prompt": "Radiant restored splendor inside the Myriad Realms Pavilion main hall beneath flowing starry sky-ceilings, gleaming golden-veined white jade galleries, and nine white-jade steps leading to the Qiankun Dao Platform. Cyan-robed Gu Yuan smiles gently patting the head of jubilant little spirit girl Ling Su—floating barefoot in a pastel-pink luminescent wide-butterfly-sleeve feather-silk dress with star-pearl double hair buns. Above the platform core revolve two interlocking core fragments like yin-yang fishes: glowing cyan-jade lotus shard and burning red-gold martial shard"
+    },
+    {
+      "id": "02-035-02",
+      "chapter": 35,
+      "chapter_file": "chap035.md",
+      "chapter_title": "第三十五章　演武殿啟，九曜星圖",
+      "section_index": 2,
+      "section_heading": "二、初探演武，道碑推演",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素"
+      ],
+      "zh_summary": "踏過刻有太古金篆【萬法演武】十丈玄玉星金巨門，萬丈方圓黑石鏡面殿宇矗立三千座百丈太初神鐵推演道碑、穹頂模擬無垠太古星空；中央主道碑前青衫顧淵右手按碑，金色鏡瀑演出微縮混沌武仙法相並亮起七處待優化赤紅光點，粉衣靈素飄旁俏皮觀望。",
+      "prompt": "Expansive surreal interior of the newly opened Myriad Laws Martial Hall entered past ten-zhang dark-jade gold-trimmed gates beneath an infinite holographic cosmos dome. Across the mirror-black celestial stone floor soar three thousand hundred-zhang primordial iron deduction monoliths. Pressing one calm palm against the central giant stele, cyan-robed Gu Yuan watches golden waterfalls pour across the polished black surface projecting a translucent miniature Chaos Martial-Immortal Avatar marked with seven glowing crimson weak points for refinement while pastel-pink twin-bunned Ling Su floats beside him curiously"
+    },
+    {
+      "id": "02-035-03",
+      "chapter": 35,
+      "chapter_file": "chap035.md",
+      "chapter_title": "第三十五章　演武殿啟，九曜星圖",
+      "section_index": 3,
+      "section_heading": "三、星盤定界，九曜初顯",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素"
+      ],
+      "zh_summary": "道台右側第二塊碎片金光直衝穹頂天機閣渾天星盤，將主殿化作立體星海！半空徐徐展開宏偉【九曜星圖】，九顆燃燒金色神焰的巨陽恆星環繞一座沐浴神輝的大陸，雲霧間隱見巍峨神霄帝宮與太陽神祇圖騰並亮起編號03金字，青衫顧淵摩挲玉佩從容仰望。",
+      "prompt": "Grand cosmic prophecy inside the darkened Myriad Realms Pavilion transformed into a soaring three-dimensional holographic starfield triggered by golden beams from the Qiankun Dao Platform. Floating magnificently above, a shimmering ancient Nine-Luminaries Star Map reveals nine colossal blazing golden suns orbiting a majestic cloud-shrouded divine continent housing towering imperial palaces and radiant sun-deity sigils beneath luminous celestial runes marking Realm Number Three. Standing below with twin-bunned pink-clad Ling Su pointing cheerfully, cyan-robed Gu Yuan strokes his jade pendant gazing calmly upward"
+    },
+    {
+      "id": "02-036-01",
+      "chapter": 36,
+      "chapter_file": "chap036.md",
+      "chapter_title": "第三十六章　雪峰定錨，臨門一線",
+      "section_index": 1,
+      "section_heading": "一、雪峰紅爐，劍心相許",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "雲海之上天劍山凌霄雪峰問天劍坪，紅梅斜探覆雪青竹草廬，紅泥火爐上白瓷長頸酒壺溫著熱氣騰騰雪梨靈酒；罕見換上一襲淡水藍色流仙軟煙羅裙、外披雪白狐裘大氅、斜插白玉素簪微點絳紅唇脂的洛寒衣耳根緋紅，越過石案主動以溫涼纖手覆上青衫顧淵肩雪未融的大手。",
+      "prompt": "Breathtaking romantic winter solitude atop soaring Lingxiao Snow Peak above billowing clouds, beside a snow-dusted bamboo cottage and gnarled crimson plum blossoms. Over a warm terracotta brazier between them sits a white porcelain wine flask steaming on a bluestone table next to crystal-hilt Duanxing. Dressed away from battle in a flowing pale ice-blue silk gown beneath a snow-white fox-fur cloak, plain white-jade hairpin, and subtle winter-plum crimson lip tint, blushing Luo Hanyi shyly reaches across the stone table to cover snow-flecked pale-cyan-robed Gu Yuan's warm hand"
+    },
+    {
+      "id": "02-036-02",
+      "chapter": 36,
+      "chapter_file": "chap036.md",
+      "chapter_title": "第三十六章　雪峰定錨，臨門一線",
+      "section_index": 2,
+      "section_heading": "二、竹廬春暖，玄奼定錨",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "暮雪夜靜的青竹草廬內室僅燃一盞長明靈燈，青竹屏風隔絕窗外紛飛大雪；銀狐皮褥竹榻間成年道侶顧淵與洛寒衣十指緊扣深情相擁，微鬆淡水藍羅裙輕滑肩頭，周身交纏淡金混沌星火與晶瑩冰蓮劍韻，一枚赤金色星辰青蓮【紅顏時空錨點】在洛寒衣眉心悄然綻放。",
+      "prompt": "Vertical intimate romantic portrait inside the peaceful snow-hushed bamboo cottage warmed by a single eternal spirit lamp behind a carved bamboo screen as snowflakes drift past lattice windows. Seated embracing on a snowy silver-fox fur bamboo daybed, consenting adult lovers Gu Yuan and Luo Hanyi lace fingers tightly—her loosened pale ice-blue silk outer skirt slipping gracefully off porcelain shoulders amidst trembling eyelashes and rosy cheeks. Golden chaos star-fire intertwines with shimmering ice-lotus aura around them as a red-gold star-lotus temporal anchor blooms gently on her forehead"
+    },
+    {
+      "id": "02-036-03",
+      "chapter": 36,
+      "chapter_file": "chap036.md",
+      "chapter_title": "第三十六章　雪峰定錨，臨門一線",
+      "section_index": 3,
+      "section_heading": "三、朝霞辭別，星門餘波",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "洛寒衣"
+      ],
+      "zh_summary": "萬丈朝霞染金凌霄雪峰與枝頭紅梅，重換素白束袖劍袍、腰多繫一枚溫潤青玉平安扣的洛寒衣懷捧斷星神劍於問天劍坪微笑佇立，一片紅梅飄落；青衫顧淵立於燦爛星辰萬界門漩渦邊瀟灑抱拳告別，光門外緣隱現一圈因界域重塑餘波引起的微弱空間偏折漣漪。",
+      "prompt": "Luminous golden sunrise painting Lingxiao Snow Peak and crimson plum branches in warm apricot-gold light. Standing gracefully by the Sword Terrace in crisp snow-white sword robes newly accented at her waist by a warm green-jade peace amulet while cradling Duanxing, newly transcendent Luo Hanyi watches peacefully with a soft smile as a single red petal drifts through sparkling air. Stepping back into an open shimmering silver-blue Star Gate swirling in dawn radiance, pale-cyan-robed Gu Yuan turns with a gallant cupped-fist farewell—unseen outer space ripples subtly bending the glowing portal rim"
+    },
+    {
+      "id": "02-037-01",
+      "chapter": 37,
+      "chapter_file": "chap037.md",
+      "chapter_title": "第三十七章　星門餘波，越溪浣紗",
+      "section_index": 1,
+      "section_heading": "一、星軌偏折，越溪初遇",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施"
+      ],
+      "zh_summary": "霧氣氤氳、青山如黛垂柳拂水的江南越州苧蘿溪畔，青石淺灘旁竹籃裡堆著漂洗的雪白越羅輕紗；約十八九歲、青竹簪挽烏髮、微帶清愁病弱之美的素衣少女西施提著裙角踏入淺水，伸出一根修長竹篙拉起衣衫濕透卻氣度從容的落水青衫書生顧淵。",
+      "prompt": "Misty idyllic Jiangnan morning along clear Zhuluo Stream framed by emerald hills and trailing green willows dipping into rippling water. Beside a bamboo basket of snow-white Yue silk cloth resting on wet bluestone shallows, graceful maiden Xi Shi—about eighteen or nineteen, wearing unadorned white-gauze country robes with dark hair loosely pinned by a simple green-bamboo hairpin and a gentle touch of fragile wistfulness—steps barefoot into clear shallow water extending a slender bamboo pole to pull out drenched yet serene scholar Gu Yuan in soaked pale-cyan robes"
+    },
+    {
+      "id": "02-037-02",
+      "chapter": 37,
+      "chapter_file": "chap037.md",
+      "chapter_title": "第三十七章　星門餘波，越溪浣紗",
+      "section_index": 2,
+      "section_heading": "二、水閣茶談，范蠡密報",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施",
+        "范蠡"
+      ],
+      "zh_summary": "垂柳竹林掩映的臨水苧蘿溪水閣內室，院外晾著素白越紗；換上乾淨青布長衫的顧淵置手爐於木桌熱氣薑茶旁，餘光瞥見書案詩卷下壓著太湖水師換防輿圖與菖蒲盆底藏著的三尺柳葉柔水軟劍，對面素衣青簪西施輕吹茶霧，門扉輕推步入月白儒衫清矍謀士范蠡。",
+      "prompt": "Cozy sunlit interior of a wooden waterside pavilion over Zhuluo Stream seen beyond drying white silk sheets and swaying willows outside. Changed into neat blue-cloth scholar robes beside a hand-warmer and two steaming bowls of ginger tea, calm Gu Yuan notices a worn Taihu naval map peeking beneath poetry scrolls on a desk and a slender willow-leaf soft sword tucked under potted sweet-flag by the window. Opposite him, gentle bamboo-pinned Xi Shi blows tea steam as refined scholar-strategist Fan Li in moon-white Confucian robes steps quietly through the doorway carrying a wax-sealed letter"
+    },
+    {
+      "id": "02-038-01",
+      "chapter": 38,
+      "chapter_file": "chap038.md",
+      "chapter_title": "第三十八章　越州危局，捧心非病",
+      "section_index": 1,
+      "section_heading": "一、危局獻策，道破玄陰",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施",
+        "范蠡"
+      ],
+      "zh_summary": "燭火搖曳的苧蘿溪水閣木廳，青布長衫顧淵負手自屏風後內室從容步出；月白儒衫范蠡警惕如蒼鷹般伸臂護在西施身前；輕拉范蠡衣袖卻右手下意識輕按心口的素衣青簪西施秋水美眸越過燭光直視顧淵，震驚聽他一語道破「捧心非病」實為玄陰柔水脈。",
+      "prompt": "Dramatic candlelit chamber reveal inside the Zhuluo Stream wooden pavilion as deep shadows flicker across wooden lattice walls. Emerging calmly with hands behind his back from behind a painted inner screen in crisp blue-cloth robes, Gu Yuan sparks instant alarm in keen strategist Fan Li, who steps defensively in front of Xi Shi in moon-white robes with subtle cold glints at his sleeve. Holding Fan Li back lightly while resting one slender hand instinctively over her aching heart, bamboo-pinned Xi Shi stares across warm candlelight in stunned clarity as Gu Yuan names her hidden Yin-Water meridian"
+    },
+    {
+      "id": "02-038-02",
+      "chapter": 38,
+      "chapter_file": "chap038.md",
+      "chapter_title": "第三十八章　越州危局，捧心非病",
+      "section_index": 2,
+      "section_heading": "二、並肩之約，夜欄聽風",
+      "category": "人物／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施",
+        "范蠡"
+      ],
+      "zh_summary": "煙雨暮色映亮木窗竹影，水閣內原本緊繃試探徹底融化；竹簪素衣的西施眼波水光微漾、毅然放下棋子命運向青布長衫顧淵鄭重屈膝一福，應允攜手赴姑蘇掌握自身人生，一旁范蠡佩服拱手致意，窗外漸沉夜色與深邃越溪流水映照前路。",
+      "prompt": "Poignant twilight resolution beside the open wooden lattice windows looking over darkening bamboo silhouettes and ink-dark Zhuluo Stream waters under gentle drizzle. Free of hesitation, graceful Xi Shi in simple white robes and green-bamboo hairpin executes a solemn dignified curtsy toward composed Gu Yuan in blue-cloth robes, bright resolve shining through clear misty eyes as she chooses to claim her own destiny alongside him. Beside the table, dignified Fan Li cups his hands in earnest respect against warm evening lantern light"
+    },
+    {
+      "id": "02-039-01",
+      "chapter": 39,
+      "chapter_file": "chap039.md",
+      "chapter_title": "第三十九章　水月破脈，柔勁初成",
+      "section_index": 1,
+      "section_heading": "一、靜室破脈，踏水無痕",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施"
+      ],
+      "zh_summary": "清晨越溪薄霧穿窗滲入檀香嫋嫋的水閣靜室；換上俐落月白練功服、青帶束髮盤坐蒲團的西施與席地隔空半寸相對雙掌的顧淵共運內息，窗外溪水清霧自動湧入化成晶瑩水霧環繞流轉，病容盡消的她指尖凝出一縷靈動如溪的淡藍柔水真氣。",
+      "prompt": "Serene misty morning meridian-opening session inside the sandalwood-scented upper water-pavilion room as drifting stream fog curls through open wooden windows. Seated cross-legged on a meditation cushion in fitted moon-white martial training robes with hair tied simply in a blue silk ribbon, Xi Shi faces seated blue-clad Gu Yuan whose palms hover half an inch before hers pouring gentle spring-warm aura. Luminous clear creek vapor coils gracefully through the window around them, clearing pain from her brows as a translucent sapphire-blue flowing water-qi ribbon spirals playfully at her fingertips"
+    },
+    {
+      "id": "02-039-02",
+      "chapter": 39,
+      "chapter_file": "chap039.md",
+      "chapter_title": "第三十九章　水月破脈，柔勁初成",
+      "section_index": 2,
+      "section_heading": "二、畫舫弈棋，遠望姑蘇",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施"
+      ],
+      "zh_summary": "第四日越州使團烏篷畫舫順流破開太湖暮色煙波北上；船頭江風輕拂換回素雅青衫、腰懸一管竹笛的顧淵執黑子輕落棋盤天元位，與對坐執白子微笑破局的西施從容手談，遠方煙波水霧盡頭隱現姑蘇雄城青磚城垣與臨湖館娃宮琉璃飛簷。",
+      "prompt": "Atmospheric riverboat voyage gliding north across misty twilight waters of vast Lake Tai aboard a covered painted Yue State barge. Sitting serenely on the open prow beneath trailing boat lanterns, pale-cyan-robed Gu Yuan with a green bamboo flute tucked at his sash calmly places a black Go stone at the center star-point opposite attentive white-stone-holding Xi Shi smiling over the wooden board. Far across the drifting slate-blue lake horizon rise the dark brick ramparts of Gusu City and glazed upturned eaves of lakeside Guanwa Palace"
+    },
+    {
+      "id": "02-040-01",
+      "chapter": 40,
+      "chapter_file": "chap040.md",
+      "chapter_title": "第四十章　館娃驚鴻，老將試劍",
+      "section_index": 1,
+      "section_heading": "一、響屧輕舞，驚豔吳宮",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "西施",
+        "夫差",
+        "伍子胥",
+        "顧淵"
+      ],
+      "zh_summary": "夜幕姑蘇館娃宮絲竹繞梁燈火通明，沉香木響屧廊上僅著月白素紗、青竹簪挽髮的西施足踏木屐在空槽木廊伴太湖夜風翩躚起舞《越溪浣紗舞》，衣袂翻飛如洛水仙子；大殿主座玄黑蟒袍腰佩屬鏤劍的夫差舉金樽驚豔炙視，下首白鬚伍子胥寒眸緊鎖。",
+      "prompt": "Resplendent night banquet atop lakeside Guanwa Palace overlooking moonlit Lake Tai beneath glowing palace lanterns and swirling silk banners. Dancing effortlessly across the hollowed fragrant-wood Ringing-Clogs Corridor, unadorned Xi Shi in flowing moon-white silk gauze with her green-bamboo hairpin glides in graceful clogs like a water goddess as night lake breezes lift her sleeves. Watching intently from the elevated royal seat, proud King Fu Chai in black gold-dragon robes and bronze Shulou sword lifts a golden goblet in fascination while stern white-bearded general Wu Zixu glares coldly beside him"
+    },
+    {
+      "id": "02-040-02",
+      "chapter": 40,
+      "chapter_file": "chap040.md",
+      "chapter_title": "第四十章　館娃驚鴻，老將試劍",
+      "section_index": 2,
+      "section_heading": "二、老將試劍，柔水化鋒",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "伍子胥",
+        "西施",
+        "夫差",
+        "顧淵"
+      ],
+      "zh_summary": "宴席殺機突起，白鬚如刀、玄甲老將伍子胥霍然彈指劍柄釋出無形凌厲武聖劍壓；腳尖輕點響屧廊的月白素紗西施青竹簪紋絲未亂，優雅旋身鼓盪衣紗運轉玄陰柔水脈將剛猛劍氣牽引偏右三寸斬入太湖激起數丈白浪，大殿主座夫差震怒濺酒，末席青衫顧淵低頭淡定品茗傳音。",
+      "prompt": "Tense martial clash exploding silently through the candlelit Guanwa Palace banquet hall. Rising suddenly in dark heavy armor, veteran general Wu Zixu snaps a finger against his sword hilt unleashing a razor-sharp invisible Martial-Saint sword wave—only for moon-white gauze-clad Xi Shi, bamboo hairpin completely undisturbed, to pirouette lightly along the wooden corridor channeling shimmering blue water aura inside billowing sleeves to deflect the ferocious blast cleanly three inches aside out over the terrace, exploding a multi-zhang white geyser from Lake Tai while King Fu Chai slams his spilling goblet and calm Gu Yuan quietly sips tea at the end seat"
+    },
+    {
+      "id": "02-041-01",
+      "chapter": 41,
+      "chapter_file": "chap041.md",
+      "chapter_title": "第四十一章　水月折鋒，反客為主",
+      "section_index": 1,
+      "section_heading": "一、鎖江合圍，一指破陣",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "伍子胥",
+        "夫差",
+        "西施",
+        "范蠡"
+      ],
+      "zh_summary": "午時煙波浩渺太湖水面，數十艘船頭刻著暗紅鎖靈符文的吳州樓船呈半月合圍水月亭；岸邊玄鐵重甲伍子胥抬手催動沖天血紅「鎖江大陣」光幕！亭角陰影中青衫顧淵神色平靜抬右手食指凌空輕點湖面，刺目血幕應指炸成泡沫消散，岸邊伍子胥悶哼震退三步。",
+      "prompt": "Sunlit midday stalemate atop the broad lakeside Water-Moon Pavilion surrounded by dozens of Wu State war galleys bristling with glowing crimson rune prows arcing across wide rippling Lake Tai. Standing on the stony shore in heavy iron armor, Wu Zixu raises his palm unleashing a towering blood-red Locking-River Array dome around the pavilion—only for calm pale-cyan-robed Gu Yuan standing half in pavilion shadow to silently point one pale index finger toward the lake surface, popping the monumental crimson barrier like a soap bubble and knocking shocked Wu Zixu back three steps as King Fu Chai stares"
+    },
+    {
+      "id": "02-041-02",
+      "chapter": 41,
+      "chapter_file": "chap041.md",
+      "chapter_title": "第四十一章　水月折鋒，反客為主",
+      "section_index": 2,
+      "section_heading": "二、水月折鋒，十年罷兵",
+      "category": "戰鬥／場景",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "西施",
+        "夫差",
+        "范蠡",
+        "顧淵"
+      ],
+      "zh_summary": "水月亭內劍氣激盪！玄黑蟒袍夫差拔劍揮出如金色怒龍般的武聖劍氣強壓而來；月白衣袂飄飛的西施自袖中拔出薄如柳葉的【柳葉柔水軟劍】，足點白玉磚借太湖水氣於身前畫出圓融水幕弧光，生生牽引偏折金龍劍氣斬落亭外湖面掀起十丈巨浪，三道劍影逼退親衛穩訂十年盟約。",
+      "prompt": "Graceful water-over-iron showdown inside the marble Water-Moon Pavilion framed by soaring Taihu waves. King Fu Chai in black dragon robes points ancient bronze Shulou forward, blasting a fierce golden dragon-shaped sword arc straight across the pavilion floor. Unflinching in fluttering moon-white robes and green-bamboo hairpin, Xi Shi whips her paper-thin willow-leaf soft sword from her sleeve, drawing a luminous curving curtain of lake-water energy that smoothly bends the roaring gold dragon sideways out over the railing to cleave Lake Tai into a ten-zhang geyser before calm Fan Li and Gu Yuan"
+    },
+    {
+      "id": "02-042-01",
+      "chapter": 42,
+      "chapter_file": "chap042.md",
+      "chapter_title": "第四十二章　辭別五湖，月下傾心",
+      "section_index": 1,
+      "section_heading": "一、辭別五湖，自強立心",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "西施",
+        "范蠡",
+        "顧淵"
+      ],
+      "zh_summary": "越州畫舫午後重返竹影婆娑、垂柳輕拂的苧蘿溪畔；卸去官袍改穿素色布衣的范蠡腰佩溫玉豁達朗笑拱手惜別，柳蔭下西施坦然微笑屈膝一福婉拒共泛五湖，決意留守越溪自創江南「水月閣」；後方水閣木欄前負手而立的青衫顧淵身影映襯著清風翠竹。",
+      "prompt": "Warm bittersweet farewell along the willow-shaded bluestone path beside clear Zhuluo Stream under golden afternoon sunbeams. Having traded court robes for simple natural linen garments with a jade pendant, smiling strategist Fan Li bows gallantly while preparing to roam the Five Lakes in cheerful retirement. Beneath whispering willows, calm Xi Shi drops an earnest respectful curtsy refusing his offer to leave, bright with clear resolve to build her own Water-Moon Pavilion in Jiangnan while cyan-robed Gu Yuan watches thoughtfully from the wooden waterside gallery balustrade behind"
+    },
+    {
+      "id": "02-042-02",
+      "chapter": 42,
+      "chapter_file": "chap042.md",
+      "chapter_title": "第四十二章　辭別五湖，月下傾心",
+      "section_index": 2,
+      "section_heading": "二、素紗捧茶，月下傾心",
+      "category": "人物",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "西施",
+        "顧淵"
+      ],
+      "zh_summary": "一輪明月升上波光粼粼的越溪夜空；苧蘿溪水閣木窗前，重新換回初見時素白越羅輕紗、烏黑長髮如瀑披散肩頭的西施放下兩盞清茶，走到青衫顧淵身前微微仰首，雙頰飛紅卻鳳眸澄澈堅定，主動伸出溫涼素手輕握他溫暖寬厚的掌心。",
+      "prompt": "Vertical moonlit romantic portrait by the open lattice window of Zhuluo Stream Water Pavilion overlooking silver-shimmering lake waters. Returning to her original unadorned snowy-white Yue silk gauze robe with ink-black hair spilling loosely down her shoulders, Xi Shi sets aside two fragrant tea bowls and steps smoothly before pale-cyan-robed Gu Yuan. Lifting her luminous rose-flushed face with clear unshakeable devotion under soft moonlight, the graceful young beauty softly offers her slender cool hands as he warmly encloses them inside his palms"
+    },
+    {
+      "id": "02-043-01",
+      "chapter": 43,
+      "chapter_file": "chap043.md",
+      "chapter_title": "第四十三章　玄奼水月，破百歸樓（卷二終章）",
+      "section_index": 1,
+      "section_heading": "一、燭影水月，玄奼破百",
+      "category": "雙修情節",
+      "aspect_ratio": "3:4",
+      "characters": [
+        "顧淵",
+        "西施"
+      ],
+      "zh_summary": "水閣紅燭微搖、木窗透入如練太湖月色灑落紗帳輕垂木榻；半透明白紗掩映間成年道侶顧淵與西施深情相擁、十指緊扣於肩背，素白輕紗輕滑過瓷白肩頸；純陽大道金輝與玄陰柔水脈共鳴交融，化作溫暖金色星輝與水藍月華霧海升騰，正式推動古樓突破破百大關。",
+      "prompt": "Vertical serene romantic illustration inside the candlelight-warmed stream pavilion where silver Lake Tai moonlight streams past bamboo windows onto a sheer white-curtained wooden bed. Embracing tenderly behind drifting translucent silk veils, consenting adults Gu Yuan and Xi Shi clasp fingers warmly—her snowy Yue silk outer veil slipping gracefully off alabaster shoulders as soft misty tears shimmer on long closed eyelashes and rosy cheeks. Radiant warm golden pure-yang currents swirl smoothly with glowing sapphire-blue water-moon mist, transforming into a luminous peaceful Yin-Yang cosmos halo"
+    },
+    {
+      "id": "02-043-02",
+      "chapter": 43,
+      "chapter_file": "chap043.md",
+      "chapter_title": "第四十三章　玄奼水月，破百歸樓（卷二終章）",
+      "section_index": 2,
+      "section_heading": "二、越溪贈玉，踏門辭別",
+      "category": "場景／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "西施"
+      ],
+      "zh_summary": "卯時晨霧氤氳的越溪渡口垂柳輕擺，已踏入武道大宗師、如出塵水仙般明豔的西施換上清雅月白長裙、青竹簪挽髮、腰佩柳葉柔水軟劍；青衫顧淵含笑親自將一枚溫潤剔透的【越溪青玉佩】繫於她腰間，二人相視惜別，身後江面晨霧中璀璨二號星門在虛空穩固洞開。",
+      "prompt": "Crisp dawn mist along the swaying willow-lined stone ferry dock at Yuexi River. Radiant with freshly ascended Grandmaster grace like a luminous water narcissus in an elegant moon-white flowing long dress, green-bamboo hairpin, and waist-hung willow-leaf soft sword, serene Xi Shi smiles affectionately as pale-cyan-robed Gu Yuan gently ties a glowing translucent green 'Yuexi Azure-Jade Pendant' token at her sash. Out over the misty river surface behind them shines a fully stabilized shimmering silver-blue Number-Two Star Gate ready for return"
+    },
+    {
+      "id": "02-043-03",
+      "chapter": 43,
+      "chapter_file": "chap043.md",
+      "chapter_title": "第四十三章　玄奼水月，破百歸樓（卷二終章）",
+      "section_index": 3,
+      "section_heading": "三、凱旋歸樓，青玄遙望",
+      "category": "建築／人物",
+      "aspect_ratio": "16:9",
+      "characters": [
+        "顧淵",
+        "靈素",
+        "柳清虛",
+        "沈玄清",
+        "慕容玥"
+      ],
+      "zh_summary": "破百後煥然一新的萬界樓主殿穹頂星河連綿、深處【萬法演武殿】金門巍峨生輝；青衫顧淵凱旋落地與淡粉色流光蝶袖羽衣靈素歡呼相迎，前方左側一號青銅萬界門如春水蕩漾映現青玄界三女跨界相望微笑：戴紫金道冠玄青掌門袍的柳清虛、藏經閣執玉簡的沈玄清、落霞仙城高台撥紫金算盤的紅衣慕容玥。",
+      "prompt": "Joyous grand finale inside the revitalized gleaming Myriad Realms Pavilion main hall below swirling galaxies and distant monumental golden gates of the newly unlocked Myriad Laws Martial Hall. Stepping out beside joyous twin-bunned Ling Su floating in her pastel-pink butterfly-sleeve feather dress, victorious cyan-robed Gu Yuan gazes toward the rippling watery surface of the Number-One Bronze Realm Gate showing three mirrored visions from Qingxuan Realm: dignified Liu Qingxu in dark azure-black cloud Daoist robes and violet-gold crown pressing the sect jade seal, poised Shen Xuanqing in white moon-splendor silk holding a glowing jade scroll among floating shelves, and alluring crimson-clad Murong Yue clicking a purple-gold abacus above lantern-lit spirit airships—all three smiling warmly across worlds"
+    }
+  ]
+}
