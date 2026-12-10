@@ -22,7 +22,7 @@ scale:
   total_chapters: 449
   note: "各卷獨立計數；既有 1～11 卷為舊版存檔，全書重寫與後續卷次全面採用輕喜劇輕鬆路線（見 docs/arcs/writing_guide.md v2.0）"
   volumes:
-    - { volume: 1, name: "第一卷 仙門歸來・青玄風雲", chapters: "001-023 (共 23 章，含卷一番外)" }
+    - { volume: 1, name: "第一卷 仙門歸來・青玄風雲", chapters: "001-023 (共 23 章，含卷一番外；v2.0 輕喜劇重寫完成)" }
     - { volume: 2, name: "第二卷 諸天第一步・滄瀾風雲", chapters: "001-043 (共 43 章，含卷二番外)" }
     - { volume: 3, name: "第三卷 諸天回首・青玄歸途", chapters: "001-040 (共 40 章)" }
     - { volume: 4, name: "第四卷 九曜神域・神座之爭", chapters: "001-036 (共 36 章)" }
