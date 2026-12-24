@@ -32,7 +32,7 @@ scale:
     - { volume: 8, name: "第八卷 諾瓦星・生命之問", chapters: "001-046 (共 46 章；v2.0 輕喜劇重寫完成)" }
     - { volume: 9, name: "第九卷 幽羅界", chapters: "001-046 (共 46 章；v2.0 輕喜劇重寫完成)" }
     - { volume: 10, name: "第十卷 萬界樓・返照本源", chapters: "001-046 (共 46 章)" }
-    - { volume: 11, name: "第十一卷 文瀾界・女帝新紀", chapters: "001-046 (共 46 章，初稿)" }
+    - { volume: 11, name: "第十一卷 文瀾界・女帝新紀", chapters: "001-046 (共 46 章；v2.0 輕喜劇重寫完成)" }
 
 parts:
   - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-16（暫估，第十一卷後約再 5 卷）", status: in_progress }
