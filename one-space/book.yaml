@@ -34,6 +34,7 @@ scale:
     - { volume: 10, name: "第十卷 萬界樓・返照本源", chapters: "001-046 (共 46 章；v2.0 輕喜劇重寫完成)" }
     - { volume: 11, name: "第十一卷 文瀾界・女帝新紀", chapters: "001-046 (共 46 章；v2.0 輕喜劇重寫完成)" }
     - { volume: 12, name: "第十二卷 滄溟界・共潮", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
+    - { volume: 13, name: "第十三卷 遺星界", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
 
 parts:
   - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-16（暫估，第十一卷後約再 5 卷）", status: in_progress }
