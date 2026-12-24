@@ -38,6 +38,7 @@ scale:
     - { volume: 14, name: "第十四卷 太虛界・記得", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
     - { volume: 15, name: "第十五卷 影戲界・有窗的放映", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
     - { volume: 16, name: "第十六卷 山海界・接棒", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
+    - { volume: 17, name: "第十七卷 諸界歸位", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
 
 parts:
   - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-16（暫估，第十一卷後約再 5 卷）", status: in_progress }
