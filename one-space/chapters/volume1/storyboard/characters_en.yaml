@@ -1,0 +1,25 @@
+# 英文角色片段：build_prompts.py 依每格的 chars 自動前置。與 images/prompts/vol01.json 既有用詞一致。
+# 只放長相與固定服裝；表情與動作寫在每格 prompt。沒列在這裡的角色，由該格 prompt 自行描述。
+style: "Chinese Xianxia webcomic panel, refined semi-realistic painterly style, clean ink outlines, intricate Hanfu drapery, volumetric lighting, high detail. No text, no speech bubbles, no captions, no watermark."
+shots:
+  遠景: "extreme wide shot"
+  全景: "wide establishing shot"
+  中景: "medium shot"
+  近景: "close shot"
+  特寫: "extreme close-up"
+  俯視: "high-angle view"
+  仰視: "low-angle view"
+  全景俯視: "wide high-angle view"
+  全景仰視: "wide low-angle view"
+  中景仰視: "medium low-angle shot"
+  中景俯視: "medium high-angle shot"
+  近景仰視: "close low-angle shot"
+wide_shots: [遠景, 全景, 全景俯視, 全景仰視, 俯視]   # 這些用 16:9，其餘 3:4
+characters:
+  顧淵: "Gu Yuan, tall handsome Chinese Xianxia scholar-cultivator, fair skin, calm deep starry eyes, black hair in a white jade hairpin, flowing moon-white wide-sleeved Hanfu"
+  靈素: "Ling Su, snow-fair translucent spirit maiden, expressionless, white feather-silk classical dress, waist-length black hair, barefoot, silvery stardust glow"
+  柳清虛: "Liu Qingxu, cold-elegance Chinese Xianxia beauty, snow-fair skin, clear autumn-water eyes, black hair pinned with a green-jade hairpin, moon-white cloud-patterned Daoist robe"
+  王騰: "Wang Teng, arrogant young noble in ornate crimson-gold robes and earth-grade armor, chin raised, holding a red-gold folding fan"
+  沈玄清: "Shen Xuanqing, regal mature beauty, alabaster skin, flowing black hair, moon-white Taiji cloud-patterned Daoist robes with silk sash"
+  慕容玥: "Murong Yue, peach-blossom cheeks, upturned eyes, elaborate bun with gold-jade swaying hairpins, dark-crimson gown with gold embroidery, white jade abacus pendant"
+  貂蟬: "Diao Chan, serene young Chinese classical beauty, unadorned white robes, a plain wooden hairpin, calm fearless eyes"
