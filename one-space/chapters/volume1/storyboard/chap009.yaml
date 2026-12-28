@@ -12,103 +12,103 @@ sections:
     pages:
       - page: 1
         panels:
-          - {id: 1-1-1, shot: 全景, chars: [顧淵, 沈玄清], scene: 密閣，九華陣盤亮起淡金微光，薄薄隔音結界罩下, action: 石門落鎖，石室靜得聽得見呼吸, dialogue: [], prompt: ""}
-          - {id: 1-1-2, shot: 中景, chars: [顧淵, 沈玄清], scene: 寒玉榻邊, action: 顧淵坐上榻沿，榻上沈玄清單手支頤、似笑非笑, dialogue: [{who: 沈玄清, t: 說, text: 怎麼？剛才放完狠話，現在又不動了？顧道友該不會是沒給元嬰修士治過傷，不知道從哪裡下手吧？}], prompt: ""}
-          - {id: 1-1-3, shot: 近景, chars: [顧淵], scene: 同上, action: 耳根微熱、嘴硬, dialogue: [{who: 顧淵, t: 心聲, text: 體內黑霜都快凍住心脈了，這位還有餘裕拿我打趣。元嬰仙尊的心理素質，簡直強得犯規。}, {who: 顧淵, t: 說, text: 誰說我不知道？隔著這身法袍，我的純陽真元會被陣紋彈開。得罪了，仙尊。}], prompt: ""}
-          - {id: 1-1-4, shot: 特寫, chars: [顧淵, 沈玄清], scene: 同上，只拍顧淵指尖與冰玉扣, action: 他的手指在冰玉扣前頓了半息, dialogue: [{who: 沈玄清, t: 說, text: 剛才連生死狀都敢讓本尊簽的人，面對一件道袍反倒手抖了？}], prompt: ""}
+          - {id: 1-1-1, shot: 全景, chars: [顧淵, 沈玄清], scene: 密閣，九華陣盤亮起淡金微光，薄薄隔音結界罩下, action: 石門落鎖，石室靜得聽得見呼吸, dialogue: [], prompt: "Secret chamber with a nine-flower formation disc glowing faint gold on the floor, a thin soundproof barrier descending like translucent silk; the stone door sealed, the room hushed and still."}
+          - {id: 1-1-2, shot: 中景, chars: [顧淵, 沈玄清], scene: 寒玉榻邊, action: 顧淵坐上榻沿，榻上沈玄清單手支頤、似笑非笑, dialogue: [{who: 沈玄清, t: 說, text: 怎麼？剛才放完狠話，現在又不動了？顧道友該不會是沒給元嬰修士治過傷，不知道從哪裡下手吧？}], prompt: "Gu Yuan sits on the edge of the cold jade couch while Shen Xuanqing, fully robed, props her head on one hand with a half-smile, soft candlelight."}
+          - {id: 1-1-3, shot: 近景, chars: [顧淵], scene: 同上, action: 耳根微熱、嘴硬, dialogue: [{who: 顧淵, t: 心聲, text: 體內黑霜都快凍住心脈了，這位還有餘裕拿我打趣。元嬰仙尊的心理素質，簡直強得犯規。}, {who: 顧淵, t: 說, text: 誰說我不知道？隔著這身法袍，我的純陽真元會被陣紋彈開。得罪了，仙尊。}], prompt: "Gu Yuan with ears faintly reddening, trying to look stubborn and composed, eyes slightly averted."}
+          - {id: 1-1-4, shot: 特寫, chars: [顧淵, 沈玄清], scene: 同上，只拍顧淵指尖與冰玉扣, action: 他的手指在冰玉扣前頓了半息, dialogue: [{who: 沈玄清, t: 說, text: 剛才連生死狀都敢讓本尊簽的人，面對一件道袍反倒手抖了？}], prompt: "Extreme close-up of only Gu Yuan's fingertips pausing for half a breath before an ice-jade clasp on a sash, frosty light on the jade."}
       - page: 2
         panels:
-          - {id: 1-2-1, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 沈玄清嘴角彎起；顧淵不認輸, dialogue: [{who: 沈玄清, t: 說, text: 莫非怕我這把五百年的老骨頭凍著你？}, {who: 顧淵, t: 說, text: 仙尊說笑了，我這人最尊老愛幼。}, {who: 沈玄清, t: 說, text: 尊老？那你手抖什麼？}, {who: 顧淵, t: 說, text: 冷的。}], prompt: ""}
-          - {id: 1-2-2, shot: 中景, chars: [顧淵], scene: 榻邊, action: 廣袖法袍滑落榻邊（只畫落下的衣袍，不畫人身）, dialogue: [], prompt: ""}
-          - {id: 1-2-3, shot: 特寫, chars: [], scene: 寒玉榻，背景一角, action: 榻上只見垂落的烏黑長髮；空氣冒著白氣、幽黑霜紋的意象光影, dialogue: [{who: 顧淵, t: 說, text: 這霜紋比我想的還深。坐直些，我要開始逼出表層的寒煞。}], prompt: ""}
-          - {id: 1-2-4, shot: 中景, chars: [顧淵, 沈玄清], scene: 同上，剪影, action: 沈玄清背對盤膝，顧淵在她身後坐穩，雙掌貼上她後心, dialogue: [{who: 沈玄清, t: 說, text: 嗯。}], prompt: ""}
+          - {id: 1-2-1, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 沈玄清嘴角彎起；顧淵不認輸, dialogue: [{who: 沈玄清, t: 說, text: 莫非怕我這把五百年的老骨頭凍著你？}, {who: 顧淵, t: 說, text: 仙尊說笑了，我這人最尊老愛幼。}, {who: 沈玄清, t: 說, text: 尊老？那你手抖什麼？}, {who: 顧淵, t: 說, text: 冷的。}], prompt: "Shen Xuanqing's lips curve into a knowing smile; Gu Yuan refuses to back down, jaw set, both faces half in candlelight."}
+          - {id: 1-2-2, shot: 中景, chars: [顧淵], scene: 榻邊, action: 廣袖法袍滑落榻邊（只畫落下的衣袍，不畫人身）, dialogue: [], prompt: "Gu Yuan's wide-sleeved outer robe slides down and pools beside the couch; only the fallen fabric is shown, no figure."}
+          - {id: 1-2-3, shot: 特寫, chars: [], scene: 寒玉榻，背景一角, action: 榻上只見垂落的烏黑長髮；空氣冒著白氣、幽黑霜紋的意象光影, dialogue: [{who: 顧淵, t: 說, text: 這霜紋比我想的還深。坐直些，我要開始逼出表層的寒煞。}], prompt: "Background corner of the cold jade couch: only a fall of glossy black long hair hanging over the edge, white chill-mist rising and ghostly black frost patterns in the air."}
+          - {id: 1-2-4, shot: 中景, chars: [顧淵, 沈玄清], scene: 同上，剪影, action: 沈玄清背對盤膝，顧淵在她身後坐穩，雙掌貼上她後心, dialogue: [{who: 沈玄清, t: 說, text: 嗯。}], prompt: "Silhouette through drifting mist: Shen Xuanqing sits cross-legged with her back turned, Gu Yuan seated behind her with both palms pressed on her back, both wrapped in robes and gauze."}
       - page: 3
         panels:
-          - {id: 1-3-1, shot: 特寫, chars: [顧淵], scene: 掌心, action: 冰寒與金色純陽真元碰撞，迸出白氣與金芒, dialogue: [{who: 沈玄清, t: 說, text: 唔……！}], prompt: ""}
-          - {id: 1-3-2, shot: 近景, chars: [顧淵], scene: 同上, action: 他運轉《太上玄奼真經》第一層，掌心湧出金色暖流, dialogue: [], prompt: ""}
-          - {id: 1-3-3, shot: 近景, chars: [沈玄清], scene: 同上, action: 她身體一顫，額角滲細汗，往後軟軟靠去, dialogue: [], prompt: ""}
-          - {id: 1-3-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上，剪影, action: 顧淵扶住她腰側，在她耳邊低語；她咬唇、耳根染緋紅, dialogue: [{who: 顧淵, t: 說, text: 忍著點。表層寒毒在往外排，氣息放緩，別硬扛。}, {who: 沈玄清, t: 說, text: 少囉嗦。}, {who: 顧淵, t: 說, text: 這是關心。}, {who: 沈玄清, t: 說, text: 本尊知道。}], prompt: ""}
+          - {id: 1-3-1, shot: 特寫, chars: [顧淵], scene: 掌心, action: 冰寒與金色純陽真元碰撞，迸出白氣與金芒, dialogue: [{who: 沈玄清, t: 說, text: 唔……！}], prompt: "Extreme close-up of his palm: icy cold and golden pure-yang true essence colliding, bursts of white vapor and golden sparks."}
+          - {id: 1-3-2, shot: 近景, chars: [顧淵], scene: 同上, action: 他運轉《太上玄奼真經》第一層，掌心湧出金色暖流, dialogue: [], prompt: "Gu Yuan circulates the first layer of the scripture, warm golden currents streaming from his palms, brow furrowed in concentration."}
+          - {id: 1-3-3, shot: 近景, chars: [沈玄清], scene: 同上, action: 她身體一顫，額角滲細汗，往後軟軟靠去, dialogue: [], prompt: "Shen Xuanqing trembles, fine sweat on her temple, leaning softly backward, eyes closing, wrapped in silk robes."}
+          - {id: 1-3-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上，剪影, action: 顧淵扶住她腰側，在她耳邊低語；她咬唇、耳根染緋紅, dialogue: [{who: 顧淵, t: 說, text: 忍著點。表層寒毒在往外排，氣息放緩，別硬扛。}, {who: 沈玄清, t: 說, text: 少囉嗦。}, {who: 顧淵, t: 說, text: 這是關心。}, {who: 沈玄清, t: 說, text: 本尊知道。}], prompt: "Silhouette in mist: Gu Yuan steadies her at the waist over her robes and whispers near her ear; she bites her lip, her ear flushed crimson."}
 
   - sec: 2
     title: 神魂相引，坦誠相見
     pages:
       - page: 4
         panels:
-          - {id: 2-4-1, shot: 全景, chars: [], scene: 石室，寒氣化成白茫茫水霧翻滾, action: 霧氣瀰漫，只見朦朧剪影, dialogue: [], prompt: ""}
-          - {id: 2-4-2, shot: 近景, chars: [顧淵], scene: 同上, action: 他皺眉、額頭滲汗, dialogue: [{who: 旁白, t: 旁白, text: 表層煞氣驅散大半，真正致命的核心煞氣卻縮在丹田與元嬰深處，像受驚的毒蛇。}], prompt: ""}
-          - {id: 2-4-3, shot: 特寫, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵搖頭；沈玄清氣息微喘, dialogue: [{who: 顧淵, t: 說, text: 單靠掌力隔空渡氣，穿不透元嬰外圍的本命防禦。強行硬衝，只會把妳的丹田一起震碎。}, {who: 沈玄清, t: 說, text: 那你說，該怎麼辦？}], prompt: ""}
-          - {id: 2-4-4, shot: 近景, chars: [沈玄清], scene: 同上, action: 她側過臉，水光瀲灩的美眸帶著決絕，低笑, dialogue: [{who: 沈玄清, t: 說, text: 既如此……還等什麼？}], prompt: ""}
+          - {id: 2-4-1, shot: 全景, chars: [], scene: 石室，寒氣化成白茫茫水霧翻滾, action: 霧氣瀰漫，只見朦朧剪影, dialogue: [], prompt: "Wide view of the stone chamber filling with thick white water-mist as the cold turns to vapor, only vague shadowy silhouettes behind silk drapes, candle glow."}
+          - {id: 2-4-2, shot: 近景, chars: [顧淵], scene: 同上, action: 他皺眉、額頭滲汗, dialogue: [{who: 旁白, t: 旁白, text: 表層煞氣驅散大半，真正致命的核心煞氣卻縮在丹田與元嬰深處，像受驚的毒蛇。}], prompt: "Gu Yuan frowns, sweat beading on his forehead, face tense with effort in the mist."}
+          - {id: 2-4-3, shot: 特寫, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵搖頭；沈玄清氣息微喘, dialogue: [{who: 顧淵, t: 說, text: 單靠掌力隔空渡氣，穿不透元嬰外圍的本命防禦。強行硬衝，只會把妳的丹田一起震碎。}, {who: 沈玄清, t: 說, text: 那你說，該怎麼辦？}], prompt: "Gu Yuan shakes his head slightly; Shen Xuanqing's breath comes light and shaky, their faces close, soft backlit mist."}
+          - {id: 2-4-4, shot: 近景, chars: [沈玄清], scene: 同上, action: 她側過臉，水光瀲灩的美眸帶著決絕，低笑, dialogue: [{who: 沈玄清, t: 說, text: 既如此……還等什麼？}], prompt: "Shen Xuanqing turns her face to the side, shining watery eyes full of resolve, a low smile on her lips, loose hair across her shoulder."}
       - page: 5
         panels:
-          - {id: 2-5-1, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上，剪影與霧, action: 沈玄清主動轉身，玉臂環上他的頸；顧淵呼吸一滯, dialogue: [{who: 顧淵, t: 說, text: 仙尊……？！}], prompt: ""}
-          - {id: 2-5-2, shot: 特寫, chars: [沈玄清], scene: 同上, action: 睫毛掛著細碎水珠，指尖劃過他的喉結（只畫指與頸）, dialogue: [{who: 沈玄清, t: 說, text: 顧道友，不必憐惜本尊，只管施為。若連這點風浪都受不住，本尊這五百年道行，也算白修了。}], prompt: ""}
-          - {id: 2-5-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他低笑，眼神定下來, dialogue: [{who: 顧淵, t: 心聲, text: 被五百年仙尊主動反撩到這份上，再裝正人君子，簡直是對仙尊的不尊重。}, {who: 顧淵, t: 說, text: 這可是仙尊自己說的，待會兒別喊停。}], prompt: ""}
-          - {id: 2-5-4, shot: 全景, chars: [], scene: 石窗外，一輪月被薄雲遮住；窗內只剩燭光與霧氣, action: 場景切到窗外，紫金經文光幕在霧中一閃而過, dialogue: [{who: 旁白, t: 旁白, text: 《太上玄奼真經》第一層與第二層同時運轉，極陰與極陽兩股力量在這方天地間交融匯聚。}], prompt: ""}
+          - {id: 2-5-1, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上，剪影與霧, action: 沈玄清主動轉身，玉臂環上他的頸；顧淵呼吸一滯, dialogue: [{who: 顧淵, t: 說, text: 仙尊……？！}], prompt: "Silhouettes through mist: Shen Xuanqing turns and loops her arms around Gu Yuan's neck, robes still on, Gu Yuan's breath catching."}
+          - {id: 2-5-2, shot: 特寫, chars: [沈玄清], scene: 同上, action: 睫毛掛著細碎水珠，指尖劃過他的喉結（只畫指與頸）, dialogue: [{who: 沈玄清, t: 說, text: 顧道友，不必憐惜本尊，只管施為。若連這點風浪都受不住，本尊這五百年道行，也算白修了。}], prompt: "Extreme close-up of Shen Xuanqing's lashes beaded with tiny droplets and a fingertip tracing along his neck, only finger and throat shown."}
+          - {id: 2-5-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他低笑，眼神定下來, dialogue: [{who: 顧淵, t: 心聲, text: 被五百年仙尊主動反撩到這份上，再裝正人君子，簡直是對仙尊的不尊重。}, {who: 顧淵, t: 說, text: 這可是仙尊自己說的，待會兒別喊停。}], prompt: "Gu Yuan gives a low laugh, his gaze settling into steady resolve, candlelight warm on his face."}
+          - {id: 2-5-4, shot: 全景, chars: [], scene: 石窗外，一輪月被薄雲遮住；窗內只剩燭光與霧氣, action: 場景切到窗外，紫金經文光幕在霧中一閃而過, dialogue: [{who: 旁白, t: 旁白, text: 《太上玄奼真經》第一層與第二層同時運轉，極陰與極陽兩股力量在這方天地間交融匯聚。}], prompt: "Outside the stone window, a moon veiled by thin cloud; within the window only candlelight and mist, a flash of purple-gold scripture light drifting through the vapor."}
 
   - sec: 3
     title: 水火既濟，煞消印融
     pages:
       - page: 6
         panels:
-          - {id: 3-6-1, shot: 全景, chars: [], scene: 識海意象：混沌金絲如溪流湧入冰封丹田, action: 金絲衝破冰封的防線，金白光暈漫開（不見人身）, dialogue: [{who: 旁白, t: 旁白, text: 此刻神魂相引、身心交泰，才算真正開始。}], prompt: ""}
-          - {id: 3-6-2, shot: 近景, chars: [沈玄清, 顧淵], scene: 霧氣與光，只拍剪影與手, action: 兩雙手十指相扣；她仰起脖頸、放下仙尊的矜持, dialogue: [{who: 沈玄清, t: 說, text: 顧淵……慢、慢些……}], prompt: ""}
-          - {id: 3-6-3, shot: 特寫, chars: [], scene: 丹田意象：黑色魔煞像耗子見了貓，在金光中縮向角落, action: 煞氣尖嘶著往角落縮, dialogue: [{who: 顧淵, t: 說, text: 煞氣在縮了，妳感覺到沒有？}, {who: 沈玄清, t: 說, text: 感覺到了……像被什麼東西往外趕。}], prompt: ""}
-          - {id: 3-6-4, shot: 全景, chars: [], scene: 識海：金銀雙色巨大漩渦, action: 太陰玄靈之氣與混沌純陽之氣交織旋轉，魔煞如春雪遇烈陽滋滋消融, dialogue: [{who: 顧淵, t: 說, text: 水火既濟，陰中有陽，陽中有陰。別抗拒，讓妳的太陰玄靈之氣跟上來。}], prompt: ""}
+          - {id: 3-6-1, shot: 全景, chars: [], scene: 識海意象：混沌金絲如溪流湧入冰封丹田, action: 金絲衝破冰封的防線，金白光暈漫開（不見人身）, dialogue: [{who: 旁白, t: 旁白, text: 此刻神魂相引、身心交泰，才算真正開始。}], prompt: "Inner-vision imagery: chaotic golden threads flowing like a stream into a frozen dantian lake, breaking through its ice defenses, gold and white halos spreading; no figures."}
+          - {id: 3-6-2, shot: 近景, chars: [沈玄清, 顧淵], scene: 霧氣與光，只拍剪影與手, action: 兩雙手十指相扣；她仰起脖頸、放下仙尊的矜持, dialogue: [{who: 沈玄清, t: 說, text: 顧淵……慢、慢些……}], prompt: "Mist and light: only silhouettes and hands, two pairs of hands interlocked fingers to fingers, her head tilted back, a robed figure releasing her immortal reserve."}
+          - {id: 3-6-3, shot: 特寫, chars: [], scene: 丹田意象：黑色魔煞像耗子見了貓，在金光中縮向角落, action: 煞氣尖嘶著往角落縮, dialogue: [{who: 顧淵, t: 說, text: 煞氣在縮了，妳感覺到沒有？}, {who: 沈玄清, t: 說, text: 感覺到了……像被什麼東西往外趕。}], prompt: "Extreme close-up of dantian imagery: black demonic sha qi shrinking into a corner like mice facing a cat under golden light, shrieking wisps."}
+          - {id: 3-6-4, shot: 全景, chars: [], scene: 識海：金銀雙色巨大漩渦, action: 太陰玄靈之氣與混沌純陽之氣交織旋轉，魔煞如春雪遇烈陽滋滋消融, dialogue: [{who: 顧淵, t: 說, text: 水火既濟，陰中有陽，陽中有陰。別抗拒，讓妳的太陰玄靈之氣跟上來。}], prompt: "Sea of consciousness: a giant gold-and-silver vortex of tai-yin spirit qi and chaotic pure-yang qi interwoven and spinning, black demonic sha melting away like spring snow in sun."}
       - page: 7
         panels:
-          - {id: 3-7-1, shot: 近景, chars: [沈玄清], scene: 霧氣與光, action: 她雙眸失神，淚水順著眼角滑落（情緒是解脫，不是痛苦）, dialogue: [{who: 沈玄清, t: 說, text: 不疼……你別停。}], prompt: ""}
-          - {id: 3-7-2, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上，額頭相抵的剪影, action: 他額頭抵著她的額角，低聲叮囑, dialogue: [{who: 顧淵, t: 說, text: 還差最後一關。守住心神，跟著我的節奏。}, {who: 沈玄清, t: 說, text: 我撐得住。}], prompt: ""}
-          - {id: 3-7-3, shot: 特寫, chars: [], scene: 元嬰意象：晶瑩佈滿裂紋的元嬰，心口一枚暗紫大劫殘缺印記, action: 金光直撞元嬰最深處，印記劇烈震顫，鐘鳴波紋盪開, dialogue: [{who: 旁白, t: 旁白, text: 嗡——}], prompt: ""}
-          - {id: 3-7-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 神魂交融意象, action: 兩人神魂低語, dialogue: [{who: 沈玄清, t: 心聲, text: 它在……怕你。}, {who: 顧淵, t: 說, text: 讓它怕。別鬆手。}], prompt: ""}
+          - {id: 3-7-1, shot: 近景, chars: [沈玄清], scene: 霧氣與光, action: 她雙眸失神，淚水順著眼角滑落（情緒是解脫，不是痛苦）, dialogue: [{who: 沈玄清, t: 說, text: 不疼……你別停。}], prompt: "Close shot of Shen Xuanqing in mist and light, eyes unfocused, a tear sliding from the corner of her eye, her expression one of release and relief, not pain."}
+          - {id: 3-7-2, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上，額頭相抵的剪影, action: 他額頭抵著她的額角，低聲叮囑, dialogue: [{who: 顧淵, t: 說, text: 還差最後一關。守住心神，跟著我的節奏。}, {who: 沈玄清, t: 說, text: 我撐得住。}], prompt: "Silhouettes in mist, foreheads touching, Gu Yuan murmuring a quiet reminder close to her temple, both in robes."}
+          - {id: 3-7-3, shot: 特寫, chars: [], scene: 元嬰意象：晶瑩佈滿裂紋的元嬰，心口一枚暗紫大劫殘缺印記, action: 金光直撞元嬰最深處，印記劇烈震顫，鐘鳴波紋盪開, dialogue: [{who: 旁白, t: 旁白, text: 嗡——}], prompt: "Nascent Soul imagery: a crystalline soul covered in cracks, a dark-purple incomplete calamity seal on its chest; golden light strikes its core, the seal quivers, bell-like ripples spreading outward."}
+          - {id: 3-7-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 神魂交融意象, action: 兩人神魂低語, dialogue: [{who: 沈玄清, t: 心聲, text: 它在……怕你。}, {who: 顧淵, t: 說, text: 讓它怕。別鬆手。}], prompt: "Imagery of two souls merging: two glowing figures of light blending into one another, whispering softly in warm gold and silver streams."}
       - page: 8
         panels:
-          - {id: 3-8-1, shot: 全景, chars: [], scene: 識海：金銀真元包裹，殘缺印記被揉碎重組, action: 印記化成一朵緩緩旋轉的璀璨金蓮烙印（唯一暖色亮點）, dialogue: [], prompt: ""}
-          - {id: 3-8-2, shot: 特寫, chars: [顧淵], scene: 金蓮深處劫光一閃, action: 顧淵驚覺，頭皮發麻, dialogue: [], prompt: ""}
-          - {id: 3-8-3, shot: 全景, chars: [], scene: 幻象：無盡漆黑諸天深處，連接無數世界的幽冥魔網緩緩蠕動，另一端牽著閃爍星辰微光的脈絡, action: 魔網幻象一閃而逝, dialogue: [{who: 沈玄清, t: 說, text: 那是什麼？}, {who: 顧淵, t: 說, text: 還沒看清。}], prompt: ""}
-          - {id: 3-8-4, shot: 全景俯視, chars: [沈玄清], scene: 密閣上空，光柱衝出, action: 外界的沈玄清仰首長吟，元嬰破繭重生，金銀靈光自石室溢出, dialogue: [], prompt: ""}
+          - {id: 3-8-1, shot: 全景, chars: [], scene: 識海：金銀真元包裹，殘缺印記被揉碎重組, action: 印記化成一朵緩緩旋轉的璀璨金蓮烙印（唯一暖色亮點）, dialogue: [], prompt: "Sea of consciousness wrapped in gold-and-silver essence: the broken seal is kneaded apart and reforms into a slowly rotating radiant golden lotus brand, the only warm bright spot."}
+          - {id: 3-8-2, shot: 特寫, chars: [顧淵], scene: 金蓮深處劫光一閃, action: 顧淵驚覺，頭皮發麻, dialogue: [], prompt: "Extreme close-up of Gu Yuan, a flash of calamity light deep within the golden lotus reflected in his widened eyes, his scalp visibly prickling in alarm."}
+          - {id: 3-8-3, shot: 全景, chars: [], scene: 幻象：無盡漆黑諸天深處，連接無數世界的幽冥魔網緩緩蠕動，另一端牽著閃爍星辰微光的脈絡, action: 魔網幻象一閃而逝, dialogue: [{who: 沈玄清, t: 說, text: 那是什麼？}, {who: 顧淵, t: 說, text: 還沒看清。}], prompt: "Vision: endless pitch-black depths of the myriad realms with a vast ghostly demonic web connecting countless worlds, slowly writhing, its far end tied to a thread of twinkling starlight; gone in a flash."}
+          - {id: 3-8-4, shot: 全景俯視, chars: [沈玄清], scene: 密閣上空，光柱衝出, action: 外界的沈玄清仰首長吟，元嬰破繭重生，金銀靈光自石室溢出, dialogue: [], prompt: "High-angle wide view above the secret chamber: Shen Xuanqing seen outside, head tilted up in a long chant, a pillar of gold-and-silver light bursting out as her Nascent Soul breaks its cocoon."}
 
   - sec: 4
     title: 本源反哺，神威暴漲
     pages:
       - page: 9
         panels:
-          - {id: 4-9-1, shot: 全景, chars: [], scene: 密閣，金銀靈光形成周天大循環，霧氣緩緩流轉, action: 春潮漸歇，只見光與霧環流, dialogue: [], prompt: ""}
-          - {id: 4-9-2, shot: 特寫, chars: [], scene: 元嬰意象：裂紋盡消的元嬰，晶瑩如無瑕琉璃, action: 最後一縷黑霜化為烏有，仙光醇厚, dialogue: [{who: 沈玄清, t: 說, text: 瓶頸……鬆了。}, {who: 顧淵, t: 說, text: 別分心，順勢衝。}], prompt: ""}
-          - {id: 4-9-3, shot: 全景, chars: [], scene: 石室，靈氣風暴在隔音大陣內無聲翻卷, action: 旁白字幕：元嬰中期巔峰突破、後期穩固、直到後期巔峰, dialogue: [{who: 旁白, t: 旁白, text: 元嬰後期巔峰。}], prompt: ""}
-          - {id: 4-9-4, shot: 近景, chars: [顧淵], scene: 同上, action: 銀河倒灌入丹田的意象，顧淵抬頭驚呼, dialogue: [{who: 顧淵, t: 說, text: 仙尊，妳這是倒灌啊……}, {who: 沈玄清, t: 說, text: 受著。}], prompt: ""}
+          - {id: 4-9-1, shot: 全景, chars: [], scene: 密閣，金銀靈光形成周天大循環，霧氣緩緩流轉, action: 春潮漸歇，只見光與霧環流, dialogue: [], prompt: "Chamber with gold-and-silver spirit light forming a great heavenly circulation, mist flowing slowly in rings, the storm calmed; only light and mist, no figures."}
+          - {id: 4-9-2, shot: 特寫, chars: [], scene: 元嬰意象：裂紋盡消的元嬰，晶瑩如無瑕琉璃, action: 最後一縷黑霜化為烏有，仙光醇厚, dialogue: [{who: 沈玄清, t: 說, text: 瓶頸……鬆了。}, {who: 顧淵, t: 說, text: 別分心，順勢衝。}], prompt: "Nascent Soul imagery: a flawless glass-clear soul, last wisp of black frost vanishing, rich and pure immortal light radiating."}
+          - {id: 4-9-3, shot: 全景, chars: [], scene: 石室，靈氣風暴在隔音大陣內無聲翻卷, action: 旁白字幕：元嬰中期巔峰突破、後期穩固、直到後期巔峰, dialogue: [{who: 旁白, t: 旁白, text: 元嬰後期巔峰。}], prompt: "A silent spiritual-energy storm swirling inside the soundproof formation, stacked rings of rising light showing successive breakthroughs, robes and drapes fluttering."}
+          - {id: 4-9-4, shot: 近景, chars: [顧淵], scene: 同上, action: 銀河倒灌入丹田的意象，顧淵抬頭驚呼, dialogue: [{who: 顧淵, t: 說, text: 仙尊，妳這是倒灌啊……}, {who: 沈玄清, t: 說, text: 受著。}], prompt: "Imagery of a galaxy pouring into a dantian; Gu Yuan raises his head and exclaims in shock, star-light streaks flooding around him."}
       - page: 10
         panels:
-          - {id: 4-10-1, shot: 全景, chars: [顧淵], scene: 丹田意象：氣海擴張一倍，液態金湖衝破壁壘, action: 轟隆一聲開天脆響, dialogue: [{who: 旁白, t: 旁白, text: 築基圓滿，距離金丹僅剩臨門一腳。}], prompt: ""}
-          - {id: 4-10-2, shot: 近景, chars: [顧淵], scene: 寒玉榻鋪柔軟狐裘，霧氣散去, action: 兩人靜靜相擁平復心跳（以肩頭以上入畫，蓋著狐裘）；沈玄清伏在他肩上、長髮散落、膚色透著粉嫩光澤, dialogue: [{who: 顧淵, t: 說, text: 恭喜仙尊，破繭重生，直衝元嬰後期巔峰。這下王家就算把老祖宗從墳裡刨出來，也未必是妳的對手了。}], prompt: ""}
-          - {id: 4-10-3, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 沈玄清唇角彎起狡黠，指尖在他胸口畫圈；顧淵挑眉, dialogue: [{who: 沈玄清, t: 說, text: 這筆買賣，本尊似乎賺大了。撿回一條命，修為大進，還白白得了個這麼能幹的小道友。}, {who: 顧淵, t: 說, text: 小？剛才誰抓著我肩膀喊慢點的？}], prompt: ""}
-          - {id: 4-10-4, shot: 特寫, chars: [沈玄清, 顧淵], scene: 同上, action: 她耳根一熱、擰他腰間；顧淵握住她的手吻了一下指尖, dialogue: [{who: 沈玄清, t: 說, text: 沒大沒小。本尊好歹長你幾百歲，還敢得了便宜賣乖？}, {who: 顧淵, t: 說, text: 大道面前，達者為先。況且仙尊這麼好看，說出去誰信妳五百歲啊？}], prompt: ""}
+          - {id: 4-10-1, shot: 全景, chars: [顧淵], scene: 丹田意象：氣海擴張一倍，液態金湖衝破壁壘, action: 轟隆一聲開天脆響, dialogue: [{who: 旁白, t: 旁白, text: 築基圓滿，距離金丹僅剩臨門一腳。}], prompt: "Dantian imagery: the qi sea expanding to twice its size, a lake of liquid gold bursting through its walls, a heaven-opening crack of light; Gu Yuan's silhouette small within."}
+          - {id: 4-10-2, shot: 近景, chars: [顧淵], scene: 寒玉榻鋪柔軟狐裘，霧氣散去, action: 兩人靜靜相擁平復心跳（以肩頭以上入畫，蓋著狐裘）；沈玄清伏在他肩上、長髮散落、膚色透著粉嫩光澤, dialogue: [{who: 顧淵, t: 說, text: 恭喜仙尊，破繭重生，直衝元嬰後期巔峰。這下王家就算把老祖宗從墳裡刨出來，也未必是妳的對手了。}], prompt: "Soft fur blanket on the cold jade couch, mist cleared; framed from shoulders up, Gu Yuan and Shen Xuanqing quietly embrace under a fox-fur covering, her loose hair spread, her skin glowing rosy and radiant on his shoulder."}
+          - {id: 4-10-3, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 沈玄清唇角彎起狡黠，指尖在他胸口畫圈；顧淵挑眉, dialogue: [{who: 沈玄清, t: 說, text: 這筆買賣，本尊似乎賺大了。撿回一條命，修為大進，還白白得了個這麼能幹的小道友。}, {who: 顧淵, t: 說, text: 小？剛才誰抓著我肩膀喊慢點的？}], prompt: "Shen Xuanqing with a sly curve to her lips traces a circle on his chest through the fur blanket, framed shoulders up; Gu Yuan raises one eyebrow."}
+          - {id: 4-10-4, shot: 特寫, chars: [沈玄清, 顧淵], scene: 同上, action: 她耳根一熱、擰他腰間；顧淵握住她的手吻了一下指尖, dialogue: [{who: 沈玄清, t: 說, text: 沒大沒小。本尊好歹長你幾百歲，還敢得了便宜賣乖？}, {who: 顧淵, t: 說, text: 大道面前，達者為先。況且仙尊這麼好看，說出去誰信妳五百歲啊？}], prompt: "Close shot, framed at shoulders: her ear flushes hot as she pinches his side; Gu Yuan catches her hand and kisses her fingertips, both under the fox fur."}
       - page: 11
         panels:
-          - {id: 4-11-1, shot: 近景, chars: [沈玄清], scene: 同上, action: 笑意加深，把臉頰貼回他胸口，安靜享受片刻溫存, dialogue: [{who: 沈玄清, t: 說, text: 油嘴滑舌。}], prompt: ""}
+          - {id: 4-11-1, shot: 近景, chars: [沈玄清], scene: 同上, action: 笑意加深，把臉頰貼回他胸口，安靜享受片刻溫存, dialogue: [{who: 沈玄清, t: 說, text: 油嘴滑舌。}], prompt: "Shen Xuanqing smiles more deeply and rests her cheek against his chest again, eyes closed, quietly savoring the tenderness, framed shoulders up."}
 
   - sec: 5
     title: 仙尊風骨，默契初成
     pages:
       - page: 12
         panels:
-          - {id: 5-12-1, shot: 全景, chars: [沈玄清, 顧淵], scene: 密閣，霧氣散盡，晨光透入, action: 半個時辰後，沈玄清已站起，一襲月白金絲雪袍、玉帶束腰、碧玉簪挽發，端莊清絕；顧淵慢半拍套好月白長袍, dialogue: [], prompt: ""}
-          - {id: 5-12-2, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵看著端坐聖潔的她，在心裡豎起大拇指, dialogue: [{who: 顧淵, t: 心聲, text: 這情緒切換速度，不去拿個金像獎真是屈才了。}], prompt: ""}
-          - {id: 5-12-3, shot: 中景, chars: [沈玄清, 顧淵], scene: 同上, action: 她神色莊重，聲音清冷, dialogue: [{who: 沈玄清, t: 說, text: 今日陰陽交泰，是為大道求生，亦承道友救命大恩。往後你我之間，再無外人可言。青雲觀上下，皆以你為尊。}], prompt: ""}
-          - {id: 5-12-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 她微傾身湊近，嘴角極隱蔽勾起；顧淵眼神發直, dialogue: [{who: 沈玄清, t: 說, text: 怎麼？剛才在榻上還叫得那麼親熱，這會兒穿回道袍……顧道友就不認識本尊了？}], prompt: ""}
+          - {id: 5-12-1, shot: 全景, chars: [沈玄清, 顧淵], scene: 密閣，霧氣散盡，晨光透入, action: 半個時辰後，沈玄清已站起，一襲月白金絲雪袍、玉帶束腰、碧玉簪挽發，端莊清絕；顧淵慢半拍套好月白長袍, dialogue: [], prompt: "Wide view of the chamber with mist cleared and morning light slanting in: Shen Xuanqing stands in a moon-white gold-threaded snow robe, jade belt and green-jade hairpin, composed and stately; Gu Yuan a beat behind, still pulling on his moon-white robe."}
+          - {id: 5-12-2, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵看著端坐聖潔的她，在心裡豎起大拇指, dialogue: [{who: 顧淵, t: 心聲, text: 這情緒切換速度，不去拿個金像獎真是屈才了。}], prompt: "Gu Yuan watches the saintly, upright Shen Xuanqing seated with dignity, secretly raising a thumbs-up inside his mind, a wry, awed look."}
+          - {id: 5-12-3, shot: 中景, chars: [沈玄清, 顧淵], scene: 同上, action: 她神色莊重，聲音清冷, dialogue: [{who: 沈玄清, t: 說, text: 今日陰陽交泰，是為大道求生，亦承道友救命大恩。往後你我之間，再無外人可言。青雲觀上下，皆以你為尊。}], prompt: "Medium shot: Shen Xuanqing solemn and cool-voiced in her stately robe, Gu Yuan standing respectfully with hands clasped before him in morning light."}
+          - {id: 5-12-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 她微傾身湊近，嘴角極隱蔽勾起；顧淵眼神發直, dialogue: [{who: 沈玄清, t: 說, text: 怎麼？剛才在榻上還叫得那麼親熱，這會兒穿回道袍……顧道友就不認識本尊了？}], prompt: "Shen Xuanqing leans slightly toward him, the corner of her mouth faintly hooked in a hidden tease; Gu Yuan's gaze goes blank and fixed, face close to hers."}
       - page: 13
         panels:
-          - {id: 5-13-1, shot: 特寫, chars: [顧淵], scene: 同上, action: 差點被嗆到，求生欲拉滿，跨前一步整衣冠、義正詞嚴拱手, dialogue: [{who: 顧淵, t: 說, text: 哪能啊！仙尊風華絕代，穿什麼都好看，不穿……咳，我是說無論何時都令人心折。}], prompt: ""}
-          - {id: 5-13-2, shot: 近景, chars: [沈玄清], scene: 同上, action: 她眼眸彎成月牙，正要再調侃，神色忽然一動, dialogue: [], prompt: ""}
-          - {id: 5-13-3, shot: 全景, chars: [沈玄清, 顧淵], scene: 密閣石門，兩人同時轉頭望向門外, action: 遠處山門外隱隱有陰冷狂暴的氣息集結, dialogue: [{who: 旁白, t: 旁白, text: 山門外數十里處，一股股陰冷狂暴的氣息正在迅速集結。山雨欲來風滿樓。}], prompt: ""}
-          - {id: 5-13-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 兩人對視，默契已成, dialogue: [{who: 沈玄清, t: 說, text: 是王家的人。}, {who: 顧淵, t: 說, text: 來得真快。看來王家是不見棺材不掉淚了。}, {who: 沈玄清, t: 說, text: 那就送他們一副。}, {who: 顧淵, t: 說, text: 仙尊這句比我狠。}], prompt: ""}
+          - {id: 5-13-1, shot: 特寫, chars: [顧淵], scene: 同上, action: 差點被嗆到，求生欲拉滿，跨前一步整衣冠、義正詞嚴拱手, dialogue: [{who: 顧淵, t: 說, text: 哪能啊！仙尊風華絕代，穿什麼都好看，不穿……咳，我是說無論何時都令人心折。}], prompt: "Extreme close-up of Gu Yuan nearly choking, survival instinct maxed, stepping forward, straightening his robe and giving a righteous fist-palm salute."}
+          - {id: 5-13-2, shot: 近景, chars: [沈玄清], scene: 同上, action: 她眼眸彎成月牙，正要再調侃，神色忽然一動, dialogue: [], prompt: "Shen Xuanqing's eyes curve into crescents, about to tease further, when her expression suddenly shifts and sharpens."}
+          - {id: 5-13-3, shot: 全景, chars: [沈玄清, 顧淵], scene: 密閣石門，兩人同時轉頭望向門外, action: 遠處山門外隱隱有陰冷狂暴的氣息集結, dialogue: [{who: 旁白, t: 旁白, text: 山門外數十里處，一股股陰冷狂暴的氣息正在迅速集結。山雨欲來風滿樓。}], prompt: "Wide shot of the stone door: both turn their heads at once toward the outside, a distant, cold, violent aura gathering faintly beyond the mountain gate."}
+          - {id: 5-13-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 兩人對視，默契已成, dialogue: [{who: 沈玄清, t: 說, text: 是王家的人。}, {who: 顧淵, t: 說, text: 來得真快。看來王家是不見棺材不掉淚了。}, {who: 沈玄清, t: 說, text: 那就送他們一副。}, {who: 顧淵, t: 說, text: 仙尊這句比我狠。}], prompt: "Gu Yuan and Shen Xuanqing exchange a glance, a wordless understanding between them, morning light on their faces."}
       - page: 14
         panels:
-          - {id: 5-14-1, shot: 中景, chars: [靈素], scene: 顧淵識海，淡藍細框, action: 靈素雙手抱胸、浮現識海中央，面無表情毒舌, dialogue: [{who: 靈素, t: 說, text: 喲，樓主這波救人救到底的演技不錯嘛。剛才被仙尊一句話逗得耳根發紅，差點把我都看樂了。}], prompt: ""}
-          - {id: 5-14-2, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵翻白眼, dialogue: [{who: 顧淵, t: 心聲, text: 少廢話，快播報正事。剛才那朵金蓮深處的黑色魔網是什麼玩意兒？}], prompt: ""}
-          - {id: 5-14-3, shot: 中景, chars: [靈素], scene: 識海，清冷金色光幕展開, action: 靈素指尖一點展開光幕, dialogue: [{who: 靈素, t: 說, text: "恭喜樓主協助元嬰修士壓制同化諸天大劫殘印。萬界樓總體修復度提升 5/10000，累計修復度為 6/10000（0.06%）。"}, {who: 靈素, t: 說, text: 樓內功能擴展：初步解鎖天機閣二層・諸天線索推演（目前僅開放目錄索引），以及靈修殿推演功能。}], prompt: ""}
-          - {id: 5-14-4, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵精神一振，剛要得意, dialogue: [{who: 顧淵, t: 心聲, text: 一口氣漲這麼多，還開了兩個新功能，這波血賺。}], prompt: ""}
+          - {id: 5-14-1, shot: 中景, chars: [靈素], scene: 顧淵識海，淡藍細框, action: 靈素雙手抱胸、浮現識海中央，面無表情毒舌, dialogue: [{who: 靈素, t: 說, text: 喲，樓主這波救人救到底的演技不錯嘛。剛才被仙尊一句話逗得耳根發紅，差點把我都看樂了。}], prompt: "Inside Gu Yuan's sea of consciousness, Ling Su floats at center with arms folded, deadpan, pale-blue thin-bordered glow around her."}
+          - {id: 5-14-2, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵翻白眼, dialogue: [{who: 顧淵, t: 心聲, text: 少廢話，快播報正事。剛才那朵金蓮深處的黑色魔網是什麼玩意兒？}], prompt: "Gu Yuan rolls his eyes, thin pale-blue light on his face."}
+          - {id: 5-14-3, shot: 中景, chars: [靈素], scene: 識海，清冷金色光幕展開, action: 靈素指尖一點展開光幕, dialogue: [{who: 靈素, t: 說, text: "恭喜樓主協助元嬰修士壓制同化諸天大劫殘印。萬界樓總體修復度提升 5/10000，累計修復度為 6/10000（0.06%）。"}, {who: 靈素, t: 說, text: 樓內功能擴展：初步解鎖天機閣二層・諸天線索推演（目前僅開放目錄索引），以及靈修殿推演功能。}], prompt: "Ling Su touches a fingertip and unfolds a clear golden light screen in the sea of consciousness, cool and composed."}
+          - {id: 5-14-4, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵精神一振，剛要得意, dialogue: [{who: 顧淵, t: 心聲, text: 一口氣漲這麼多，還開了兩個新功能，這波血賺。}], prompt: "Gu Yuan perks up, energized, about to look smug, golden screen glow reflected in his eyes."}
       - page: 15
         panels:
-          - {id: 5-15-1, shot: 中景, chars: [靈素], scene: 識海, action: 她合上光幕，留個高冷背影補刀, dialogue: [{who: 靈素, t: 說, text: 天機閣二樓積了幾萬年的灰塵，厚得都能種白菜了。樓主與其得意，不如趕緊多賺點修復度，把那張幽冥魔網查清楚。}], prompt: ""}
-          - {id: 5-15-2, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵無言, dialogue: [{who: 顧淵, t: 心聲, text: 妳這是在安慰我，還是在催我？}, {who: 靈素, t: 說, text: 都是。}], prompt: ""}
-          - {id: 5-15-3, shot: 全景, chars: [沈玄清, 顧淵], scene: 密閣石門前，晨光, action: 靈素化作白光散去；沈玄清已手按石門，顧淵暗笑摸下巴, dialogue: [{who: 顧淵, t: 心聲, text: 管他什麼幽冥魔網，眼下先把門外那些敢來青雲觀撒野的蒼蠅拍死再說。}], prompt: ""}
+          - {id: 5-15-1, shot: 中景, chars: [靈素], scene: 識海, action: 她合上光幕，留個高冷背影補刀, dialogue: [{who: 靈素, t: 說, text: 天機閣二樓積了幾萬年的灰塵，厚得都能種白菜了。樓主與其得意，不如趕緊多賺點修復度，把那張幽冥魔網查清楚。}], prompt: "Ling Su closes the light screen, leaving a cold, aloof back-view with a final cutting air, pale-blue frame."}
+          - {id: 5-15-2, shot: 近景, chars: [顧淵], scene: 同上, action: 顧淵無言, dialogue: [{who: 顧淵, t: 心聲, text: 妳這是在安慰我，還是在催我？}, {who: 靈素, t: 說, text: 都是。}], prompt: "Gu Yuan left speechless, flat-faced, a bead of sweat at his temple."}
+          - {id: 5-15-3, shot: 全景, chars: [沈玄清, 顧淵], scene: 密閣石門前，晨光, action: 靈素化作白光散去；沈玄清已手按石門，顧淵暗笑摸下巴, dialogue: [{who: 顧淵, t: 心聲, text: 管他什麼幽冥魔網，眼下先把門外那些敢來青雲觀撒野的蒼蠅拍死再說。}], prompt: "Wide shot before the stone door in morning light: Ling Su dissolves into white light; Shen Xuanqing already has a hand on the stone door while Gu Yuan strokes his chin with a hidden grin."}

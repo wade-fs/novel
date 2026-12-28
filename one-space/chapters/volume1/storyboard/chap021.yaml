@@ -11,107 +11,107 @@ sections:
     pages:
       - page: 1
         panels:
-          - {id: 1-1-1, shot: 中景, chars: [顧淵], scene: 翌日天矇矇亮，小院屋簷下, action: 顧淵拿禿毛掃帚裝模作樣掃落葉，手腕一頓，院門被砰砰砰猛拍, dialogue: [{who: 親衛, t: 說, text: 城南王允接令！承天侯有旨，著令你父女即刻出來跪聽。}], prompt: ""}
-          - {id: 1-1-2, shot: 近景, chars: [顧淵, 靈素], scene: 同上，靈素抱星盤飄在半空, action: 顧淵縮肩裝慫，靈素冷冰冰補刀, dialogue: [{who: 靈素, t: 說, text: 樓主，頭低下去。您現在的人設是王家遠房表親兼挑水雜役，遠遠。}, {who: 顧淵, t: 心聲, text: 能別叫遠遠嗎？像巷口賣燒餅的。}], prompt: ""}
-          - {id: 1-1-3, shot: 全景, chars: [王允, 親衛], scene: 院門口，八名精鋼重甲侯府親衛, action: 王允舊儒衫拄拐杖腰彎九十度，領頭隊正鼻孔朝天把燙金紅帖塞進他懷裡, dialogue: [{who: 親衛, t: 說, text: 兩日後酉時，帶令嬡赴秋宴獻藝助興。敢推三阻四，一律以私通外敵論處，抄家滅門。}], prompt: ""}
-          - {id: 1-1-4, shot: 近景, chars: [王允, 親衛], scene: 同上, action: 隊正綠豆眼色瞇瞇瞟向院裡，王允連連作揖塞過兩塊碎銀，對方冷哼離去, dialogue: [], prompt: ""}
+          - {id: 1-1-1, shot: 中景, chars: [顧淵], scene: 翌日天矇矇亮，小院屋簷下, action: 顧淵拿禿毛掃帚裝模作樣掃落葉，手腕一頓，院門被砰砰砰猛拍, dialogue: [{who: 親衛, t: 說, text: 城南王允接令！承天侯有旨，著令你父女即刻出來跪聽。}], prompt: "Just before dawn under the eaves of a small courtyard, Gu Yuan pretends to sweep fallen leaves with a bald broom, his wrist pausing as heavy pounding hits the gate, dim bluish morning light."}
+          - {id: 1-1-2, shot: 近景, chars: [顧淵, 靈素], scene: 同上，靈素抱星盤飄在半空, action: 顧淵縮肩裝慫，靈素冷冰冰補刀, dialogue: [{who: 靈素, t: 說, text: 樓主，頭低下去。您現在的人設是王家遠房表親兼挑水雜役，遠遠。}, {who: 顧淵, t: 心聲, text: 能別叫遠遠嗎？像巷口賣燒餅的。}], prompt: "Gu Yuan hunches his shoulders pretending to be timid while Ling Su floats in mid-air hugging a star disc, translucent and expressionless, delivering a cold look."}
+          - {id: 1-1-3, shot: 全景, chars: [王允, 親衛], scene: 院門口，八名精鋼重甲侯府親衛, action: 王允舊儒衫拄拐杖腰彎九十度，領頭隊正鼻孔朝天把燙金紅帖塞進他懷裡, dialogue: [{who: 親衛, t: 說, text: 兩日後酉時，帶令嬡赴秋宴獻藝助興。敢推三阻四，一律以私通外敵論處，抄家滅門。}], prompt: "Wide shot at the courtyard gate: eight steel-armored marquis guards, their leader chin-up with nostrils flared, shoving a gilt-edged red invitation into the bosom of Wang Yun, who is in an old Confucian robe leaning on a cane, bent ninety degrees."}
+          - {id: 1-1-4, shot: 近景, chars: [王允, 親衛], scene: 同上, action: 隊正綠豆眼色瞇瞇瞟向院裡，王允連連作揖塞過兩塊碎銀，對方冷哼離去, dialogue: [], prompt: "The guard captain with small green-bean eyes leers lecherously toward the courtyard interior while Wang Yun bows repeatedly and slips him two bits of silver; the captain snorts and turns away."}
       - page: 2
         panels:
-          - {id: 1-2-1, shot: 中景, chars: [王允], scene: 院門關上，石桌, action: 抖如篩糠的王允腰桿刷地挺直，冷笑把紅帖拍在石桌上, dialogue: [{who: 王允, t: 說, text: 抄家滅門？董卓哪是請我們赴宴。他是聽了虎佩的消息，想把蟬兒扣在侯府，順便逼呂布亮底牌。}], prompt: ""}
-          - {id: 1-2-2, shot: 近景, chars: [貂蟬, 王允], scene: 正廳門口, action: 貂蟬一襲素白羅裙走出，神色平靜, dialogue: [{who: 貂蟬, t: 說, text: 義父，玄甲門舊部那邊……}, {who: 王允, t: 說, text: 妥當了。城防營副將趙鐵柱，還有城東軍糧庫的守衛，都是我門中舊人。}], prompt: ""}
-          - {id: 1-2-3, shot: 近景, chars: [王允], scene: 石桌旁，眼底狠勁, action: 壓低聲音, dialogue: [{who: 王允, t: 說, text: 秋宴上只要呂布與董卓翻臉，城東舉火，城內響應，大軍合圍城北高台。}], prompt: ""}
-          - {id: 1-2-4, shot: 近景, chars: [顧淵, 王允], scene: 院中, action: 顧淵把掃帚靠牆、倒涼茶調侃, dialogue: [{who: 顧淵, t: 說, text: 王老爺子，您這演技不去唱大戲真是屈才。那兩塊碎銀子塞得多絲滑，隊正連謝都忘了說。}], prompt: ""}
+          - {id: 1-2-1, shot: 中景, chars: [王允], scene: 院門關上，石桌, action: 抖如篩糠的王允腰桿刷地挺直，冷笑把紅帖拍在石桌上, dialogue: [{who: 王允, t: 說, text: 抄家滅門？董卓哪是請我們赴宴。他是聽了虎佩的消息，想把蟬兒扣在侯府，順便逼呂布亮底牌。}], prompt: "The courtyard gate closes; Wang Yun, trembling a moment ago, snaps his back straight and slaps the red invitation onto the stone table with a cold smile."}
+          - {id: 1-2-2, shot: 近景, chars: [貂蟬, 王允], scene: 正廳門口, action: 貂蟬一襲素白羅裙走出，神色平靜, dialogue: [{who: 貂蟬, t: 說, text: 義父，玄甲門舊部那邊……}, {who: 王允, t: 說, text: 妥當了。城防營副將趙鐵柱，還有城東軍糧庫的守衛，都是我門中舊人。}], prompt: "Diao Chan in a plain white silk skirt steps out of the main hall doorway, expression calm."}
+          - {id: 1-2-3, shot: 近景, chars: [王允], scene: 石桌旁，眼底狠勁, action: 壓低聲音, dialogue: [{who: 王允, t: 說, text: 秋宴上只要呂布與董卓翻臉，城東舉火，城內響應，大軍合圍城北高台。}], prompt: "Beside the stone table Wang Yun lowers his voice, a ferocious resolve in his eyes."}
+          - {id: 1-2-4, shot: 近景, chars: [顧淵, 王允], scene: 院中, action: 顧淵把掃帚靠牆、倒涼茶調侃, dialogue: [{who: 顧淵, t: 說, text: 王老爺子，您這演技不去唱大戲真是屈才。那兩塊碎銀子塞得多絲滑，隊正連謝都忘了說。}], prompt: "Gu Yuan leans the broom against the wall and pours cool tea teasingly, smirking, morning courtyard."}
       - page: 3
         panels:
-          - {id: 1-3-1, shot: 近景, chars: [王允], scene: 石桌旁, action: 乾咳正色拱手, dialogue: [{who: 王允, t: 說, text: 侯府內有四名築基巔峰血衛，還有無數死士。老朽這把殘骨死不足惜，唯獨蟬兒的安全……}], prompt: ""}
-          - {id: 1-3-2, shot: 特寫, chars: [顧淵, 貂蟬], scene: 他掌心一枚素白玉佩，刻極淡雲雷暗紋，微光, action: 顧淵收起玩笑把玉佩遞給貂蟬, dialogue: [{who: 顧淵, t: 說, text: 裡面封了一道護身禁制。殿上被圍攻，別講武德，直接捏碎。金丹全力一擊也能擋三息，夠我進場救人。}], prompt: ""}
-          - {id: 1-3-3, shot: 近景, chars: [靈素], scene: 識海, action: 悄悄翻白眼, dialogue: [{who: 靈素, t: 說, text: 樓主，您管萬界樓大道凝練的護身玉符叫小玩意兒？扔出去夠北嶺十個宗門搶破頭的。}], prompt: ""}
-          - {id: 1-3-4, shot: 近景, chars: [顧淵, 貂蟬], scene: 院中，顧淵湊近半步, action: 顧淵拱火大師式微笑, dialogue: [{who: 顧淵, t: 說, text: 比玉佩更重要的，是呂布那枚玄鐵虎佩。用紅繩穿起掛在腰間最顯眼處，最好走一步晃三下，想裝沒看見都不行。}], prompt: ""}
+          - {id: 1-3-1, shot: 近景, chars: [王允], scene: 石桌旁, action: 乾咳正色拱手, dialogue: [{who: 王允, t: 說, text: 侯府內有四名築基巔峰血衛，還有無數死士。老朽這把殘骨死不足惜，唯獨蟬兒的安全……}], prompt: "Wang Yun clears his throat and straightens, clasping his hands respectfully beside the stone table."}
+          - {id: 1-3-2, shot: 特寫, chars: [顧淵, 貂蟬], scene: 他掌心一枚素白玉佩，刻極淡雲雷暗紋，微光, action: 顧淵收起玩笑把玉佩遞給貂蟬, dialogue: [{who: 顧淵, t: 說, text: 裡面封了一道護身禁制。殿上被圍攻，別講武德，直接捏碎。金丹全力一擊也能擋三息，夠我進場救人。}], prompt: "Extreme close-up: Gu Yuan drops his joking manner and hands a plain white jade pendant, carved with extremely faint cloud-and-thunder patterns and glowing softly, from his palm to Diao Chan's hand."}
+          - {id: 1-3-3, shot: 近景, chars: [靈素], scene: 識海, action: 悄悄翻白眼, dialogue: [{who: 靈素, t: 說, text: 樓主，您管萬界樓大道凝練的護身玉符叫小玩意兒？扔出去夠北嶺十個宗門搶破頭的。}], prompt: "In the sea of consciousness Ling Su quietly rolls her eyes, translucent, silver starlight around her."}
+          - {id: 1-3-4, shot: 近景, chars: [顧淵, 貂蟬], scene: 院中，顧淵湊近半步, action: 顧淵拱火大師式微笑, dialogue: [{who: 顧淵, t: 說, text: 比玉佩更重要的，是呂布那枚玄鐵虎佩。用紅繩穿起掛在腰間最顯眼處，最好走一步晃三下，想裝沒看見都不行。}], prompt: "Gu Yuan leans half a pace closer to Diao Chan with the smile of a master instigator, in the courtyard."}
       - page: 4
         panels:
-          - {id: 1-4-1, shot: 近景, chars: [王允], scene: 院中, action: 撫掌大笑, dialogue: [{who: 王允, t: 說, text: 妙啊！董卓見了蟬兒本就起貪念，再瞧見呂布母親的遺物……這口氣他絕咽不下。}], prompt: ""}
-          - {id: 1-4-2, shot: 近景, chars: [顧淵], scene: 同上, action: 一臉理所當然, dialogue: [{who: 顧淵, t: 說, text: 沒錯，仇恨值必須拉滿。不拉滿，怎麼讓那頭肥豬當場失智？}], prompt: ""}
-          - {id: 1-4-3, shot: 近景, chars: [貂蟬, 顧淵], scene: 同上, action: 貂蟬抬眸直視他，嘴角勾起極淺弧度, dialogue: [{who: 貂蟬, t: 說, text: 顧公子算計人心，半點喘息餘地都不留。若哪天蟬兒惹公子不高興了，該不會也這樣給蟬兒下套吧？}], prompt: ""}
-          - {id: 1-4-4, shot: 特寫, chars: [顧淵, 靈素], scene: 同上，顧淵耳根微紅，靈素在識海一角偷笑, action: 顧淵涼茶差點噴出、連忙擺手, dialogue: [{who: 顧淵, t: 說, text: 姑娘說哪裡話！我對自己人向來春風般溫暖、秋水般真誠，怎麼可能下套。}, {who: 靈素, t: 說, text: 樓主，您剛才耳根紅了半公分，我記下來了。}], prompt: ""}
+          - {id: 1-4-1, shot: 近景, chars: [王允], scene: 院中, action: 撫掌大笑, dialogue: [{who: 王允, t: 說, text: 妙啊！董卓見了蟬兒本就起貪念，再瞧見呂布母親的遺物……這口氣他絕咽不下。}], prompt: "Wang Yun claps his hands and bursts out laughing, courtyard morning light."}
+          - {id: 1-4-2, shot: 近景, chars: [顧淵], scene: 同上, action: 一臉理所當然, dialogue: [{who: 顧淵, t: 說, text: 沒錯，仇恨值必須拉滿。不拉滿，怎麼讓那頭肥豬當場失智？}], prompt: "Gu Yuan looks as if everything is perfectly natural, calm and innocent."}
+          - {id: 1-4-3, shot: 近景, chars: [貂蟬, 顧淵], scene: 同上, action: 貂蟬抬眸直視他，嘴角勾起極淺弧度, dialogue: [{who: 貂蟬, t: 說, text: 顧公子算計人心，半點喘息餘地都不留。若哪天蟬兒惹公子不高興了，該不會也這樣給蟬兒下套吧？}], prompt: "Diao Chan lifts her gaze to look straight at Gu Yuan, the corner of her mouth drawing up in the faintest curve."}
+          - {id: 1-4-4, shot: 特寫, chars: [顧淵, 靈素], scene: 同上，顧淵耳根微紅，靈素在識海一角偷笑, action: 顧淵涼茶差點噴出、連忙擺手, dialogue: [{who: 顧淵, t: 說, text: 姑娘說哪裡話！我對自己人向來春風般溫暖、秋水般真誠，怎麼可能下套。}, {who: 靈素, t: 說, text: 樓主，您剛才耳根紅了半公分，我記下來了。}], prompt: "Extreme close-up of Gu Yuan nearly spitting out cool tea, ears faintly red, waving a hand in a hurry; Ling Su giggles in a corner of his mind."}
       - page: 5
         panels:
-          - {id: 1-5-1, shot: 中景, chars: [顧淵], scene: 院中, action: 面不改色清嗓子, dialogue: [{who: 顧淵, t: 說, text: 總之，兩日後我照舊扮作雜役隨從，蹲在殿外迴廊。裡面一摔杯子動手，我三息必到。}], prompt: ""}
+          - {id: 1-5-1, shot: 中景, chars: [顧淵], scene: 院中, action: 面不改色清嗓子, dialogue: [{who: 顧淵, t: 說, text: 總之，兩日後我照舊扮作雜役隨從，蹲在殿外迴廊。裡面一摔杯子動手，我三息必到。}], prompt: "Gu Yuan clears his throat with a straight face, completely composed, standing in the courtyard."}
 
   - sec: 2
     title: 高台秋宴，殺機四伏
     pages:
       - page: 6
         panels:
-          - {id: 2-6-1, shot: 全景, chars: [董卓], scene: 兩日後酉時承天侯府主殿，張燈結綵、百盞長明燈亮如白晝，北嶺將領與世家滿座, action: 眾人推杯換盞笑語晏晏、實則大氣不敢喘；主座董卓肥碩身軀陷在白虎皮寶座大口灌酒、黑紅魔煞吞吐, dialogue: [], prompt: ""}
-          - {id: 2-6-2, shot: 近景, chars: [呂布], scene: 左下首第一席, action: 呂布一身玄鐵戰甲、銀杯未動、下顎線繃得像刀削、袖中指節咯吧作響, dialogue: [{who: 呂布, t: 心聲, text: 今夜老賊若敢胡來，三年的帳，連本帶利一筆勾銷。}], prompt: ""}
-          - {id: 2-6-3, shot: 中景, chars: [顧淵], scene: 殿外迴廊紅漆盤龍柱後, action: 灰撲撲雜役布衣的顧淵端小青瓷茶壺、抓五香瓜子哢嚓哢嚓嗑得飛起, dialogue: [{who: 靈素, t: 說, text: 樓主，裡面待會兒可是金丹後期巔峰跟金丹中期火併，您居然在嗑瓜子？}], prompt: ""}
-          - {id: 2-6-4, shot: 近景, chars: [顧淵], scene: 同上, action: 一臉理所當然, dialogue: [{who: 顧淵, t: 說, text: 不然呢？難道站著發抖？看大片不配零食，對得起王老爺子的演技嗎？}], prompt: ""}
+          - {id: 2-6-1, shot: 全景, chars: [董卓], scene: 兩日後酉時承天侯府主殿，張燈結綵、百盞長明燈亮如白晝，北嶺將領與世家滿座, action: 眾人推杯換盞笑語晏晏、實則大氣不敢喘；主座董卓肥碩身軀陷在白虎皮寶座大口灌酒、黑紅魔煞吞吐, dialogue: [], prompt: "Wide shot of the marquis hall two days later at dusk, hung with lanterns and a hundred long-burning lamps bright as day; northern generals and noble families fill the seats, toasting with strained smiles and barely daring to breathe; on the main seat Dong Zhuo's obese body sinks into a white tiger-skin throne, gulping wine, black-red demonic qi surging."}
+          - {id: 2-6-2, shot: 近景, chars: [呂布], scene: 左下首第一席, action: 呂布一身玄鐵戰甲、銀杯未動、下顎線繃得像刀削、袖中指節咯吧作響, dialogue: [{who: 呂布, t: 心聲, text: 今夜老賊若敢胡來，三年的帳，連本帶利一筆勾銷。}], prompt: "Lu Bu in dark-iron battle armor in the first seat on the lower left, silver cup untouched, jaw as taut as a knife-cut, knuckles inside his sleeve clenched."}
+          - {id: 2-6-3, shot: 中景, chars: [顧淵], scene: 殿外迴廊紅漆盤龍柱後, action: 灰撲撲雜役布衣的顧淵端小青瓷茶壺、抓五香瓜子哢嚓哢嚓嗑得飛起, dialogue: [{who: 靈素, t: 說, text: 樓主，裡面待會兒可是金丹後期巔峰跟金丹中期火併，您居然在嗑瓜子？}], prompt: "Outside the hall behind a red lacquered coiling-dragon pillar in the corridor, Gu Yuan in a drab servant's cloth tunic holds a small celadon teapot and cracks five-spice melon seeds with great speed."}
+          - {id: 2-6-4, shot: 近景, chars: [顧淵], scene: 同上, action: 一臉理所當然, dialogue: [{who: 顧淵, t: 說, text: 不然呢？難道站著發抖？看大片不配零食，對得起王老爺子的演技嗎？}], prompt: "Gu Yuan in drab servant clothes behind the pillar with a perfectly natural, matter-of-fact look, melon seeds in hand."}
       - page: 7
         panels:
-          - {id: 2-7-1, shot: 全景, chars: [王允, 貂蟬], scene: 大殿門口，絲竹戛然而止, action: 太監尖喊通報，王允拄杖步入，貂蟬素白細紗羅裙、木釵挽發、未施脂粉緊隨其後, dialogue: [{who: 旁白, t: 旁白, text: 城南隱士王允，攜義女貂蟬，入殿覲見——}], prompt: ""}
-          - {id: 2-7-2, shot: 中景, chars: [貂蟬], scene: 俗氣大殿被她清麗照亮，粗豪武將酒杯傾斜灑一褲襠, action: 眾人愣神，同僚低聲提醒仍挪不開眼, dialogue: [{who: 武將, t: 說, text: 這……這就是城南那位姑娘？}], prompt: ""}
-          - {id: 2-7-3, shot: 特寫, chars: [董卓], scene: 主座, action: 三角眼瞳孔驟縮、舔嘴角、貪婪毫不掩飾, dialogue: [], prompt: ""}
-          - {id: 2-7-4, shot: 近景, chars: [貂蟬], scene: 殿中，屈膝起身的剎那裙擺輕擺, action: 腰間硃紅絲帶上那枚漆黑雕猛虎頭的玄鐵虎佩明晃晃入眼, dialogue: [{who: 貂蟬, t: 說, text: 草民王允，攜義女貂蟬，叩見承天侯。}], prompt: ""}
+          - {id: 2-7-1, shot: 全景, chars: [王允, 貂蟬], scene: 大殿門口，絲竹戛然而止, action: 太監尖喊通報，王允拄杖步入，貂蟬素白細紗羅裙、木釵挽發、未施脂粉緊隨其後, dialogue: [{who: 旁白, t: 旁白, text: 城南隱士王允，攜義女貂蟬，入殿覲見——}], prompt: "Wide shot at the hall entrance as music abruptly stops; Wang Yun enters leaning on a cane, followed closely by Diao Chan in a plain white gauze skirt with a wooden hairpin and no makeup."}
+          - {id: 2-7-2, shot: 中景, chars: [貂蟬], scene: 俗氣大殿被她清麗照亮，粗豪武將酒杯傾斜灑一褲襠, action: 眾人愣神，同僚低聲提醒仍挪不開眼, dialogue: [{who: 武將, t: 說, text: 這……這就是城南那位姑娘？}], prompt: "The garish hall brightened by Diao Chan's pure beauty; burly generals stare dumbstruck, wine cups tilted and spilling over their laps, companions whispering warnings in vain."}
+          - {id: 2-7-3, shot: 特寫, chars: [董卓], scene: 主座, action: 三角眼瞳孔驟縮、舔嘴角、貪婪毫不掩飾, dialogue: [], prompt: "Extreme close-up of Dong Zhuo on the main seat, triangular pupils contracting, licking the corner of his mouth, naked greed on his face."}
+          - {id: 2-7-4, shot: 近景, chars: [貂蟬], scene: 殿中，屈膝起身的剎那裙擺輕擺, action: 腰間硃紅絲帶上那枚漆黑雕猛虎頭的玄鐵虎佩明晃晃入眼, dialogue: [{who: 貂蟬, t: 說, text: 草民王允，攜義女貂蟬，叩見承天侯。}], prompt: "Diao Chan rises from her curtsy, skirt swaying; on her vermilion silk waist ribbon the jet-black dark-iron tiger-head pendant gleams plainly in view."}
       - page: 8
         panels:
-          - {id: 2-8-1, shot: 中景, chars: [呂布], scene: 左下首，前排將領倒抽涼氣目光來回掃, action: 呂布一怔，胸口湧起從未有過的暖流, dialogue: [{who: 武將, t: 說, text: 那是……呂將軍生母的虎佩？}], prompt: ""}
-          - {id: 2-8-2, shot: 特寫, chars: [董卓], scene: 主座，白虎皮扶手被抓出五道裂口, action: 橫肉抽搐、右手死死扣住扶手, dialogue: [{who: 董卓, t: 說, text: 好……很好……}], prompt: ""}
-          - {id: 2-8-3, shot: 近景, chars: [顧淵], scene: 迴廊盤龍柱後, action: 顧淵嗑開一顆瓜子偷看, dialogue: [{who: 顧淵, t: 心聲, text: 來了來了，老胖子腦門氣出青筋了。}], prompt: ""}
-          - {id: 2-8-4, shot: 近景, chars: [靈素, 顧淵], scene: 識海, action: 靈素冷靜分析，顧淵悠哉, dialogue: [{who: 靈素, t: 說, text: 您真不直接一指頭碾死他，非要讓呂布動手？}, {who: 顧淵, t: 說, text: 解鈴還須繫鈴人。呂布不親手斬斷這條狗鍊，這輩子都過不去金丹後期那道檻。主角的高光秀，我這個觀眾哪能搶戲？}], prompt: ""}
+          - {id: 2-8-1, shot: 中景, chars: [呂布], scene: 左下首，前排將領倒抽涼氣目光來回掃, action: 呂布一怔，胸口湧起從未有過的暖流, dialogue: [{who: 武將, t: 說, text: 那是……呂將軍生母的虎佩？}], prompt: "Lu Bu on the lower left is startled, a never-before-felt warmth rising in his chest, as front-row generals gasp and glance back and forth."}
+          - {id: 2-8-2, shot: 特寫, chars: [董卓], scene: 主座，白虎皮扶手被抓出五道裂口, action: 橫肉抽搐、右手死死扣住扶手, dialogue: [{who: 董卓, t: 說, text: 好……很好……}], prompt: "Extreme close-up of Dong Zhuo's fleshy face twitching, right hand clawing the white tiger-skin armrest, five deep rips in the fur."}
+          - {id: 2-8-3, shot: 近景, chars: [顧淵], scene: 迴廊盤龍柱後, action: 顧淵嗑開一顆瓜子偷看, dialogue: [{who: 顧淵, t: 心聲, text: 來了來了，老胖子腦門氣出青筋了。}], prompt: "Behind the coiling-dragon pillar, Gu Yuan cracks a melon seed and peeks out at the hall."}
+          - {id: 2-8-4, shot: 近景, chars: [靈素, 顧淵], scene: 識海, action: 靈素冷靜分析，顧淵悠哉, dialogue: [{who: 靈素, t: 說, text: 您真不直接一指頭碾死他，非要讓呂布動手？}, {who: 顧淵, t: 說, text: 解鈴還須繫鈴人。呂布不親手斬斷這條狗鍊，這輩子都過不去金丹後期那道檻。主角的高光秀，我這個觀眾哪能搶戲？}], prompt: "Inside the mind, Ling Su analyses coolly with a star disc while Gu Yuan relaxes leisurely, both softly lit by silver glow."}
 
   - sec: 3
     title: 當眾奪美，霸刀怒起
     pages:
       - page: 9
         panels:
-          - {id: 3-9-1, shot: 中景, chars: [董卓], scene: 大殿火藥味濃, action: 董卓強壓殺意皮笑肉不笑, dialogue: [{who: 董卓, t: 說, text: 王老先生教導有方。那就請姑娘先奏一曲，讓本侯與滿座英雄鑑賞鑑賞。}], prompt: ""}
-          - {id: 3-9-2, shot: 近景, chars: [貂蟬], scene: 殿側紫檀古琴前，琴音帶淡淡靈氣的微光, action: 貂蟬落座素手輕揚，奏《秋風辭》、眾人一時失神, dialogue: [], prompt: ""}
-          - {id: 3-9-3, shot: 特寫, chars: [董卓], scene: 主座, action: 目光不在琴音，死盯貂蟬的十指與腰間虎佩, dialogue: [{who: 顧淵, t: 心聲, text: 區區一條撿來的看門狗，憑什麼私藏尤物，他大概是這麼想的。}], prompt: ""}
-          - {id: 3-9-4, shot: 全景, chars: [董卓, 貂蟬], scene: 大殿，曲終眾人還沒鼓掌, action: 董卓哈哈大笑抓起盛烈酒的金樽，親自走下高台逼近剛起身的貂蟬, dialogue: [{who: 董卓, t: 說, text: 好曲！真是好曲！}], prompt: ""}
+          - {id: 3-9-1, shot: 中景, chars: [董卓], scene: 大殿火藥味濃, action: 董卓強壓殺意皮笑肉不笑, dialogue: [{who: 董卓, t: 說, text: 王老先生教導有方。那就請姑娘先奏一曲，讓本侯與滿座英雄鑑賞鑑賞。}], prompt: "In the tense hall Dong Zhuo suppresses his killing intent with a smile that does not reach his eyes, black-red qi curling around his throne."}
+          - {id: 3-9-2, shot: 近景, chars: [貂蟬], scene: 殿側紫檀古琴前，琴音帶淡淡靈氣的微光, action: 貂蟬落座素手輕揚，奏《秋風辭》、眾人一時失神, dialogue: [], prompt: "Diao Chan sits before a purple sandalwood guqin at the side of the hall, her slender hands lightly raised, faint spirit-light glimmering from the strings as the audience falls into a trance."}
+          - {id: 3-9-3, shot: 特寫, chars: [董卓], scene: 主座, action: 目光不在琴音，死盯貂蟬的十指與腰間虎佩, dialogue: [{who: 顧淵, t: 心聲, text: 區區一條撿來的看門狗，憑什麼私藏尤物，他大概是這麼想的。}], prompt: "Extreme close-up of Dong Zhuo on the main seat, eyes ignoring the music, fixed greedily on her ten fingers and the tiger pendant at her waist."}
+          - {id: 3-9-4, shot: 全景, chars: [董卓, 貂蟬], scene: 大殿，曲終眾人還沒鼓掌, action: 董卓哈哈大笑抓起盛烈酒的金樽，親自走下高台逼近剛起身的貂蟬, dialogue: [{who: 董卓, t: 說, text: 好曲！真是好曲！}], prompt: "Wide shot of the hall as the song ends before anyone applauds; Dong Zhuo laughs loudly, grabs a golden goblet of strong wine and walks down from the dais toward Diao Chan, who has just risen."}
       - page: 10
         panels:
-          - {id: 3-10-1, shot: 仰視, chars: [董卓, 貂蟬], scene: 大殿中央, action: 董卓居高臨下故意拔高聲音讓全殿聽見, dialogue: [{who: 董卓, t: 說, text: 貂蟬姑娘這般絕色，流落城南破巷，實乃暴殄天物。從今夜起留在侯府，本侯封你做侯府夫人。今晚由你陪本侯飲酒賞月，論一論這陰陽大道，如何？}], prompt: ""}
-          - {id: 3-10-2, shot: 全景, chars: [], scene: 滿殿死寂，眾人僵住, action: 無人敢動, dialogue: [{who: 顧淵, t: 心聲, text: 這已經不是搶女人，是把呂布的臉皮撕下來扔地上踩。}], prompt: ""}
-          - {id: 3-10-3, shot: 中景, chars: [王允, 董卓], scene: 殿中, action: 王允搶步上前假裝大驚，被董卓反手一巴掌推得踉蹌, dialogue: [{who: 王允, t: 說, text: 侯爺萬萬不可！小女蒲柳之質，且早已與人定下婚約啊。}, {who: 董卓, t: 說, text: 在本侯的地盤上，誰的婚約大得過本侯？！}], prompt: ""}
-          - {id: 3-10-4, shot: 特寫, chars: [董卓, 貂蟬], scene: 肥厚熊掌帶陰冷魔氣直探貂蟬手腕, action: 她左手早悄悄扣住袖中素白玉佩，只需一捏, dialogue: [{who: 董卓, t: 說, text: 小美人，跟本侯回後殿吧。}], prompt: ""}
+          - {id: 3-10-1, shot: 仰視, chars: [董卓, 貂蟬], scene: 大殿中央, action: 董卓居高臨下故意拔高聲音讓全殿聽見, dialogue: [{who: 董卓, t: 說, text: 貂蟬姑娘這般絕色，流落城南破巷，實乃暴殄天物。從今夜起留在侯府，本侯封你做侯府夫人。今晚由你陪本侯飲酒賞月，論一論這陰陽大道，如何？}], prompt: "Low angle: Dong Zhuo towering over Diao Chan at the center of the hall, deliberately booming his voice so everyone hears, black-red qi swelling above him."}
+          - {id: 3-10-2, shot: 全景, chars: [], scene: 滿殿死寂，眾人僵住, action: 無人敢動, dialogue: [{who: 顧淵, t: 心聲, text: 這已經不是搶女人，是把呂布的臉皮撕下來扔地上踩。}], prompt: "Wide shot of the entire hall in dead silence, officials and generals frozen motionless, cups held in midair, lamp light flickering."}
+          - {id: 3-10-3, shot: 中景, chars: [王允, 董卓], scene: 殿中, action: 王允搶步上前假裝大驚，被董卓反手一巴掌推得踉蹌, dialogue: [{who: 王允, t: 說, text: 侯爺萬萬不可！小女蒲柳之質，且早已與人定下婚約啊。}, {who: 董卓, t: 說, text: 在本侯的地盤上，誰的婚約大得過本侯？！}], prompt: "Wang Yun rushes forward pretending to be shocked and is pushed back by Dong Zhuo's backhand, staggering."}
+          - {id: 3-10-4, shot: 特寫, chars: [董卓, 貂蟬], scene: 肥厚熊掌帶陰冷魔氣直探貂蟬手腕, action: 她左手早悄悄扣住袖中素白玉佩，只需一捏, dialogue: [{who: 董卓, t: 說, text: 小美人，跟本侯回後殿吧。}], prompt: "Extreme close-up: a thick bear-like palm wreathed in cold demonic qi reaches toward Diao Chan's wrist, while her left hand has already quietly gripped the plain white jade pendant in her sleeve, needing only a squeeze."}
       - page: 11
         panels:
-          - {id: 3-11-1, shot: 特寫, chars: [呂布], scene: 酒盞啪啪啪炸成齏粉, action: 呂布怒吼震碎數十酒盞, dialogue: [{who: 呂布, t: 說, text: 老——賊——！}], prompt: ""}
-          - {id: 3-11-2, shot: 全景, chars: [呂布], scene: 紫檀長案被踩碎、碎木飛濺, action: 黑色閃電般的身影暴起，奪過親衛長手中三百六十斤方天畫戟, dialogue: [], prompt: ""}
-          - {id: 3-11-3, shot: 全景, chars: [呂布, 董卓], scene: 戟鋒與雙掌相撞的氣浪掀翻近處酒桌，文官武將往殿角擠, action: 呂布一戟如怒龍出海，董卓倉促撤手、爆出魔元雙掌交錯硬架, dialogue: [{who: 旁白, t: 旁白, text: 轟！}], prompt: ""}
-          - {id: 3-11-4, shot: 近景, chars: [董卓], scene: 金樽當場炸碎，雙臂劇麻退三步, action: 雙眼血紅頭頂黑氣沖天, dialogue: [{who: 董卓, t: 說, text: 呂布！你這條養不熟的白眼狼。}], prompt: ""}
+          - {id: 3-11-1, shot: 特寫, chars: [呂布], scene: 酒盞啪啪啪炸成齏粉, action: 呂布怒吼震碎數十酒盞, dialogue: [{who: 呂布, t: 說, text: 老——賊——！}], prompt: "Extreme close-up of dozens of wine cups bursting into powder in an instant shock wave, fine fragments glittering in the lamp light."}
+          - {id: 3-11-2, shot: 全景, chars: [呂布], scene: 紫檀長案被踩碎、碎木飛濺, action: 黑色閃電般的身影暴起，奪過親衛長手中三百六十斤方天畫戟, dialogue: [], prompt: "Wide shot: a black lightning-like figure bursts up as a purple sandalwood table is stomped to pieces, splinters flying, snatching a huge three-hundred-sixty-jin halberd from the guard captain's hands."}
+          - {id: 3-11-3, shot: 全景, chars: [呂布, 董卓], scene: 戟鋒與雙掌相撞的氣浪掀翻近處酒桌，文官武將往殿角擠, action: 呂布一戟如怒龍出海，董卓倉促撤手、爆出魔元雙掌交錯硬架, dialogue: [{who: 旁白, t: 旁白, text: 轟！}], prompt: "Wide shot: the halberd blade like an angry dragon from the sea clashes with two palms flooded with demonic power, the shock wave overturning nearby tables as civil and military officials crowd into the corners."}
+          - {id: 3-11-4, shot: 近景, chars: [董卓], scene: 金樽當場炸碎，雙臂劇麻退三步, action: 雙眼血紅頭頂黑氣沖天, dialogue: [{who: 董卓, t: 說, text: 呂布！你這條養不熟的白眼狼。}], prompt: "Dong Zhuo, his golden goblet shattered, backs away three steps with numb arms, eyes bloodshot and black qi shooting up from his head."}
       - page: 12
         panels:
-          - {id: 3-12-1, shot: 中景, chars: [呂布, 貂蟬, 王允], scene: 大殿，呂布高大身軀擋在二人身前, action: 單手持戟，眼神冷冽, dialogue: [{who: 呂布, t: 說, text: 董卓！三年來我為你出生入死，你猜忌我、防備我，我都忍了。可你千不該萬不該，不該把手伸到她身上。}], prompt: ""}
-          - {id: 3-12-2, shot: 近景, chars: [呂布], scene: 同上, action: 微微側頭看身後素衣女子，語氣奇異地放柔半分, dialogue: [{who: 呂布, t: 說, text: 王姑娘，帶令尊退到一邊。今日，我便讓這老賊知道什麼叫匹夫一怒。}], prompt: ""}
+          - {id: 3-12-1, shot: 中景, chars: [呂布, 貂蟬, 王允], scene: 大殿，呂布高大身軀擋在二人身前, action: 單手持戟，眼神冷冽, dialogue: [{who: 呂布, t: 說, text: 董卓！三年來我為你出生入死，你猜忌我、防備我，我都忍了。可你千不該萬不該，不該把手伸到她身上。}], prompt: "Lu Bu's tall body stands in front of Diao Chan and Wang Yun in the hall, holding the halberd in one hand with a cold gaze."}
+          - {id: 3-12-2, shot: 近景, chars: [呂布], scene: 同上, action: 微微側頭看身後素衣女子，語氣奇異地放柔半分, dialogue: [{who: 呂布, t: 說, text: 王姑娘，帶令尊退到一邊。今日，我便讓這老賊知道什麼叫匹夫一怒。}], prompt: "Lu Bu turns his head slightly to look at the plain-robed girl behind him, his expression oddly softened by half a degree."}
 
   - sec: 4
     title: 亂局脫身，風雨將至
     pages:
       - page: 13
         panels:
-          - {id: 4-13-1, shot: 近景, chars: [董卓], scene: 大殿，渾身肥肉亂顫, action: 嘶聲咆哮, dialogue: [{who: 董卓, t: 說, text: 反了！全都反了！來人！呂布行刺本侯！把這逆賊跟姓王的狗男女，統統格殺勿論。}], prompt: ""}
-          - {id: 4-13-2, shot: 全景, chars: [], scene: 兩側埋伏的四名築基巔峰血衛與數十金甲親衛拔刀撲出，上方迴廊弓箭手拉滿強弓、十幾支淬毒烏黑箭矢對準王允與貂蟬, action: 殺機四合, dialogue: [{who: 親衛, t: 說, text: 殺！}], prompt: ""}
-          - {id: 4-13-3, shot: 特寫, chars: [貂蟬], scene: 鋼刀劈到面門前三尺, action: 眼神冷如霜、袖中玉手果斷發力, dialogue: [], prompt: ""}
-          - {id: 4-13-4, shot: 全景, chars: [貂蟬], scene: 素白玉佩碎裂，一圈溫潤如月華的純白清光綻放，無形波紋橫掃, action: 十幾名親衛鋼刀寸斷倒飛砸塌半排宴席，毒箭撞氣牆三尺外無力掉落, dialogue: [{who: 旁白, t: 旁白, text: 嗡——！}], prompt: ""}
+          - {id: 4-13-1, shot: 近景, chars: [董卓], scene: 大殿，渾身肥肉亂顫, action: 嘶聲咆哮, dialogue: [{who: 董卓, t: 說, text: 反了！全都反了！來人！呂布行刺本侯！把這逆賊跟姓王的狗男女，統統格殺勿論。}], prompt: "Dong Zhuo shouts hoarsely in the hall, his fat body quivering all over, face purple with rage."}
+          - {id: 4-13-2, shot: 全景, chars: [], scene: 兩側埋伏的四名築基巔峰血衛與數十金甲親衛拔刀撲出，上方迴廊弓箭手拉滿強弓、十幾支淬毒烏黑箭矢對準王允與貂蟬, action: 殺機四合, dialogue: [{who: 親衛, t: 說, text: 殺！}], prompt: "Wide shot: four peak foundation-stage blood guards and dozens of golden-armored guards leap out from both sides with drawn blades while archers on the upper corridor draw bows full, a dozen poison-blackened arrows aimed at the trio below; killing intent closing in from all sides."}
+          - {id: 4-13-3, shot: 特寫, chars: [貂蟬], scene: 鋼刀劈到面門前三尺, action: 眼神冷如霜、袖中玉手果斷發力, dialogue: [], prompt: "Extreme close-up of Diao Chan, eyes cold as frost, as a steel blade slashes within three feet of her face, her jade hand in her sleeve squeezing decisively."}
+          - {id: 4-13-4, shot: 全景, chars: [貂蟬], scene: 素白玉佩碎裂，一圈溫潤如月華的純白清光綻放，無形波紋橫掃, action: 十幾名親衛鋼刀寸斷倒飛砸塌半排宴席，毒箭撞氣牆三尺外無力掉落, dialogue: [{who: 旁白, t: 旁白, text: 嗡——！}], prompt: "Wide shot: a plain white jade pendant shatters and a ring of warm moon-like pure white light blooms, an invisible ripple sweeping across the hall; a dozen guards' steel blades snap, bodies fly back and smash half a row of banquet tables, poisoned arrows halting and dropping powerlessly three feet from an air wall."}
       - page: 14
         panels:
-          - {id: 4-14-1, shot: 近景, chars: [呂布], scene: 與四名血衛硬撼之際, action: 呂布回頭看一眼, dialogue: [{who: 呂布, t: 說, text: 王家……果然深藏不露。}], prompt: ""}
-          - {id: 4-14-2, shot: 全景, chars: [顧淵], scene: 大殿，刀光劍影與真元亂流靠近他身周三尺都乖乖繞道, action: 灰撲撲雜役衣的顧淵拍掉手上瓜子灰，慢悠悠踩著碎瓷片走進來, dialogue: [{who: 顧淵, t: 說, text: 不好意思，借過一下。}], prompt: ""}
-          - {id: 4-14-3, shot: 中景, chars: [顧淵, 貂蟬, 王允], scene: 貂蟬與王允身旁, action: 顧淵雙手負後停下，貂蟬低聲道, dialogue: [{who: 貂蟬, t: 說, text: 公子來得正好。}, {who: 顧淵, t: 說, text: 說好三息，我可是掐著點的。}], prompt: ""}
-          - {id: 4-14-4, shot: 近景, chars: [顧淵], scene: 同上, action: 一臉嫌棄, dialogue: [{who: 顧淵, t: 說, text: 你們這宴席菜色太油膩，酒也一般，還愛動手動腳。我家表妹跟老爺子我先帶走了，侯爺慢吃，不用送。}], prompt: ""}
+          - {id: 4-14-1, shot: 近景, chars: [呂布], scene: 與四名血衛硬撼之際, action: 呂布回頭看一眼, dialogue: [{who: 呂布, t: 說, text: 王家……果然深藏不露。}], prompt: "Lu Bu glances back while locked in a fierce clash with four blood guards, sweat and sparks around him."}
+          - {id: 4-14-2, shot: 全景, chars: [顧淵], scene: 大殿，刀光劍影與真元亂流靠近他身周三尺都乖乖繞道, action: 灰撲撲雜役衣的顧淵拍掉手上瓜子灰，慢悠悠踩著碎瓷片走進來, dialogue: [{who: 顧淵, t: 說, text: 不好意思，借過一下。}], prompt: "Wide shot: amid flashing blades and chaotic true-qi currents that all detour politely around him within three feet, Gu Yuan in drab servant clothes brushes melon-seed dust off his hands and strolls over broken porcelain shards."}
+          - {id: 4-14-3, shot: 中景, chars: [顧淵, 貂蟬, 王允], scene: 貂蟬與王允身旁, action: 顧淵雙手負後停下，貂蟬低聲道, dialogue: [{who: 貂蟬, t: 說, text: 公子來得正好。}, {who: 顧淵, t: 說, text: 說好三息，我可是掐著點的。}], prompt: "Gu Yuan stops with his hands clasped behind his back beside Diao Chan and Wang Yun, Diao Chan speaking softly to him, the chaos blurred behind."}
+          - {id: 4-14-4, shot: 近景, chars: [顧淵], scene: 同上, action: 一臉嫌棄, dialogue: [{who: 顧淵, t: 說, text: 你們這宴席菜色太油膩，酒也一般，還愛動手動腳。我家表妹跟老爺子我先帶走了，侯爺慢吃，不用送。}], prompt: "Gu Yuan wears an expression of utter disdain, brow wrinkled, in the hall's chaos."}
       - page: 15
         panels:
-          - {id: 4-15-1, shot: 中景, chars: [董卓], scene: 殿中，丈許長血色魔爪隔空抓向顧淵天靈蓋, action: 董卓大怒一掌拍出, dialogue: [{who: 董卓, t: 說, text: 攔住他！}], prompt: ""}
-          - {id: 4-15-2, shot: 近景, chars: [顧淵], scene: 同上, action: 看都沒看，輕描淡寫一揮雜役衣袖，魔爪像煙霧散去, dialogue: [{who: 顧淵, t: 說, text: 走吧。}], prompt: ""}
-          - {id: 4-15-3, shot: 全景, chars: [顧淵, 貂蟬, 王允], scene: 侯府高牆外夜空，箭雨與重兵都落在身後, action: 顧淵左手托王允、右手攬貂蟬肩，三道身影化作淡淡月白殘影輕飄飄掠出高牆, dialogue: [{who: 旁白, t: 旁白, text: 他揮一下袖子就……}], prompt: ""}
-          - {id: 4-15-4, shot: 近景, chars: [呂布], scene: 大殿，朱漆木牆被撞破，赤色戰馬在府外嘶鳴, action: 呂布仰天狂笑、氣息節節攀升、橫掃一戟震退血衛，隨即躍上馬背, dialogue: [{who: 呂布, t: 說, text: 董卓老賊！今日便讓你見識，我手中這桿方天畫戟，究竟有多利。}], prompt: ""}
+          - {id: 4-15-1, shot: 中景, chars: [董卓], scene: 殿中，丈許長血色魔爪隔空抓向顧淵天靈蓋, action: 董卓大怒一掌拍出, dialogue: [{who: 董卓, t: 說, text: 攔住他！}], prompt: "Dong Zhuo in a rage slams out a palm, producing a blood-red demonic claw ten feet long that reaches through the air toward Gu Yuan's head, glowing dark crimson."}
+          - {id: 4-15-2, shot: 近景, chars: [顧淵], scene: 同上, action: 看都沒看，輕描淡寫一揮雜役衣袖，魔爪像煙霧散去, dialogue: [{who: 顧淵, t: 說, text: 走吧。}], prompt: "Gu Yuan without even looking, casually waves his drab servant sleeve and the demonic claw disperses like smoke."}
+          - {id: 4-15-3, shot: 全景, chars: [顧淵, 貂蟬, 王允], scene: 侯府高牆外夜空，箭雨與重兵都落在身後, action: 顧淵左手托王允、右手攬貂蟬肩，三道身影化作淡淡月白殘影輕飄飄掠出高牆, dialogue: [{who: 旁白, t: 旁白, text: 他揮一下袖子就……}], prompt: "Wide shot of the night sky beyond the marquis residence's high walls, a rain of arrows and troops left behind; Gu Yuan with his left hand supporting Wang Yun and right arm around Diao Chan's shoulder, the three figures turning into faint moon-white afterimages gliding out over the wall."}
+          - {id: 4-15-4, shot: 近景, chars: [呂布], scene: 大殿，朱漆木牆被撞破，赤色戰馬在府外嘶鳴, action: 呂布仰天狂笑、氣息節節攀升、橫掃一戟震退血衛，隨即躍上馬背, dialogue: [{who: 呂布, t: 說, text: 董卓老賊！今日便讓你見識，我手中這桿方天畫戟，究竟有多利。}], prompt: "In the hall a vermilion wooden wall is smashed open, a red war horse neighing outside the residence; Lu Bu laughs wildly to the sky, his aura climbing step by step, sweeps a halberd to drive back the blood guards, then leaps onto the horse."}
       - page: 16
         panels:
-          - {id: 4-16-1, shot: 全景, chars: [呂布], scene: 夜色街道，赤色戰馬如烈焰狂風奔向城東軍營, action: 呂布疾馳背影, dialogue: [], prompt: ""}
-          - {id: 4-16-2, shot: 全景, chars: [顧淵, 貂蟬], scene: 半個時辰後城南小院屋頂，遠處城東騰起直衝雲霄的赤紅火光，城北城西火把連片, action: 顧淵坐屋脊晃蕩雙腿，貂蟬迎夜風站立, dialogue: [{who: 顧淵, t: 說, text: 不錯不錯，老爺子信號發得挺及時。今晚這出大戲，絕對夠勁。}], prompt: ""}
-          - {id: 4-16-3, shot: 近景, chars: [貂蟬, 顧淵], scene: 屋頂，貂蟬低頭看腰間完好虎佩, action: 轉頭看他, dialogue: [{who: 貂蟬, t: 說, text: 剛才那道血色掌風是金丹後期巔峰一擊。你連袖子都沒破，真的只是一點防身小玩意兒？}], prompt: ""}
-          - {id: 4-16-4, shot: 近景, chars: [顧淵, 靈素], scene: 同上，靈素在識海捧腹, action: 顧淵一本正經胡說，貂蟬掩唇輕笑, dialogue: [{who: 顧淵, t: 說, text: 咳，其實是我最近多吃了兩碗靈米飯，力氣長了一點。}, {who: 靈素, t: 說, text: 樓主，您這牛皮吹得烏鴉都不信。}], prompt: ""}
+          - {id: 4-16-1, shot: 全景, chars: [呂布], scene: 夜色街道，赤色戰馬如烈焰狂風奔向城東軍營, action: 呂布疾馳背影, dialogue: [], prompt: "Wide shot of a night street where a red war horse gallops toward the eastern military camp like blazing wind, Lu Bu's galloping back lit by firelight."}
+          - {id: 4-16-2, shot: 全景, chars: [顧淵, 貂蟬], scene: 半個時辰後城南小院屋頂，遠處城東騰起直衝雲霄的赤紅火光，城北城西火把連片, action: 顧淵坐屋脊晃蕩雙腿，貂蟬迎夜風站立, dialogue: [{who: 顧淵, t: 說, text: 不錯不錯，老爺子信號發得挺及時。今晚這出大戲，絕對夠勁。}], prompt: "Wide shot half an hour later on the rooftop of the southern courtyard: a red fire pillar rises into the clouds in the far east and torches are linking up in the north and west; Gu Yuan sits on the roof ridge swinging his legs while Diao Chan stands facing the night wind."}
+          - {id: 4-16-3, shot: 近景, chars: [貂蟬, 顧淵], scene: 屋頂，貂蟬低頭看腰間完好虎佩, action: 轉頭看他, dialogue: [{who: 貂蟬, t: 說, text: 剛才那道血色掌風是金丹後期巔峰一擊。你連袖子都沒破，真的只是一點防身小玩意兒？}], prompt: "On the rooftop Diao Chan looks down at the intact tiger pendant at her waist then turns her head to look at him, night wind in her hair."}
+          - {id: 4-16-4, shot: 近景, chars: [顧淵, 靈素], scene: 同上，靈素在識海捧腹, action: 顧淵一本正經胡說，貂蟬掩唇輕笑, dialogue: [{who: 顧淵, t: 說, text: 咳，其實是我最近多吃了兩碗靈米飯，力氣長了一點。}, {who: 靈素, t: 說, text: 樓主，您這牛皮吹得烏鴉都不信。}], prompt: "On the roof Gu Yuan talks nonsense with a straight face while Diao Chan covers her lips and laughs softly; Ling Su holds her sides laughing in a corner of his mind."}
       - page: 17
         panels:
-          - {id: 4-17-1, shot: 全景, chars: [貂蟬], scene: 屋頂夜風，遠方城北高台方向火光, action: 貂蟬眼底清冷融化幾分，隨即神色重歸堅定, dialogue: [{who: 貂蟬, t: 說, text: 走吧，義父已經去調動舊部了。今晚之後，這座城也該換個主人了。}], prompt: ""}
+          - {id: 4-17-1, shot: 全景, chars: [貂蟬], scene: 屋頂夜風，遠方城北高台方向火光, action: 貂蟬眼底清冷融化幾分，隨即神色重歸堅定, dialogue: [{who: 貂蟬, t: 說, text: 走吧，義父已經去調動舊部了。今晚之後，這座城也該換個主人了。}], prompt: "Wide shot of Diao Chan on the rooftop in the night wind, the coolness in her eyes thawing a little before turning firm again, distant firelight glowing toward the northern high platform."}

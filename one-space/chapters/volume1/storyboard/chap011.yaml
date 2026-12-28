@@ -11,91 +11,91 @@ sections:
     pages:
       - page: 1
         panels:
-          - {id: 1-1-1, shot: 全景, chars: [], scene: 青雲山外天色黑成鬼域，十二桿百丈白骨幡釘入地脈，幡面怨魂張牙舞爪，血色大網罩山, action: 警世銅鐘仍在嗡嗡響, dialogue: [{who: 旁白, t: 旁白, text: 十二天絕鎖靈陣。}], prompt: ""}
-          - {id: 1-1-2, shot: 中景仰視, chars: [王元晦, 王海], scene: 骷髏法座，手托巴掌大黑氣奪魂鼎；身後三名金丹客卿、八名築基長老、三百死士, action: 王元晦三角眼貪婪；王海斷指右手裹得像粽子，怨毒尖叫, dialogue: [{who: 王海, t: 說, text: 老祖宗，您看，護山大陣的光幕果然黯淡了。沈玄清那老妖婆早死透了。}], prompt: ""}
-          - {id: 1-1-3, shot: 近景, chars: [王元晦], scene: 同上, action: 他笑得滿臉褶子，靈力催出雷霆, dialogue: [{who: 王元晦, t: 說, text: 沈玄清早已被九幽濁魔煞噬心而死。交出後山古鼎，再把姓顧的小雜種綁出來千刀萬剮！你們女弟子跪地自廢修為，老夫便收你們回王家做爐鼎侍妾！}], prompt: ""}
-          - {id: 1-1-4, shot: 全景, chars: [顧淵, 沈玄清, 柳清虛, 陸遠], scene: 青雲觀主殿紫竹長廊，楠木八仙桌，靈霧翠芽茶與一大盤靈瓜子, action: 與山外殺氣對比，長廊像在開茶話會；顧淵翹腿坐太師椅、手搖描金摺扇嗑瓜子, dialogue: [], prompt: ""}
+          - {id: 1-1-1, shot: 全景, chars: [], scene: 青雲山外天色黑成鬼域，十二桿百丈白骨幡釘入地脈，幡面怨魂張牙舞爪，血色大網罩山, action: 警世銅鐘仍在嗡嗡響, dialogue: [{who: 旁白, t: 旁白, text: 十二天絕鎖靈陣。}], prompt: "Sky outside Azure Cloud mountain blackened into a ghost realm: twelve hundred-zhang white-bone banners driven into the earth veins, resentful spirits clawing from their cloth, a blood-red net of formation covering the mountain."}
+          - {id: 1-1-2, shot: 中景仰視, chars: [王元晦, 王海], scene: 骷髏法座，手托巴掌大黑氣奪魂鼎；身後三名金丹客卿、八名築基長老、三百死士, action: 王元晦三角眼貪婪；王海斷指右手裹得像粽子，怨毒尖叫, dialogue: [{who: 王海, t: 說, text: 老祖宗，您看，護山大陣的光幕果然黯淡了。沈玄清那老妖婆早死透了。}], prompt: "Low-angle medium shot: Wang Yuanhui on a skull throne holding a palm-sized black soul-snatching cauldron leaking black qi, eyes greedy; Wang Hai beside him with a mummy-wrapped broken-finger right hand screaming in rage; behind them three Golden Core retainers in dark robes, eight Foundation elders and three hundred death warriors in black."}
+          - {id: 1-1-3, shot: 近景, chars: [王元晦], scene: 同上, action: 他笑得滿臉褶子，靈力催出雷霆, dialogue: [{who: 王元晦, t: 說, text: 沈玄清早已被九幽濁魔煞噬心而死。交出後山古鼎，再把姓顧的小雜種綁出來千刀萬剮！你們女弟子跪地自廢修為，老夫便收你們回王家做爐鼎侍妾！}], prompt: "Wang Yuanhui grins, face full of wrinkles, thunder-bright spiritual power crackling around his hands."}
+          - {id: 1-1-4, shot: 全景, chars: [顧淵, 沈玄清, 柳清虛, 陸遠], scene: 青雲觀主殿紫竹長廊，楠木八仙桌，靈霧翠芽茶與一大盤靈瓜子, action: 與山外殺氣對比，長廊像在開茶話會；顧淵翹腿坐太師椅、手搖描金摺扇嗑瓜子, dialogue: [], prompt: "By contrast, a peaceful purple-bamboo corridor of the main hall: a nanmu table with spirit-mist green tea and a large plate of spirit melon seeds like a tea party; Gu Yuan lounges leg-crossed in a rosewood chair, fanning with a gilded folding fan and cracking seeds, with Shen Xuanqing, Liu Qingxu and Lu Yuan nearby."}
       - page: 2
         panels:
-          - {id: 1-2-1, shot: 近景, chars: [顧淵], scene: 長廊, action: 他翻白眼，殼一顆顆彈進竹簍, dialogue: [{who: 顧淵, t: 說, text: 這修仙界反派的台詞，是不是都在同一個批發市場買的？開口留你全屍，進階版收作爐鼎，一點創意都沒有。}], prompt: ""}
-          - {id: 1-2-2, shot: 近景, chars: [沈玄清], scene: 同上，月華長裙, action: 她端白瓷茶盞，鳳眸微寒；茶盞表面凝出一層白霜, dialogue: [{who: 沈玄清, t: 說, text: 王元晦三百年前，還是個見了本尊不敢抬頭的築基小輩。如今倒有膽子收本尊的徒弟當爐鼎了。}], prompt: ""}
-          - {id: 1-2-3, shot: 中景, chars: [柳清虛, 顧淵], scene: 同上, action: 柳清虛手按劍柄神情嚴肅；顧淵差點噴茶, dialogue: [{who: 柳清虛, t: 說, text: 尊主，王海昨日親眼見弟子一劍斬了王騰，他為何還敢帶全族來送死？莫非昨日斷指時，順便把腦子也切掉了？}, {who: 顧淵, t: 說, text: 噗——這叫選擇性腦補，不見棺材不掉淚。}], prompt: ""}
-          - {id: 1-2-4, shot: 近景, chars: [陸遠, 顧淵], scene: 同上，陸遠站崗, action: 陸遠連連點頭捧哏；顧淵嘴角一抽, dialogue: [{who: 陸遠, t: 說, text: 王海那井底之蛙，肯定以為尊主昨兒是燃燒壽元才強行裝逼……呃，強行出手。這都是尊主故意示敵以弱的妙計！}, {who: 顧淵, t: 說, text: 陸遠，你這腦補能力，不寫話本可惜了。這叫深藏不露。}], prompt: ""}
+          - {id: 1-2-1, shot: 近景, chars: [顧淵], scene: 長廊, action: 他翻白眼，殼一顆顆彈進竹簍, dialogue: [{who: 顧淵, t: 說, text: 這修仙界反派的台詞，是不是都在同一個批發市場買的？開口留你全屍，進階版收作爐鼎，一點創意都沒有。}], prompt: "Gu Yuan rolls his eyes while seed husks flick one by one into a bamboo basket."}
+          - {id: 1-2-2, shot: 近景, chars: [沈玄清], scene: 同上，月華長裙, action: 她端白瓷茶盞，鳳眸微寒；茶盞表面凝出一層白霜, dialogue: [{who: 沈玄清, t: 說, text: 王元晦三百年前，還是個見了本尊不敢抬頭的築基小輩。如今倒有膽子收本尊的徒弟當爐鼎了。}], prompt: "Shen Xuanqing holds a white porcelain teacup in a moon-glow skirt, phoenix eyes cooling; a layer of frost forms on the cup's surface."}
+          - {id: 1-2-3, shot: 中景, chars: [柳清虛, 顧淵], scene: 同上, action: 柳清虛手按劍柄神情嚴肅；顧淵差點噴茶, dialogue: [{who: 柳清虛, t: 說, text: 尊主，王海昨日親眼見弟子一劍斬了王騰，他為何還敢帶全族來送死？莫非昨日斷指時，順便把腦子也切掉了？}, {who: 顧淵, t: 說, text: 噗——這叫選擇性腦補，不見棺材不掉淚。}], prompt: "Medium shot in the corridor: Liu Qingxu, hand on her sword hilt, speaks with grave seriousness; Gu Yuan nearly spits out his tea."}
+          - {id: 1-2-4, shot: 近景, chars: [陸遠, 顧淵], scene: 同上，陸遠站崗, action: 陸遠連連點頭捧哏；顧淵嘴角一抽, dialogue: [{who: 陸遠, t: 說, text: 王海那井底之蛙，肯定以為尊主昨兒是燃燒壽元才強行裝逼……呃，強行出手。這都是尊主故意示敵以弱的妙計！}, {who: 顧淵, t: 說, text: 陸遠，你這腦補能力，不寫話本可惜了。這叫深藏不露。}], prompt: "Lu Yuan standing guard nods vigorously like a comedic sidekick; Gu Yuan's mouth twitches."}
       - page: 3
         panels:
-          - {id: 1-3-1, shot: 中景, chars: [靈素, 顧淵], scene: 顧淵識海，淡藍細框, action: 靈素吃瓜；顧淵眯眼望向天際, dialogue: [{who: 靈素, t: 說, text: 外頭那十二桿白骨幡，倒是實打實花了血本。以王家那點家底，買得起這套陣材？}, {who: 顧淵, t: 說, text: 我也正納悶。王家最近青黃不接，哪來的錢買這麼多千年陰槐木？}], prompt: ""}
+          - {id: 1-3-1, shot: 中景, chars: [靈素, 顧淵], scene: 顧淵識海，淡藍細框, action: 靈素吃瓜；顧淵眯眼望向天際, dialogue: [{who: 靈素, t: 說, text: 外頭那十二桿白骨幡，倒是實打實花了血本。以王家那點家底，買得起這套陣材？}, {who: 顧淵, t: 說, text: 我也正納悶。王家最近青黃不接，哪來的錢買這麼多千年陰槐木？}], prompt: "Inside the sea of consciousness Ling Su eats melon slices in her pale-blue frame; Gu Yuan narrows his eyes toward the distant sky."}
 
   - sec: 2
     title: 千寶急信，商海暗流
     pages:
       - page: 4
         panels:
-          - {id: 2-4-1, shot: 全景, chars: [], scene: 漫天血色陣法裡，一道巴掌大的流光左衝右突，撞破幾縷黑煞, action: 千寶商樓的穿雲靈鶴硬頂靈壓飛來，倔強的鶴唳, dialogue: [], prompt: ""}
-          - {id: 2-4-2, shot: 近景, chars: [柳清虛], scene: 長廊, action: 柳清虛眼神一凝，認出機關靈禽, dialogue: [{who: 柳清虛, t: 說, text: 咦？那是千寶商樓的穿雲靈鶴？}], prompt: ""}
-          - {id: 2-4-3, shot: 特寫, chars: [顧淵], scene: 石桌，茶杯旁, action: 通體雪白的小靈鶴啪嗒栽在桌上、左翼被黑煞腐蝕焦黑染血、細腿抽搐；顧淵捏下牠背上的微型玄金玉簡, dialogue: [{who: 顧淵, t: 說, text: 喲，還真是個敬業的快遞員。}], prompt: ""}
-          - {id: 2-4-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵指尖吐出混沌真元抹去陰煞，神識探入玉簡，挑眉玩味笑；沈玄清端茶隨口問, dialogue: [{who: 沈玄清, t: 說, text: 尊主，信上說什麼？}, {who: 顧淵, t: 說, text: 難怪王老怪今天排場這麼大，原來是借高利貸買的裝備。}], prompt: ""}
+          - {id: 2-4-1, shot: 全景, chars: [], scene: 漫天血色陣法裡，一道巴掌大的流光左衝右突，撞破幾縷黑煞, action: 千寶商樓的穿雲靈鶴硬頂靈壓飛來，倔強的鶴唳, dialogue: [], prompt: "Wide view of a sky full of blood-red formation: a palm-sized streak of light darts left and right, smashing through wisps of black sha, a stubborn cloud-piercing spirit crane forcing its way through the pressure."}
+          - {id: 2-4-2, shot: 近景, chars: [柳清虛], scene: 長廊, action: 柳清虛眼神一凝，認出機關靈禽, dialogue: [{who: 柳清虛, t: 說, text: 咦？那是千寶商樓的穿雲靈鶴？}], prompt: "Liu Qingxu's eyes narrow as she recognizes a mechanical spirit bird flying toward them, in the purple-bamboo corridor."}
+          - {id: 2-4-3, shot: 特寫, chars: [顧淵], scene: 石桌，茶杯旁, action: 通體雪白的小靈鶴啪嗒栽在桌上、左翼被黑煞腐蝕焦黑染血、細腿抽搐；顧淵捏下牠背上的微型玄金玉簡, dialogue: [{who: 顧淵, t: 說, text: 喲，還真是個敬業的快遞員。}], prompt: "Extreme close-up beside a teacup on the stone table: a snow-white little spirit crane drops flat, its left wing scorched black and blood-stained, thin legs twitching; Gu Yuan pinches a tiny dark-gold jade slip from its back."}
+          - {id: 2-4-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵指尖吐出混沌真元抹去陰煞，神識探入玉簡，挑眉玩味笑；沈玄清端茶隨口問, dialogue: [{who: 沈玄清, t: 說, text: 尊主，信上說什麼？}, {who: 顧淵, t: 說, text: 難怪王老怪今天排場這麼大，原來是借高利貸買的裝備。}], prompt: "Gu Yuan wipes away the cold sha with a fingertip of chaotic true essence, then reads the jade slip with divine sense, eyebrow lifted in amused delight; Shen Xuanqing sips tea and casually asks."}
       - page: 5
         panels:
-          - {id: 2-5-1, shot: 近景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵用摺扇敲桌面；柳清虛微怔, dialogue: [{who: 顧淵, t: 說, text: 信是落霞仙城千寶商樓的少東家慕容玥發來的。}, {who: 柳清虛, t: 說, text: 聽說她年方二十二，便掌管千寶商樓七成帳務，人稱落霞仙城第一女財閥。}], prompt: ""}
-          - {id: 2-5-2, shot: 特寫, chars: [陸遠], scene: 同上, action: 陸遠眼珠子快掉出來，掰手指頭算不明白, dialogue: [{who: 顧淵, t: 說, text: 王元晦為了滅咱們，向好幾家大錢莊和黑市魔修借了足足八百萬下品靈石的巨債，才湊齊那十二桿白骨幡。}, {who: 陸遠, t: 說, text: 把王家老祖宗拆了賣零件，也值不了八百萬吧？他拿什麼還？}], prompt: ""}
-          - {id: 2-5-3, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵嗤笑；沈玄清柳眉微蹙, dialogue: [{who: 顧淵, t: 說, text: 他壓根沒打算還。只要搶到後山古鼎、滅了青雲觀，把百年積蓄和這條中型靈脈一賣，想還多少還多少。他還逼千寶商樓做了一筆巨額擔保。}, {who: 沈玄清, t: 說, text: 也就是說，王家今日全軍覆沒，那八百萬的窟窿就會砸在千寶商樓頭上？}], prompt: ""}
-          - {id: 2-5-4, shot: 中景, chars: [顧淵], scene: 同上, action: 他目光微冷，指尖在玉簡上點兩下, dialogue: [{who: 顧淵, t: 說, text: 沒錯，債主裡最狠的是西陵魔煞宗。慕容玥是個聰明人，提前派靈鶴報信示好，順便試探咱們的底氣，給自己留條後路。}], prompt: ""}
+          - {id: 2-5-1, shot: 近景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵用摺扇敲桌面；柳清虛微怔, dialogue: [{who: 顧淵, t: 說, text: 信是落霞仙城千寶商樓的少東家慕容玥發來的。}, {who: 柳清虛, t: 說, text: 聽說她年方二十二，便掌管千寶商樓七成帳務，人稱落霞仙城第一女財閥。}], prompt: "Gu Yuan taps the table with his folding fan while Liu Qingxu stares, slightly stunned."}
+          - {id: 2-5-2, shot: 特寫, chars: [陸遠], scene: 同上, action: 陸遠眼珠子快掉出來，掰手指頭算不明白, dialogue: [{who: 顧淵, t: 說, text: 王元晦為了滅咱們，向好幾家大錢莊和黑市魔修借了足足八百萬下品靈石的巨債，才湊齊那十二桿白骨幡。}, {who: 陸遠, t: 說, text: 把王家老祖宗拆了賣零件，也值不了八百萬吧？他拿什麼還？}], prompt: "Extreme close-up of Lu Yuan's eyes bulging nearly out of his head, counting on his fingers and failing to work it out."}
+          - {id: 2-5-3, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵嗤笑；沈玄清柳眉微蹙, dialogue: [{who: 顧淵, t: 說, text: 他壓根沒打算還。只要搶到後山古鼎、滅了青雲觀，把百年積蓄和這條中型靈脈一賣，想還多少還多少。他還逼千寶商樓做了一筆巨額擔保。}, {who: 沈玄清, t: 說, text: 也就是說，王家今日全軍覆沒，那八百萬的窟窿就會砸在千寶商樓頭上？}], prompt: "Gu Yuan scoffs; Shen Xuanqing's willow brows draw together slightly."}
+          - {id: 2-5-4, shot: 中景, chars: [顧淵], scene: 同上, action: 他目光微冷，指尖在玉簡上點兩下, dialogue: [{who: 顧淵, t: 說, text: 沒錯，債主裡最狠的是西陵魔煞宗。慕容玥是個聰明人，提前派靈鶴報信示好，順便試探咱們的底氣，給自己留條後路。}], prompt: "Medium shot: Gu Yuan's gaze turns faintly cold as he taps twice on the jade slip."}
       - page: 6
         panels:
-          - {id: 2-6-1, shot: 近景, chars: [顧淵], scene: 同上, action: 他屈指一彈，青光沒入靈鶴修補陣紋，把玉簡收進懷裡，哈哈一笑, dialogue: [{who: 顧淵, t: 說, text: 靈鶴都快燒成烤乳鴿了，怎麼回？這筆帳，咱們記下了。}], prompt: ""}
-          - {id: 2-6-2, shot: 特寫, chars: [顧淵], scene: 同上, action: 他挑眉一笑, dialogue: [{who: 顧淵, t: 說, text: 有人把八百萬靈石的裝備送到家門口，不去拜訪一下債主和擔保人，豈不是很沒禮貌？}], prompt: ""}
-          - {id: 2-6-3, shot: 近景, chars: [靈素], scene: 識海，淡藍細框, action: 靈素面無表情補刀, dialogue: [{who: 靈素, t: 說, text: 樓主你剛才那副表情，跟討債公司董事長有百分之九十九的相似度。小心被人家把褲衩都算進利潤裡。}], prompt: ""}
-          - {id: 2-6-4, shot: 近景, chars: [顧淵], scene: 同上, action: 他心裡回嘴，抬眼看向山門外, dialogue: [{who: 顧淵, t: 心聲, text: 少瞧不起人，本樓主數學也是體育老師……不對，奧數班教出來的。}], prompt: ""}
+          - {id: 2-6-1, shot: 近景, chars: [顧淵], scene: 同上, action: 他屈指一彈，青光沒入靈鶴修補陣紋，把玉簡收進懷裡，哈哈一笑, dialogue: [{who: 顧淵, t: 說, text: 靈鶴都快燒成烤乳鴿了，怎麼回？這筆帳，咱們記下了。}], prompt: "Gu Yuan flicks a finger, a streak of green light sinks into the crane, repairing its formation lines; he tucks the jade slip into his robe with a hearty laugh."}
+          - {id: 2-6-2, shot: 特寫, chars: [顧淵], scene: 同上, action: 他挑眉一笑, dialogue: [{who: 顧淵, t: 說, text: 有人把八百萬靈石的裝備送到家門口，不去拜訪一下債主和擔保人，豈不是很沒禮貌？}], prompt: "Extreme close-up of Gu Yuan raising one brow with a sly smile."}
+          - {id: 2-6-3, shot: 近景, chars: [靈素], scene: 識海，淡藍細框, action: 靈素面無表情補刀, dialogue: [{who: 靈素, t: 說, text: 樓主你剛才那副表情，跟討債公司董事長有百分之九十九的相似度。小心被人家把褲衩都算進利潤裡。}], prompt: "Inside the sea of consciousness, Ling Su deadpan delivers a flat cutting remark, pale-blue thin-bordered glow."}
+          - {id: 2-6-4, shot: 近景, chars: [顧淵], scene: 同上, action: 他心裡回嘴，抬眼看向山門外, dialogue: [{who: 顧淵, t: 心聲, text: 少瞧不起人，本樓主數學也是體育老師……不對，奧數班教出來的。}], prompt: "Gu Yuan answers inwardly with a sour look, then lifts his eyes toward the mountain gate in the distance."}
 
   - sec: 3
     title: 商女抉擇，因果暗伏
     pages:
       - page: 7
         panels:
-          - {id: 3-7-1, shot: 全景, chars: [慕容玥, 老福], scene: 三百里外落霞仙城千寶商樓九樓密閣，氣氛壓抑，紫金算盤聲急促, action: 慕容玥端坐書案後撥算盤：緋紅織金長裙、明豔冷靜；掌櫃老福滿頭大汗, dialogue: [{who: 旁白, t: 旁白, text: 啪嗒、啪嗒、啪嗒。}], prompt: ""}
-          - {id: 3-7-2, shot: 近景, chars: [老福], scene: 同上, action: 老福擦汗稟報, dialogue: [{who: 老福, t: 說, text: 少主，西陵魔煞宗的人又來敲山震虎了，說三日內見不到靈石，就要接管商樓航線。二爺和族老又在吵，說全怪您沒攔住王家。}], prompt: ""}
-          - {id: 3-7-3, shot: 特寫, chars: [慕容玥], scene: 同上, action: 她一掌按住算盤，冷笑, dialogue: [{who: 慕容玥, t: 說, text: 怪我不攔？當初是二叔慕容博收了王海三萬靈石回扣，背著我偷蓋擔保印信。如今窟窿炸了，倒想把鍋扣我頭上？}], prompt: ""}
-          - {id: 3-7-4, shot: 近景, chars: [老福], scene: 同上, action: 老福嘆氣, dialogue: [{who: 老福, t: 說, text: 可全城都在傳，王家請出了金丹後期巔峰的老祖，沈玄清又生死未卜。您說，王家會贏嗎？}], prompt: ""}
+          - {id: 3-7-1, shot: 全景, chars: [慕容玥, 老福], scene: 三百里外落霞仙城千寶商樓九樓密閣，氣氛壓抑，紫金算盤聲急促, action: 慕容玥端坐書案後撥算盤：緋紅織金長裙、明豔冷靜；掌櫃老福滿頭大汗, dialogue: [{who: 旁白, t: 旁白, text: 啪嗒、啪嗒、啪嗒。}], prompt: "Wide shot of the ninth-floor secret room of the Thousand Treasures Chamber in Luoxia Immortal City, oppressive atmosphere, rapid purple-gold abacus beads; Murong Yue sits at her desk flicking the abacus, brilliant and cool in a crimson gold-embroidered gown, while shop steward Old Fu stands drenched in sweat."}
+          - {id: 3-7-2, shot: 近景, chars: [老福], scene: 同上, action: 老福擦汗稟報, dialogue: [{who: 老福, t: 說, text: 少主，西陵魔煞宗的人又來敲山震虎了，說三日內見不到靈石，就要接管商樓航線。二爺和族老又在吵，說全怪您沒攔住王家。}], prompt: "Old Fu wipes sweat from his brow while reporting nervously, hunched and anxious."}
+          - {id: 3-7-3, shot: 特寫, chars: [慕容玥], scene: 同上, action: 她一掌按住算盤，冷笑, dialogue: [{who: 慕容玥, t: 說, text: 怪我不攔？當初是二叔慕容博收了王海三萬靈石回扣，背著我偷蓋擔保印信。如今窟窿炸了，倒想把鍋扣我頭上？}], prompt: "Extreme close-up of Murong Yue slapping a palm flat on the abacus, giving a cold smile."}
+          - {id: 3-7-4, shot: 近景, chars: [老福], scene: 同上, action: 老福嘆氣, dialogue: [{who: 老福, t: 說, text: 可全城都在傳，王家請出了金丹後期巔峰的老祖，沈玄清又生死未卜。您說，王家會贏嗎？}], prompt: "Old Fu sighs heavily, shoulders drooping, a wrung cloth in his hand."}
       - page: 8
         panels:
-          - {id: 3-8-1, shot: 中景, chars: [慕容玥], scene: 九樓窗邊，遠望青雲山方向，手摩挲腰間暗淡黑色殘月古玉, action: 她推窗眺望, dialogue: [{who: 慕容玥, t: 說, text: 第一，王元晦壽元將盡，借債八百萬，是亡命之徒。第二，昨日王騰帶好手去青雲觀全折了。這說明青雲觀裡，藏著一尊連我都看不透的過江猛龍。}], prompt: ""}
-          - {id: 3-8-2, shot: 近景, chars: [慕容玥, 老福], scene: 同上, action: 她側過頭，紅唇微揚, dialogue: [{who: 慕容玥, t: 說, text: 我派靈鶴送信，不是求救，是投名狀。王家若贏，慕容博和黑煞老祖照樣生吞商樓。青雲觀若贏，那八百萬黑帳立刻砸死慕容家。}], prompt: ""}
-          - {id: 3-8-3, shot: 特寫, chars: [慕容玥], scene: 同上, action: 她語氣颯爽，眼裡閃著算計的光, dialogue: [{who: 慕容玥, t: 說, text: 傳令下去，流動靈石暗中轉入暗樁，備好三套傳送陣盤。本金注定要虧光，那就連本帶利換個新東家。我倒要看看，青雲觀那位太上尊主，接不接得住這筆天價投資。}], prompt: ""}
+          - {id: 3-8-1, shot: 中景, chars: [慕容玥], scene: 九樓窗邊，遠望青雲山方向，手摩挲腰間暗淡黑色殘月古玉, action: 她推窗眺望, dialogue: [{who: 慕容玥, t: 說, text: 第一，王元晦壽元將盡，借債八百萬，是亡命之徒。第二，昨日王騰帶好手去青雲觀全折了。這說明青雲觀裡，藏著一尊連我都看不透的過江猛龍。}], prompt: "Medium shot: Murong Yue pushes open the ninth-floor window and gazes toward Azure Cloud mountain far away, rubbing a dim black half-moon ancient jade at her waist."}
+          - {id: 3-8-2, shot: 近景, chars: [慕容玥, 老福], scene: 同上, action: 她側過頭，紅唇微揚, dialogue: [{who: 慕容玥, t: 說, text: 我派靈鶴送信，不是求救，是投名狀。王家若贏，慕容博和黑煞老祖照樣生吞商樓。青雲觀若贏，那八百萬黑帳立刻砸死慕容家。}], prompt: "Murong Yue turns her head, red lips lifting slightly toward Old Fu, window light behind her."}
+          - {id: 3-8-3, shot: 特寫, chars: [慕容玥], scene: 同上, action: 她語氣颯爽，眼裡閃著算計的光, dialogue: [{who: 慕容玥, t: 說, text: 傳令下去，流動靈石暗中轉入暗樁，備好三套傳送陣盤。本金注定要虧光，那就連本帶利換個新東家。我倒要看看，青雲觀那位太上尊主，接不接得住這筆天價投資。}], prompt: "Extreme close-up of Murong Yue, decisive and dashing, her eyes glinting with calculation."}
 
   - sec: 4
     title: 請君入甕，殺局已定
     pages:
       - page: 9
         panels:
-          - {id: 4-9-1, shot: 全景, chars: [王元晦, 王海], scene: 山門外，十二桿白骨幡嗡嗡震顫，漫天黑煞翻滾，護山光幕向內凹陷數丈, action: 王元晦罵得口乾舌燥，一口精血噴在奪魂鼎上；王海揮左手吼叫, dialogue: [{who: 王海, t: 說, text: 老祖宗，這大陣快撐不住了，再加把勁啊！}, {who: 王元晦, t: 說, text: 十二天絕，給我破！}], prompt: ""}
-          - {id: 4-9-2, shot: 中景, chars: [沈玄清, 顧淵], scene: 紫竹長廊, action: 沈玄清換下雪白霓裳，一身束腰劍裝、三千青絲高束、腰懸青雲仙劍，手按劍柄回頭問顧淵, dialogue: [{who: 沈玄清, t: 說, text: 顧郎，那老狗把陣法催到八成了。再不出去，山下的花花草草都要被陰煞氣薰死了。何時動手？}], prompt: ""}
-          - {id: 4-9-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他慢條斯理嗑完最後一顆瓜子，拍掉碎殼，伸大懶腰, dialogue: [{who: 顧淵, t: 說, text: 急什麼？人家老祖宗大老遠借了八百萬靈石的高利貸，來給咱們表演雜技。不讓他把門票錢演回本，豈不是太不給面子？}], prompt: ""}
-          - {id: 4-9-4, shot: 特寫, chars: [顧淵], scene: 簷下，眯眼望向吸取靈氣的白骨幡, action: 他嘴角勾起極為核善的笑, dialogue: [{who: 顧淵, t: 說, text: 後山那口破鼎裡的混沌殺機剛埋好，正愁沒人幫忙開光。他陣法催得越狠，衝進後山吸得就越猛，反噬起來煙火才夠燦爛。}], prompt: ""}
+          - {id: 4-9-1, shot: 全景, chars: [王元晦, 王海], scene: 山門外，十二桿白骨幡嗡嗡震顫，漫天黑煞翻滾，護山光幕向內凹陷數丈, action: 王元晦罵得口乾舌燥，一口精血噴在奪魂鼎上；王海揮左手吼叫, dialogue: [{who: 王海, t: 說, text: 老祖宗，這大陣快撐不住了，再加把勁啊！}, {who: 王元晦, t: 說, text: 十二天絕，給我破！}], prompt: "Wide shot outside the gate: twelve white-bone banners humming and trembling, black sha churning across the sky, the mountain-guarding light screen caved inward by several zhang; Wang Yuanhui hoarse from cursing spits a mouthful of essence blood on the soul-snatching cauldron while Wang Hai bellows, waving his good left hand."}
+          - {id: 4-9-2, shot: 中景, chars: [沈玄清, 顧淵], scene: 紫竹長廊, action: 沈玄清換下雪白霓裳，一身束腰劍裝、三千青絲高束、腰懸青雲仙劍，手按劍柄回頭問顧淵, dialogue: [{who: 沈玄清, t: 說, text: 顧郎，那老狗把陣法催到八成了。再不出去，山下的花花草草都要被陰煞氣薰死了。何時動手？}], prompt: "Purple-bamboo corridor: Shen Xuanqing, changed from her white gown into a waist-cinched sword outfit, hair tied high in a long ponytail, Azure Cloud sword at her hip, hand on the hilt as she looks back to ask Gu Yuan."}
+          - {id: 4-9-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他慢條斯理嗑完最後一顆瓜子，拍掉碎殼，伸大懶腰, dialogue: [{who: 顧淵, t: 說, text: 急什麼？人家老祖宗大老遠借了八百萬靈石的高利貸，來給咱們表演雜技。不讓他把門票錢演回本，豈不是太不給面子？}], prompt: "Gu Yuan leisurely cracks his last seed, brushes off the shells and stretches lazily."}
+          - {id: 4-9-4, shot: 特寫, chars: [顧淵], scene: 簷下，眯眼望向吸取靈氣的白骨幡, action: 他嘴角勾起極為核善的笑, dialogue: [{who: 顧淵, t: 說, text: 後山那口破鼎裡的混沌殺機剛埋好，正愁沒人幫忙開光。他陣法催得越狠，衝進後山吸得就越猛，反噬起來煙火才夠燦爛。}], prompt: "Extreme close-up under the eaves: Gu Yuan narrows his eyes at the white-bone banners drawing in spirit energy, a very kindly, ominous smile curving his mouth."}
       - page: 10
         panels:
-          - {id: 4-10-1, shot: 近景, chars: [柳清虛, 顧淵], scene: 長廊, action: 柳清虛眼睛一亮, dialogue: [{who: 柳清虛, t: 說, text: 尊主的意思是，放他進來？}, {who: 顧淵, t: 說, text: 沒錯，關門打狗多沒意思，咱們這叫請君入甕，就地火化。}], prompt: ""}
-          - {id: 4-10-2, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵挑眉轉向沈玄清；沈玄清白他一眼、眼裡卻縱容, dialogue: [{who: 顧淵, t: 說, text: 仙尊，麻煩您老委屈一下，把元嬰後期巔峰的氣息全收起來。萬一嚇得他調頭就跑，咱們上哪找這麼肥的快遞？}, {who: 沈玄清, t: 說, text: 你這壞心眼的毛病，跟誰學的？罷了，便依你。不過那老狗的人頭得留給本尊親自來摘。}], prompt: ""}
-          - {id: 4-10-3, shot: 中景, chars: [顧淵, 柳清虛, 陸遠], scene: 同上, action: 顧淵嚴肅臉（裝的），柳清虛認真點頭，陸遠一秒切成痛心疾首, dialogue: [{who: 顧淵, t: 說, text: 清虛，陸遠，接下來看你們的演技了。表情要驚慌，動作要浮誇，台詞要慘烈。務必讓王老祖覺得咱們下一秒就要集體上吊。}, {who: 陸遠, t: 說, text: 尊主放心。弟子以前在山下茶館聽書，最擅長演這種家破人亡的苦情戲了！}], prompt: ""}
-          - {id: 4-10-4, shot: 近景, chars: [靈素, 顧淵], scene: 識海，淡藍細框, action: 靈素放棄治療；顧淵理直氣壯回嘴，揮開摺扇, dialogue: [{who: 靈素, t: 說, text: 我以前一直以為萬界樓歷代樓主都是高冷逼王。現在才發現，我綁定了一個帶著全宗門演戲的詐騙集團頭子。}, {who: 顧淵, t: 說, text: 這叫戰術欺騙，孫子兵法你懂不懂？Action，開演。}], prompt: ""}
+          - {id: 4-10-1, shot: 近景, chars: [柳清虛, 顧淵], scene: 長廊, action: 柳清虛眼睛一亮, dialogue: [{who: 柳清虛, t: 說, text: 尊主的意思是，放他進來？}, {who: 顧淵, t: 說, text: 沒錯，關門打狗多沒意思，咱們這叫請君入甕，就地火化。}], prompt: "Liu Qingxu's eyes light up in the corridor, bright with eagerness."}
+          - {id: 4-10-2, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵挑眉轉向沈玄清；沈玄清白他一眼、眼裡卻縱容, dialogue: [{who: 顧淵, t: 說, text: 仙尊，麻煩您老委屈一下，把元嬰後期巔峰的氣息全收起來。萬一嚇得他調頭就跑，咱們上哪找這麼肥的快遞？}, {who: 沈玄清, t: 說, text: 你這壞心眼的毛病，跟誰學的？罷了，便依你。不過那老狗的人頭得留給本尊親自來摘。}], prompt: "Gu Yuan raises a brow turning toward Shen Xuanqing; she rolls her eyes at him though her gaze is indulgent."}
+          - {id: 4-10-3, shot: 中景, chars: [顧淵, 柳清虛, 陸遠], scene: 同上, action: 顧淵嚴肅臉（裝的），柳清虛認真點頭，陸遠一秒切成痛心疾首, dialogue: [{who: 顧淵, t: 說, text: 清虛，陸遠，接下來看你們的演技了。表情要驚慌，動作要浮誇，台詞要慘烈。務必讓王老祖覺得咱們下一秒就要集體上吊。}, {who: 陸遠, t: 說, text: 尊主放心。弟子以前在山下茶館聽書，最擅長演這種家破人亡的苦情戲了！}], prompt: "Medium shot: Gu Yuan wearing a fake solemn face, Liu Qingxu nodding earnestly, Lu Yuan instantly switching to a heartbroken, anguished expression."}
+          - {id: 4-10-4, shot: 近景, chars: [靈素, 顧淵], scene: 識海，淡藍細框, action: 靈素放棄治療；顧淵理直氣壯回嘴，揮開摺扇, dialogue: [{who: 靈素, t: 說, text: 我以前一直以為萬界樓歷代樓主都是高冷逼王。現在才發現，我綁定了一個帶著全宗門演戲的詐騙集團頭子。}, {who: 顧淵, t: 說, text: 這叫戰術欺騙，孫子兵法你懂不懂？Action，開演。}], prompt: "Inside the sea of consciousness Ling Su gives up on him with a deadpan look; Gu Yuan snaps his folding fan open with righteous confidence."}
 
   - sec: 5
     title: 大陣開口，直撲黃泉
     pages:
       - page: 11
         panels:
-          - {id: 5-11-1, shot: 全景, chars: [柳清虛], scene: 青雲山門上方，護山光幕像被從內部抽了一刀劇烈閃爍，哢嚓裂出十丈缺口, action: 缺口處柳清虛一身白衣恰好御劍懸停, dialogue: [{who: 旁白, t: 旁白, text: 轟隆隆——}], prompt: ""}
-          - {id: 5-11-2, shot: 特寫, chars: [柳清虛], scene: 缺口處, action: 她捂胸口，噴出一口含著的紅棗靈漿（看起來像鮮血），搖搖欲墜跌落, dialogue: [], prompt: ""}
-          - {id: 5-11-3, shot: 近景, chars: [陸遠, 柳清虛], scene: 同上, action: 陸遠一個箭步接住她，嗓門大得十里外野豬都聽得見, dialogue: [{who: 陸遠, t: 說, text: 師姐！師姐你沒事吧？完了，護山大陣撐不住了！全觀弟子聽令，死守主殿，千萬不能讓王家賊人衝進後山禁地，搶走鎮靈九華鼎啊！}], prompt: ""}
-          - {id: 5-11-4, shot: 特寫, chars: [柳清虛, 陸遠], scene: 同上, action: 陸遠背對山門偷偷朝她擠眼；柳清虛倒在他懷裡，用口型小聲問廊下的顧淵, dialogue: [{who: 柳清虛, t: 說, text: 尊主，弟子這樣演，夠逼真嗎？}], prompt: ""}
+          - {id: 5-11-1, shot: 全景, chars: [柳清虛], scene: 青雲山門上方，護山光幕像被從內部抽了一刀劇烈閃爍，哢嚓裂出十丈缺口, action: 缺口處柳清虛一身白衣恰好御劍懸停, dialogue: [{who: 旁白, t: 旁白, text: 轟隆隆——}], prompt: "Wide shot above the mountain gate: the guardian light screen flickers wildly as if slashed from inside, cracking open a ten-zhang gap; Liu Qingxu in all-white robes hovers on her sword exactly in the breach."}
+          - {id: 5-11-2, shot: 特寫, chars: [柳清虛], scene: 缺口處, action: 她捂胸口，噴出一口含著的紅棗靈漿（看起來像鮮血），搖搖欲墜跌落, dialogue: [], prompt: "Extreme close-up of Liu Qingxu clutching her chest, spraying a mouthful of red-date spirit syrup that looks like blood, swaying as she falls."}
+          - {id: 5-11-3, shot: 近景, chars: [陸遠, 柳清虛], scene: 同上, action: 陸遠一個箭步接住她，嗓門大得十里外野豬都聽得見, dialogue: [{who: 陸遠, t: 說, text: 師姐！師姐你沒事吧？完了，護山大陣撐不住了！全觀弟子聽令，死守主殿，千萬不能讓王家賊人衝進後山禁地，搶走鎮靈九華鼎啊！}], prompt: "Lu Yuan dashes forward and catches Liu Qingxu in his arms, shouting so loudly it seems to rattle the forest, his expression exaggeratedly anguished."}
+          - {id: 5-11-4, shot: 特寫, chars: [柳清虛, 陸遠], scene: 同上, action: 陸遠背對山門偷偷朝她擠眼；柳清虛倒在他懷裡，用口型小聲問廊下的顧淵, dialogue: [{who: 柳清虛, t: 說, text: 尊主，弟子這樣演，夠逼真嗎？}], prompt: "Extreme close-up: Lu Yuan with his back to the gate secretly winks at her while Liu Qingxu lies in his arms silently mouthing a question toward the corridor."}
       - page: 12
         panels:
-          - {id: 5-12-1, shot: 近景, chars: [顧淵], scene: 長廊, action: 顧淵差點憋不住笑，拿摺扇擋半張臉，朝她豎起大拇指, dialogue: [], prompt: ""}
-          - {id: 5-12-2, shot: 全景, chars: [王元晦, 王海], scene: 山門外, action: 兩人高興得快要原地起飛, dialogue: [{who: 王元晦, t: 說, text: 哈哈哈哈，破了！大陣真的破了！沈玄清不在，憑幾個小輩怎麼擋得住老夫的十二天絕陣。連青雲觀那小丫頭都吐血重傷了！}, {who: 王海, t: 說, text: 老祖宗神威蓋世！您聽見那小子喊什麼了嗎？鎮靈九華鼎就在後山，晚了靈氣就散了！}], prompt: ""}
-          - {id: 5-12-3, shot: 近景, chars: [王元晦], scene: 同上, action: 他雙目赤紅，被化神古鼎與延壽機緣衝昏了頭，沒去想大陣為何破得這麼乾脆, dialogue: [{who: 王元晦, t: 說, text: 全軍聽令！隨老夫殺進青雲後山，奪古鼎，滅青雲。今日過後，東華靈嶽以我王氏為尊！}], prompt: ""}
-          - {id: 5-12-4, shot: 全景, chars: [王元晦, 王海], scene: 山門缺口, action: 王元晦化作血紅流光一馬當先，三名金丹客卿、八名築基長老、三百多名死士像野狗群魚貫衝入、繞過主殿直奔後山, dialogue: [{who: 旁白, t: 旁白, text: 殺！滅青雲，奪神鼎！}], prompt: ""}
+          - {id: 5-12-1, shot: 近景, chars: [顧淵], scene: 長廊, action: 顧淵差點憋不住笑，拿摺扇擋半張臉，朝她豎起大拇指, dialogue: [], prompt: "Gu Yuan nearly bursts out laughing, hiding half his face behind the folding fan and giving a thumbs-up toward her, in the corridor."}
+          - {id: 5-12-2, shot: 全景, chars: [王元晦, 王海], scene: 山門外, action: 兩人高興得快要原地起飛, dialogue: [{who: 王元晦, t: 說, text: 哈哈哈哈，破了！大陣真的破了！沈玄清不在，憑幾個小輩怎麼擋得住老夫的十二天絕陣。連青雲觀那小丫頭都吐血重傷了！}, {who: 王海, t: 說, text: 老祖宗神威蓋世！您聽見那小子喊什麼了嗎？鎮靈九華鼎就在後山，晚了靈氣就散了！}], prompt: "Wide shot outside the gate: Wang Yuanhui and Wang Hai so delighted they nearly lift off the ground, mouths wide with greed."}
+          - {id: 5-12-3, shot: 近景, chars: [王元晦], scene: 同上, action: 他雙目赤紅，被化神古鼎與延壽機緣衝昏了頭，沒去想大陣為何破得這麼乾脆, dialogue: [{who: 王元晦, t: 說, text: 全軍聽令！隨老夫殺進青雲後山，奪古鼎，滅青雲。今日過後，東華靈嶽以我王氏為尊！}], prompt: "Wang Yuanhui with bloodshot eyes, dazzled by the thought of the Spirit Transformation cauldron and extended life, not wondering why the formation fell so easily."}
+          - {id: 5-12-4, shot: 全景, chars: [王元晦, 王海], scene: 山門缺口, action: 王元晦化作血紅流光一馬當先，三名金丹客卿、八名築基長老、三百多名死士像野狗群魚貫衝入、繞過主殿直奔後山, dialogue: [{who: 旁白, t: 旁白, text: 殺！滅青雲，奪神鼎！}], prompt: "Wide shot at the gap in the gate: Wang Yuanhui in a blood-red streak of light charges first, followed by Wang Hai, three Golden Core retainers, eight Foundation elders and over three hundred death warriors streaming like a pack of wild dogs, skirting the main hall toward the back mountain."}
       - page: 13
         panels:
-          - {id: 5-13-1, shot: 近景, chars: [顧淵], scene: 長廊, action: 顧淵收起摺扇，笑眯眯貼心揮手, dialogue: [{who: 顧淵, t: 說, text: 一路順風啊諸位，後山台階滑，跑慢點別摔著。反正早晚都得下去。}], prompt: ""}
-          - {id: 5-13-2, shot: 近景仰視, chars: [沈玄清], scene: 長廊, action: 沈玄清起身，壓抑的元嬰後期大圓滿靈壓如冰龍甦醒，頭頂雲層凍出一片冰晶, dialogue: [], prompt: ""}
-          - {id: 5-13-3, shot: 中景, chars: [沈玄清, 柳清虛, 陸遠], scene: 同上, action: 柳清虛已站直，拿帕子擦嘴角紅棗汁；兩人眼神亮得像狼, dialogue: [{who: 沈玄清, t: 說, text: 清虛，擦擦嘴角的紅棗汁，別弄髒了道袍。帶上弟子去外圍布陣。等本尊一掌拍死那老狗，你們負責打掃戰場、收繳戰利品，一個儲物戒都不許漏。}, {who: 柳清虛, t: 說, text: 是，師尊。}], prompt: ""}
-          - {id: 5-13-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵笑著牽了牽她的袖角；沈玄清反手握住他的手掌, dialogue: [{who: 顧淵, t: 說, text: 走吧，仙尊，咱們也該去後山看一場天劫煙火秀了。}, {who: 沈玄清, t: 說, text: 走，看煙火去。}], prompt: ""}
+          - {id: 5-13-1, shot: 近景, chars: [顧淵], scene: 長廊, action: 顧淵收起摺扇，笑眯眯貼心揮手, dialogue: [{who: 顧淵, t: 說, text: 一路順風啊諸位，後山台階滑，跑慢點別摔著。反正早晚都得下去。}], prompt: "Gu Yuan folds his fan, smiling warmly and waving goodbye with considerate cheer, in the corridor."}
+          - {id: 5-13-2, shot: 近景仰視, chars: [沈玄清], scene: 長廊, action: 沈玄清起身，壓抑的元嬰後期大圓滿靈壓如冰龍甦醒，頭頂雲層凍出一片冰晶, dialogue: [], prompt: "Low-angle close shot: Shen Xuanqing rises, her suppressed late-stage Nascent Soul pressure waking like an ice dragon, frost crystals blooming across the clouds above her."}
+          - {id: 5-13-3, shot: 中景, chars: [沈玄清, 柳清虛, 陸遠], scene: 同上, action: 柳清虛已站直，拿帕子擦嘴角紅棗汁；兩人眼神亮得像狼, dialogue: [{who: 沈玄清, t: 說, text: 清虛，擦擦嘴角的紅棗汁，別弄髒了道袍。帶上弟子去外圍布陣。等本尊一掌拍死那老狗，你們負責打掃戰場、收繳戰利品，一個儲物戒都不許漏。}, {who: 柳清虛, t: 說, text: 是，師尊。}], prompt: "Medium shot: Liu Qingxu already standing straight wiping red-date juice from the corner of her mouth with a handkerchief, she and Lu Yuan with eyes bright as wolves."}
+          - {id: 5-13-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵笑著牽了牽她的袖角；沈玄清反手握住他的手掌, dialogue: [{who: 顧淵, t: 說, text: 走吧，仙尊，咱們也該去後山看一場天劫煙火秀了。}, {who: 沈玄清, t: 說, text: 走，看煙火去。}], prompt: "Gu Yuan smiling tugs lightly at Shen Xuanqing's sleeve hem; she turns her hand and clasps his palm, soft light between them."}

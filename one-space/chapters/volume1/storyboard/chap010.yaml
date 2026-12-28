@@ -11,80 +11,80 @@ sections:
     pages:
       - page: 1
         panels:
-          - {id: 1-1-1, shot: 全景, chars: [], scene: 清晨薄霧罩著青雲九峰，死氣沉沉的後山, action: 密閣玄鐵石門緩緩向兩側滑開, dialogue: [{who: 旁白, t: 旁白, text: 轟隆隆——}], prompt: ""}
-          - {id: 1-1-2, shot: 全景仰視, chars: [], scene: 石門處一道純淨浩瀚的仙威沖天，七彩霞光直貫雲霄, action: 烏雲被衝得乾乾淨淨, dialogue: [], prompt: ""}
-          - {id: 1-1-3, shot: 全景, chars: [], scene: 大殿前乾涸的青雲泉，白玉泉水轟地噴湧，老松抽出新芽, action: 靈脈貫通，泉水沖天, dialogue: [{who: 旁白, t: 旁白, text: 咕嚕咕嚕……嘩啦啦。}], prompt: ""}
-          - {id: 1-1-4, shot: 近景, chars: [柳清虛], scene: 石門外，仙光罩身, action: 她守了一整夜，微張嘴驚喜，發現根基被洗得圓潤, dialogue: [{who: 柳清虛, t: 說, text: 這靈氣……}], prompt: ""}
+          - {id: 1-1-1, shot: 全景, chars: [], scene: 清晨薄霧罩著青雲九峰，死氣沉沉的後山, action: 密閣玄鐵石門緩緩向兩側滑開, dialogue: [{who: 旁白, t: 旁白, text: 轟隆隆——}], prompt: "Early-morning thin mist wrapped around nine Azure Cloud peaks, a lifeless back mountain; a heavy black-iron stone door slowly slides apart to both sides."}
+          - {id: 1-1-2, shot: 全景仰視, chars: [], scene: 石門處一道純淨浩瀚的仙威沖天，七彩霞光直貫雲霄, action: 烏雲被衝得乾乾淨淨, dialogue: [], prompt: "Low-angle wide view: a pure, vast immortal aura surges skyward from the stone door, seven-colored rosy clouds piercing the heavens, dark clouds swept completely clean."}
+          - {id: 1-1-3, shot: 全景, chars: [], scene: 大殿前乾涸的青雲泉，白玉泉水轟地噴湧，老松抽出新芽, action: 靈脈貫通，泉水沖天, dialogue: [{who: 旁白, t: 旁白, text: 咕嚕咕嚕……嘩啦啦。}], prompt: "The dried-up Azure Cloud spring before the main hall bursts into a column of white jade water, old pines sprouting fresh buds, spiritual vein reawakened, golden dawn."}
+          - {id: 1-1-4, shot: 近景, chars: [柳清虛], scene: 石門外，仙光罩身, action: 她守了一整夜，微張嘴驚喜，發現根基被洗得圓潤, dialogue: [{who: 柳清虛, t: 說, text: 這靈氣……}], prompt: "Liu Qingxu stands outside the stone door bathed in immortal light after a night of vigil, lips parted in delighted surprise, realizing her foundation has been cleansed smooth and round."}
       - page: 2
         panels:
-          - {id: 1-2-1, shot: 中景, chars: [沈玄清, 顧淵], scene: 石門口，霞光漸斂, action: 兩人並肩走出：沈玄清月白金絲法袍、碧玉簪斜插，雍容威嚴；顧淵月白長袍負手, dialogue: [{who: 顧淵, t: 心聲, text: 這對外營業的排場是不是高調了點？靈泉噴水加七彩霞光，不知道的還以為青雲觀今天開張大吉。}], prompt: ""}
-          - {id: 1-2-2, shot: 近景, chars: [顧淵, 靈素], scene: 顧淵識海，淡藍細框, action: 顧淵下巴微抬；靈素補刀, dialogue: [{who: 靈素, t: 說, text: 下巴收一收，別一副這些特效都是我放的的表情。}], prompt: ""}
-          - {id: 1-2-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他默默把抬高兩分的下巴收回, dialogue: [], prompt: ""}
-          - {id: 1-2-4, shot: 近景, chars: [柳清虛, 沈玄清], scene: 石門前, action: 柳清虛箭步上前，眼眶泛紅卻笑如白蓮；沈玄清輕拍她手背, dialogue: [{who: 柳清虛, t: 說, text: 師尊！您徹底康復了？弟子覺得師尊的氣息比當年全盛時還要深不可測。}, {who: 沈玄清, t: 說, text: 託顧道友的福，因禍得福罷了。這一夜守在門外，辛苦妳了，清虛。}], prompt: ""}
+          - {id: 1-2-1, shot: 中景, chars: [沈玄清, 顧淵], scene: 石門口，霞光漸斂, action: 兩人並肩走出：沈玄清月白金絲法袍、碧玉簪斜插，雍容威嚴；顧淵月白長袍負手, dialogue: [{who: 顧淵, t: 心聲, text: 這對外營業的排場是不是高調了點？靈泉噴水加七彩霞光，不知道的還以為青雲觀今天開張大吉。}], prompt: "Shen Xuanqing and Gu Yuan walk out side by side as rosy glow fades: she in a moon-white gold-threaded robe, jade hairpin slanted, regal and imposing; he in a moon-white robe, hands behind his back."}
+          - {id: 1-2-2, shot: 近景, chars: [顧淵, 靈素], scene: 顧淵識海，淡藍細框, action: 顧淵下巴微抬；靈素補刀, dialogue: [{who: 靈素, t: 說, text: 下巴收一收，別一副這些特效都是我放的的表情。}], prompt: "Inside Gu Yuan's sea of consciousness, he lifts his chin slightly in pride while Ling Su speaks coolly beside him, pale-blue thin-bordered glow."}
+          - {id: 1-2-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他默默把抬高兩分的下巴收回, dialogue: [], prompt: "Gu Yuan quietly lowers his chin back down two notches, a bashful flicker on his face."}
+          - {id: 1-2-4, shot: 近景, chars: [柳清虛, 沈玄清], scene: 石門前, action: 柳清虛箭步上前，眼眶泛紅卻笑如白蓮；沈玄清輕拍她手背, dialogue: [{who: 柳清虛, t: 說, text: 師尊！您徹底康復了？弟子覺得師尊的氣息比當年全盛時還要深不可測。}, {who: 沈玄清, t: 說, text: 託顧道友的福，因禍得福罷了。這一夜守在門外，辛苦妳了，清虛。}], prompt: "Liu Qingxu darts forward in front of the stone door, eyes reddened yet smiling like a white lotus; Shen Xuanqing gently pats the back of her hand."}
       - page: 3
         panels:
-          - {id: 1-3-1, shot: 近景, chars: [柳清虛, 顧淵], scene: 同上, action: 柳清虛第一個望向顧淵，臉頰微熱，乖巧福身, dialogue: [{who: 柳清虛, t: 說, text: 多謝尊主……救回師尊。}], prompt: ""}
-          - {id: 1-3-2, shot: 中景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵笑著擺手, dialogue: [{who: 顧淵, t: 說, text: 都說了別這麼客氣。妳是我親自看中的第七代觀主，幫妳保住師尊，也是應當的。}], prompt: ""}
+          - {id: 1-3-1, shot: 近景, chars: [柳清虛, 顧淵], scene: 同上, action: 柳清虛第一個望向顧淵，臉頰微熱，乖巧福身, dialogue: [{who: 柳清虛, t: 說, text: 多謝尊主……救回師尊。}], prompt: "Liu Qingxu looks to Gu Yuan first, cheeks warm, curtseying demurely."}
+          - {id: 1-3-2, shot: 中景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵笑著擺手, dialogue: [{who: 顧淵, t: 說, text: 都說了別這麼客氣。妳是我親自看中的第七代觀主，幫妳保住師尊，也是應當的。}], prompt: "Gu Yuan smiles and waves a hand dismissively, relaxed, with morning light behind him."}
 
   - sec: 2
     title: 全觀叩拜，仙尊之威
     pages:
       - page: 4
         panels:
-          - {id: 2-4-1, shot: 全景, chars: [陸遠, 林芷萱], scene: 前山廣場，二十多名弟子狂奔而來, action: 陸遠領頭跑得鞋子都快飛了，林芷萱和一群弟子跟在後, dialogue: [{who: 陸遠, t: 說, text: 師尊！師尊顯靈了！不對，師尊出關了！}], prompt: ""}
-          - {id: 2-4-2, shot: 中景, chars: [陸遠, 林芷萱], scene: 廣場，見到沈玄清與顧淵並肩, action: 陸遠雙腿一軟撲通跪下，二十多名弟子齊刷刷跪倒一片，不少人抹淚, dialogue: [{who: 陸遠, t: 說, text: 嗚哇！弟子還以為這輩子再也見不到您拿戒尺敲我腦袋了！}, {who: 旁白, t: 旁白, text: 師尊萬壽無疆！青雲觀大興！}], prompt: ""}
-          - {id: 2-4-3, shot: 特寫, chars: [林芷萱, 陸遠], scene: 同上, action: 林芷萱低頭行禮時偷偷踩了陸遠靴子一腳，陸遠「嘶」一聲, dialogue: [], prompt: ""}
-          - {id: 2-4-4, shot: 近景, chars: [陸遠, 顧淵], scene: 同上, action: 陸遠眼神發亮，腦補飛上九霄；顧淵嘴角直抽, dialogue: [{who: 陸遠, t: 說, text: 尊主施展上古神通，一夜治好絕症，還順手把靈泉都盤活了。這難道就是失傳已久的神念造化回春術？！}, {who: 顧淵, t: 心聲, text: 什麼神念造化回春術。他要是敢說實話，這群熱血小弟子的世界觀得當場崩塌。}], prompt: ""}
+          - {id: 2-4-1, shot: 全景, chars: [陸遠, 林芷萱], scene: 前山廣場，二十多名弟子狂奔而來, action: 陸遠領頭跑得鞋子都快飛了，林芷萱和一群弟子跟在後, dialogue: [{who: 陸遠, t: 說, text: 師尊！師尊顯靈了！不對，師尊出關了！}], prompt: "Wide shot of the front-mountain plaza: more than twenty disciples sprint in, Lu Yuan leading so fast his shoes nearly fly off, Lin Zhixuan and the crowd close behind, dust rising."}
+          - {id: 2-4-2, shot: 中景, chars: [陸遠, 林芷萱], scene: 廣場，見到沈玄清與顧淵並肩, action: 陸遠雙腿一軟撲通跪下，二十多名弟子齊刷刷跪倒一片，不少人抹淚, dialogue: [{who: 陸遠, t: 說, text: 嗚哇！弟子還以為這輩子再也見不到您拿戒尺敲我腦袋了！}, {who: 旁白, t: 旁白, text: 師尊萬壽無疆！青雲觀大興！}], prompt: "On the plaza, Lu Yuan's legs give way and he drops to his knees on seeing Shen Xuanqing and Gu Yuan side by side; twenty-odd disciples kneel in a sweep behind him, many wiping tears."}
+          - {id: 2-4-3, shot: 特寫, chars: [林芷萱, 陸遠], scene: 同上, action: 林芷萱低頭行禮時偷偷踩了陸遠靴子一腳，陸遠「嘶」一聲, dialogue: [], prompt: "Extreme close-up: Lin Zhixuan, head bowed in salute, secretly stamps on Lu Yuan's boot; Lu Yuan winces with a hiss."}
+          - {id: 2-4-4, shot: 近景, chars: [陸遠, 顧淵], scene: 同上, action: 陸遠眼神發亮，腦補飛上九霄；顧淵嘴角直抽, dialogue: [{who: 陸遠, t: 說, text: 尊主施展上古神通，一夜治好絕症，還順手把靈泉都盤活了。這難道就是失傳已久的神念造化回春術？！}, {who: 顧淵, t: 心聲, text: 什麼神念造化回春術。他要是敢說實話，這群熱血小弟子的世界觀得當場崩塌。}], prompt: "Lu Yuan's eyes shining as his imagination soars skyward; Gu Yuan next to him with the corner of his mouth twitching hard."}
       - page: 5
         panels:
-          - {id: 2-5-1, shot: 近景, chars: [林芷萱, 陸遠], scene: 同上, action: 林芷萱拉陸遠衣袖小聲吐槽；陸遠慌忙拿袖子亂擦臉, dialogue: [{who: 林芷萱, t: 說, text: 陸師兄，你再哭下去，鼻涕要滴進剛冒出來的靈泉了。師尊看著呢。}, {who: 陸遠, t: 說, text: 弟子失態！恭迎師尊出關！恭賀尊主神功大成！}], prompt: ""}
-          - {id: 2-5-2, shot: 全景仰視, chars: [沈玄清], scene: 廣場高階，跪滿一地的門人, action: 沈玄清袖袍一拂，柔和靈力如春風托起眾人, dialogue: [{who: 沈玄清, t: 說, text: 都起來吧。青雲觀歷經此劫，未曾傾覆，反倒破而後立。從今日起，我青雲一脈再無懼意，自當重振山門。}], prompt: ""}
-          - {id: 2-5-3, shot: 全景, chars: [], scene: 廣場，弟子們眼中重新燃起希望, action: 眾弟子齊聲高呼，聲震四野, dialogue: [{who: 旁白, t: 旁白, text: 謹遵師尊法旨！}], prompt: ""}
+          - {id: 2-5-1, shot: 近景, chars: [林芷萱, 陸遠], scene: 同上, action: 林芷萱拉陸遠衣袖小聲吐槽；陸遠慌忙拿袖子亂擦臉, dialogue: [{who: 林芷萱, t: 說, text: 陸師兄，你再哭下去，鼻涕要滴進剛冒出來的靈泉了。師尊看著呢。}, {who: 陸遠, t: 說, text: 弟子失態！恭迎師尊出關！恭賀尊主神功大成！}], prompt: "Lin Zhixuan tugs Lu Yuan's sleeve and whispers a complaint; Lu Yuan hastily scrubs his face with his sleeve."}
+          - {id: 2-5-2, shot: 全景仰視, chars: [沈玄清], scene: 廣場高階，跪滿一地的門人, action: 沈玄清袖袍一拂，柔和靈力如春風托起眾人, dialogue: [{who: 沈玄清, t: 說, text: 都起來吧。青雲觀歷經此劫，未曾傾覆，反倒破而後立。從今日起，我青雲一脈再無懼意，自當重振山門。}], prompt: "Low-angle wide view of the high steps of the plaza: Shen Xuanqing sweeps her sleeve, gentle spiritual power like spring wind lifting the kneeling crowd."}
+          - {id: 2-5-3, shot: 全景, chars: [], scene: 廣場，弟子們眼中重新燃起希望, action: 眾弟子齊聲高呼，聲震四野, dialogue: [{who: 旁白, t: 旁白, text: 謹遵師尊法旨！}], prompt: "Plaza filled with disciples whose eyes have lit with renewed hope, fists and arms raised, shouting in unison with the sound rolling across the fields."}
 
   - sec: 3
     title: 師徒密會，恩威如初
     pages:
       - page: 6
         panels:
-          - {id: 3-6-1, shot: 中景, chars: [顧淵, 沈玄清, 柳清虛], scene: 長廊，偏殿門口, action: 顧淵笑著擺手，識趣迴避, dialogue: [{who: 顧淵, t: 說, text: 你們師徒好久沒好好說話了。我去前殿轉轉，順便把昨天繳來的陣旗理一理。}], prompt: ""}
-          - {id: 3-6-2, shot: 中景, chars: [沈玄清, 柳清虛], scene: 偏殿，紫檀木椅與矮凳，暖光, action: 沈玄清坐著；柳清虛乖巧坐矮凳，像沒長大的小徒弟, dialogue: [{who: 沈玄清, t: 說, text: 清虛，過來。}], prompt: ""}
-          - {id: 3-6-3, shot: 近景, chars: [沈玄清, 柳清虛], scene: 同上, action: 沈玄清拉著她手腕探入靈力，滿意微笑, dialogue: [{who: 沈玄清, t: 說, text: 不錯。半步金丹的根基已夯實，水火真元相濟，劍意也凝練成形。昨日那一劍斬王騰，乾淨俐落，沒丟為師的臉。}], prompt: ""}
-          - {id: 3-6-4, shot: 近景, chars: [柳清虛], scene: 同上, action: 她臉頰微紅低下頭, dialogue: [{who: 柳清虛, t: 說, text: 全靠尊主傳授的功法和劍意提點。若單憑清虛自己，這輩子恐怕都摸不到這層門檻。}], prompt: ""}
+          - {id: 3-6-1, shot: 中景, chars: [顧淵, 沈玄清, 柳清虛], scene: 長廊，偏殿門口, action: 顧淵笑著擺手，識趣迴避, dialogue: [{who: 顧淵, t: 說, text: 你們師徒好久沒好好說話了。我去前殿轉轉，順便把昨天繳來的陣旗理一理。}], prompt: "A long corridor at the side-hall door: Gu Yuan smiles and waves a hand, tactfully stepping aside; Shen Xuanqing and Liu Qingxu stand together."}
+          - {id: 3-6-2, shot: 中景, chars: [沈玄清, 柳清虛], scene: 偏殿，紫檀木椅與矮凳，暖光, action: 沈玄清坐著；柳清虛乖巧坐矮凳，像沒長大的小徒弟, dialogue: [{who: 沈玄清, t: 說, text: 清虛，過來。}], prompt: "Warm-lit side hall with a purple sandalwood chair and a low stool: Shen Xuanqing seated, Liu Qingxu sitting meekly on the stool like a little unfinished apprentice."}
+          - {id: 3-6-3, shot: 近景, chars: [沈玄清, 柳清虛], scene: 同上, action: 沈玄清拉著她手腕探入靈力，滿意微笑, dialogue: [{who: 沈玄清, t: 說, text: 不錯。半步金丹的根基已夯實，水火真元相濟，劍意也凝練成形。昨日那一劍斬王騰，乾淨俐落，沒丟為師的臉。}], prompt: "Shen Xuanqing holds Liu Qingxu's wrist and sends in spiritual power, nodding with a satisfied smile; warm lamp glow."}
+          - {id: 3-6-4, shot: 近景, chars: [柳清虛], scene: 同上, action: 她臉頰微紅低下頭, dialogue: [{who: 柳清虛, t: 說, text: 全靠尊主傳授的功法和劍意提點。若單憑清虛自己，這輩子恐怕都摸不到這層門檻。}], prompt: "Liu Qingxu's cheeks blush faintly as she lowers her head, warm hall light on her hair."}
       - page: 7
         panels:
-          - {id: 3-7-1, shot: 近景, chars: [沈玄清], scene: 同上, action: 她心軟，伸手撫過徒弟青絲，正色叮囑, dialogue: [{who: 沈玄清, t: 說, text: 妳天資極佳，如今得了大機緣，切記不可急功近利，隨便找個尋常法門就草草結丹。}], prompt: ""}
-          - {id: 3-7-2, shot: 特寫, chars: [柳清虛], scene: 同上, action: 她抬頭認真發問, dialogue: [{who: 柳清虛, t: 說, text: 不知師尊對弟子結丹一事，有何指點？}], prompt: ""}
-          - {id: 3-7-3, shot: 近景, chars: [沈玄清, 柳清虛], scene: 同上，背景浮現古籍意象：九色金丹光輪, action: 沈玄清一字一句；柳清虛倒吸一口涼氣, dialogue: [{who: 沈玄清, t: 說, text: 三品、二品金丹已經配不上妳了。妳的目標，當是萬中無一、能引動天地法則共鳴的九品天道金丹。}, {who: 柳清虛, t: 說, text: 九品天道金丹？！}], prompt: ""}
-          - {id: 3-7-4, shot: 特寫, chars: [柳清虛], scene: 同上, action: 她回想宗門古籍：數千年無人凝成, dialogue: [{who: 旁白, t: 旁白, text: 那是只有古仙界絕世天驕才能凝結的無上金丹，青玄界已數千年沒出現過。}], prompt: ""}
+          - {id: 3-7-1, shot: 近景, chars: [沈玄清], scene: 同上, action: 她心軟，伸手撫過徒弟青絲，正色叮囑, dialogue: [{who: 沈玄清, t: 說, text: 妳天資極佳，如今得了大機緣，切記不可急功近利，隨便找個尋常法門就草草結丹。}], prompt: "Shen Xuanqing softens and strokes her disciple's black hair, expression turning serious as she gives a firm instruction."}
+          - {id: 3-7-2, shot: 特寫, chars: [柳清虛], scene: 同上, action: 她抬頭認真發問, dialogue: [{who: 柳清虛, t: 說, text: 不知師尊對弟子結丹一事，有何指點？}], prompt: "Extreme close-up of Liu Qingxu lifting her head with earnest, questioning eyes."}
+          - {id: 3-7-3, shot: 近景, chars: [沈玄清, 柳清虛], scene: 同上，背景浮現古籍意象：九色金丹光輪, action: 沈玄清一字一句；柳清虛倒吸一口涼氣, dialogue: [{who: 沈玄清, t: 說, text: 三品、二品金丹已經配不上妳了。妳的目標，當是萬中無一、能引動天地法則共鳴的九品天道金丹。}, {who: 柳清虛, t: 說, text: 九品天道金丹？！}], prompt: "Behind them an imagery of an ancient book with a nine-colored golden core halo; Shen Xuanqing speaks deliberately while Liu Qingxu sucks in a startled breath."}
+          - {id: 3-7-4, shot: 特寫, chars: [柳清虛], scene: 同上, action: 她回想宗門古籍：數千年無人凝成, dialogue: [{who: 旁白, t: 旁白, text: 那是只有古仙界絕世天驕才能凝結的無上金丹，青玄界已數千年沒出現過。}], prompt: "Extreme close-up of Liu Qingxu recalling the sect's ancient records, eyes wide, with a faint ghost image of old scrolls behind her: no one in thousands of years."}
       - page: 8
         panels:
-          - {id: 3-8-1, shot: 近景, chars: [沈玄清], scene: 同上, action: 她微笑，眼底只有提攜與關懷，沒有爭寵之意, dialogue: [{who: 沈玄清, t: 說, text: 為師能從鬼門關搶回這條命，全賴顧道友。他絕非此界凡俗之輩，他日必將遨遊諸天萬界。}], prompt: ""}
-          - {id: 3-8-2, shot: 近景, chars: [柳清虛], scene: 同上, action: 小臉漸漸漲紅，雙手絞著衣角、耳根通紅, dialogue: [{who: 沈玄清, t: 說, text: 既然兩情相悅，又已定下道緣，往後妳就隨他好生修行。別因為他是高人便妄自菲薄，也別因為接了觀主之位就懈怠道心。}, {who: 柳清虛, t: 說, text: 清虛絕不會讓師尊失望，也不會給尊主丟臉的。}], prompt: ""}
-          - {id: 3-8-3, shot: 特寫, chars: [沈玄清], scene: 同上，小格內心框, action: 她看著乖徒弟眼底慈愛，暗暗記上一筆, dialogue: [{who: 沈玄清, t: 心聲, text: 顧淵那小子要是敢被外頭的花花世界迷了眼、委屈清虛半點，本尊就算打不過他，也得拿拂塵抽他幾下再說。}], prompt: ""}
+          - {id: 3-8-1, shot: 近景, chars: [沈玄清], scene: 同上, action: 她微笑，眼底只有提攜與關懷，沒有爭寵之意, dialogue: [{who: 沈玄清, t: 說, text: 為師能從鬼門關搶回這條命，全賴顧道友。他絕非此界凡俗之輩，他日必將遨遊諸天萬界。}], prompt: "Shen Xuanqing smiles warmly, only guidance and care in her eyes, no hint of rivalry."}
+          - {id: 3-8-2, shot: 近景, chars: [柳清虛], scene: 同上, action: 小臉漸漸漲紅，雙手絞著衣角、耳根通紅, dialogue: [{who: 沈玄清, t: 說, text: 既然兩情相悅，又已定下道緣，往後妳就隨他好生修行。別因為他是高人便妄自菲薄，也別因為接了觀主之位就懈怠道心。}, {who: 柳清虛, t: 說, text: 清虛絕不會讓師尊失望，也不會給尊主丟臉的。}], prompt: "Liu Qingxu's little face gradually flushes red, hands twisting the hem of her clothes, ears bright red."}
+          - {id: 3-8-3, shot: 特寫, chars: [沈玄清], scene: 同上，小格內心框, action: 她看著乖徒弟眼底慈愛，暗暗記上一筆, dialogue: [{who: 沈玄清, t: 心聲, text: 顧淵那小子要是敢被外頭的花花世界迷了眼、委屈清虛半點，本尊就算打不過他，也得拿拂塵抽他幾下再說。}], prompt: "Extreme close-up of Shen Xuanqing watching her dear disciple with a tender gleam, a small inner thought frame hinting she quietly keeps a note."}
 
   - sec: 4
     title: 太上客卿，號令青雲
     pages:
       - page: 9
         panels:
-          - {id: 4-9-1, shot: 全景, chars: [沈玄清, 柳清虛, 顧淵], scene: 青雲大殿前白玉廣場，三十餘名弟子整齊列隊，新靈泉水氣氤氳, action: 沈玄清端立高台正中；柳清虛捧青雲祖印立左；顧淵被拉到右側並肩, dialogue: [], prompt: ""}
-          - {id: 4-9-2, shot: 近景, chars: [沈玄清], scene: 高台, action: 靈力加持的聲音傳遍九峰, dialogue: [{who: 沈玄清, t: 說, text: 昨日青雲遭逢大劫，幸得顧淵道友出手相助，斬殺強敵，保全我青雲百年傳承，更以無上妙法助本尊破除頑疾、重登巔峰。}], prompt: ""}
-          - {id: 4-9-3, shot: 特寫, chars: [], scene: 半空懸著一枚溫玉紫金令牌，刻「太上青雲」四個古篆, action: 令牌緩緩懸浮、發光, dialogue: [{who: 沈玄清, t: 說, text: 今日，本尊以青雲前代觀主之名，正式冊封顧淵道友為我青雲觀太上客卿尊主。}], prompt: ""}
-          - {id: 4-9-4, shot: 中景, chars: [沈玄清, 顧淵], scene: 高台, action: 她停了一息，宣布權柄, dialogue: [{who: 沈玄清, t: 說, text: 地位超然，與觀主平起平坐。全觀上下的靈脈資源、庫藏法寶與門規權柄，皆聽太上尊主調遣，見令牌如見本尊。}], prompt: ""}
+          - {id: 4-9-1, shot: 全景, chars: [沈玄清, 柳清虛, 顧淵], scene: 青雲大殿前白玉廣場，三十餘名弟子整齊列隊，新靈泉水氣氤氳, action: 沈玄清端立高台正中；柳清虛捧青雲祖印立左；顧淵被拉到右側並肩, dialogue: [], prompt: "White jade plaza before the Azure Cloud main hall with thirty-odd disciples in neat ranks, mist from the new spirit spring floating; Shen Xuanqing stands center on the high platform, Liu Qingxu on the left holding the ancestral seal, Gu Yuan drawn to the right beside them."}
+          - {id: 4-9-2, shot: 近景, chars: [沈玄清], scene: 高台, action: 靈力加持的聲音傳遍九峰, dialogue: [{who: 沈玄清, t: 說, text: 昨日青雲遭逢大劫，幸得顧淵道友出手相助，斬殺強敵，保全我青雲百年傳承，更以無上妙法助本尊破除頑疾、重登巔峰。}], prompt: "Shen Xuanqing on the high platform, her voice amplified by spiritual power rolling across the nine peaks, solemn and regal."}
+          - {id: 4-9-3, shot: 特寫, chars: [], scene: 半空懸著一枚溫玉紫金令牌，刻「太上青雲」四個古篆, action: 令牌緩緩懸浮、發光, dialogue: [{who: 沈玄清, t: 說, text: 今日，本尊以青雲前代觀主之名，正式冊封顧淵道友為我青雲觀太上客卿尊主。}], prompt: "Extreme close-up of a warm-jade purple-gold token floating mid-air, carved with four ancient seal characters, slowly rising and glowing."}
+          - {id: 4-9-4, shot: 中景, chars: [沈玄清, 顧淵], scene: 高台, action: 她停了一息，宣布權柄, dialogue: [{who: 沈玄清, t: 說, text: 地位超然，與觀主平起平坐。全觀上下的靈脈資源、庫藏法寶與門規權柄，皆聽太上尊主調遣，見令牌如見本尊。}], prompt: "Shen Xuanqing pauses a breath and announces his authority, composed and commanding; Gu Yuan standing at her side listening, slightly taken aback."}
       - page: 10
         panels:
-          - {id: 4-10-1, shot: 全景, chars: [陸遠], scene: 廣場，山呼海嘯般的歡呼, action: 弟子們高舉雙臂；陸遠喊到嗓子劈叉, dialogue: [{who: 陸遠, t: 說, text: 拜見太上尊主！太上尊主千秋萬代！}], prompt: ""}
-          - {id: 4-10-2, shot: 近景, chars: [顧淵, 沈玄清, 柳清虛], scene: 高台, action: 顧淵看著令牌正要客套，一偏頭對上沈玄清似笑非笑的鳳眸；柳清虛滿眼期待, dialogue: [{who: 旁白, t: 旁白, text: 本尊給你的排場，你敢不收？}], prompt: ""}
-          - {id: 4-10-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他無奈摸鼻子，順水推舟接過令牌掛上腰間, dialogue: [], prompt: ""}
-          - {id: 4-10-4, shot: 中景, chars: [顧淵], scene: 高台, action: 他抬手虛按，擺出標準世外高人姿態, dialogue: [{who: 顧淵, t: 說, text: 諸位不必多禮。既入青雲，便是一家人。往後有我顧淵在的一天，這青雲九峰，絕不容許任何阿貓阿狗來撒野。}], prompt: ""}
+          - {id: 4-10-1, shot: 全景, chars: [陸遠], scene: 廣場，山呼海嘯般的歡呼, action: 弟子們高舉雙臂；陸遠喊到嗓子劈叉, dialogue: [{who: 陸遠, t: 說, text: 拜見太上尊主！太上尊主千秋萬代！}], prompt: "Wide plaza with a roaring tide of cheers, disciples throwing both arms high; Lu Yuan shouting so hard his voice cracks."}
+          - {id: 4-10-2, shot: 近景, chars: [顧淵, 沈玄清, 柳清虛], scene: 高台, action: 顧淵看著令牌正要客套，一偏頭對上沈玄清似笑非笑的鳳眸；柳清虛滿眼期待, dialogue: [{who: 旁白, t: 旁白, text: 本尊給你的排場，你敢不收？}], prompt: "On the platform Gu Yuan looks at the token about to politely decline, then turns and meets Shen Xuanqing's half-smiling phoenix eyes; Liu Qingxu beside them gazes expectantly."}
+          - {id: 4-10-3, shot: 近景, chars: [顧淵], scene: 同上, action: 他無奈摸鼻子，順水推舟接過令牌掛上腰間, dialogue: [], prompt: "Gu Yuan helplessly rubs his nose and goes along, accepting the token and hanging it at his waist."}
+          - {id: 4-10-4, shot: 中景, chars: [顧淵], scene: 高台, action: 他抬手虛按，擺出標準世外高人姿態, dialogue: [{who: 顧淵, t: 說, text: 諸位不必多禮。既入青雲，便是一家人。往後有我顧淵在的一天，這青雲九峰，絕不容許任何阿貓阿狗來撒野。}], prompt: "Medium shot on the platform: Gu Yuan lifts a hand and presses down lightly in a standard aloof-sage pose, crowd cheering below."}
       - page: 11
         panels:
-          - {id: 4-11-1, shot: 近景, chars: [靈素, 顧淵], scene: 顧淵識海，淡藍細框, action: 靈素毫不客氣地鼓掌；顧淵眉梢一挑, dialogue: [{who: 靈素, t: 說, text: 官腔和場面話越打越熟練了。不過你剛說完不讓阿貓阿狗撒野，外面好像真來了一窩比較大隻的野狗。}], prompt: ""}
-          - {id: 4-11-2, shot: 全景, chars: [], scene: 青雲山巔，守山亭青銅大鐘被敲響, action: 鐘聲撕開祥和，鐘身震出波紋, dialogue: [{who: 旁白, t: 旁白, text: 鐺——！鐺——！鐺——！}], prompt: ""}
-          - {id: 4-11-3, shot: 全景, chars: [], scene: 山門外，大片林木被血色掌風轟成木屑；十幾名王家精銳, action: 黑雲壓城，一股金丹後期巔峰的靈壓碾來，外門弟子臉色發白後退, dialogue: [{who: 王海, t: 說, text: 老祖宗！就是這裡！那姓顧的小雜種和柳清虛那個賤人就在裡面！}], prompt: ""}
-          - {id: 4-11-4, shot: 仰視, chars: [王元晦, 王海], scene: 山門外半空，黑紅錦袍、鬚髮皆白、雙目陰鷙如鷹的老者負手踏空, action: 王元晦冷哼，陰冷目光掃過廣場, dialogue: [{who: 旁白, t: 旁白, text: 落霞王氏碩果僅存的底牌老祖——王元晦。}, {who: 王元晦, t: 說, text: 沈玄清那老妖婆早已被九幽濁魔煞噬心而死。識相的立刻交出後山古鼎和姓顧的小雜種，老夫或可留你們上下一個全屍。}], prompt: ""}
+          - {id: 4-11-1, shot: 近景, chars: [靈素, 顧淵], scene: 顧淵識海，淡藍細框, action: 靈素毫不客氣地鼓掌；顧淵眉梢一挑, dialogue: [{who: 靈素, t: 說, text: 官腔和場面話越打越熟練了。不過你剛說完不讓阿貓阿狗撒野，外面好像真來了一窩比較大隻的野狗。}], prompt: "Inside the sea of consciousness, Ling Su claps with no restraint while Gu Yuan's brow lifts, thin pale-blue glow."}
+          - {id: 4-11-2, shot: 全景, chars: [], scene: 青雲山巔，守山亭青銅大鐘被敲響, action: 鐘聲撕開祥和，鐘身震出波紋, dialogue: [{who: 旁白, t: 旁白, text: 鐺——！鐺——！鐺——！}], prompt: "Wide view of the Azure Cloud summit, the great bronze bell of the guardian pavilion struck, ripples of shock rolling through the bell body and tearing through the peaceful air."}
+          - {id: 4-11-3, shot: 全景, chars: [], scene: 山門外，大片林木被血色掌風轟成木屑；十幾名王家精銳, action: 黑雲壓城，一股金丹後期巔峰的靈壓碾來，外門弟子臉色發白後退, dialogue: [{who: 王海, t: 說, text: 老祖宗！就是這裡！那姓顧的小雜種和柳清虛那個賤人就在裡面！}], prompt: "Wide shot outside the mountain gate: a huge swath of forest blasted to splinters by blood-red palm wind, a dozen elite Wang clan warriors standing under black clouds looming over the mountain; outer disciples pale, stepping back."}
+          - {id: 4-11-4, shot: 仰視, chars: [王元晦, 王海], scene: 山門外半空，黑紅錦袍、鬚髮皆白、雙目陰鷙如鷹的老者負手踏空, action: 王元晦冷哼，陰冷目光掃過廣場, dialogue: [{who: 旁白, t: 旁白, text: 落霞王氏碩果僅存的底牌老祖——王元晦。}, {who: 王元晦, t: 說, text: 沈玄清那老妖婆早已被九幽濁魔煞噬心而死。識相的立刻交出後山古鼎和姓顧的小雜種，老夫或可留你們上下一個全屍。}], prompt: "Low-angle view outside the gate: Wang Yuanhui and Wang Hai in mid-air; Wang Yuanhui, an old man in a black-red brocade robe, white beard, hawk eyes, hands behind his back, treads the sky and sweeps a cold gaze over the plaza."}
       - page: 12
         panels:
-          - {id: 4-12-1, shot: 近景, chars: [陸遠], scene: 高台, action: 陸遠小聲嘀咕, dialogue: [{who: 陸遠, t: 說, text: 這王家老祖是不是眼神不太好使？剛才那麼大一道七彩仙光衝上天，他難道是閉著眼睛飛上來的嗎？}], prompt: ""}
-          - {id: 4-12-2, shot: 近景, chars: [沈玄清, 顧淵], scene: 高台, action: 沈玄清嘴角勾起冰寒弧度，解下腰間青雲仙劍，回頭看顧淵, dialogue: [], prompt: ""}
-          - {id: 4-12-3, shot: 中景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵伸懶腰、骨頭劈啪響，笑得比誰都燦爛, dialogue: [{who: 顧淵, t: 說, text: 仙尊，剛才手癢嗎？要不咱們一起出去，給這位王家老祖宗一個大大的驚喜？}], prompt: ""}
+          - {id: 4-12-1, shot: 近景, chars: [陸遠], scene: 高台, action: 陸遠小聲嘀咕, dialogue: [{who: 陸遠, t: 說, text: 這王家老祖是不是眼神不太好使？剛才那麼大一道七彩仙光衝上天，他難道是閉著眼睛飛上來的嗎？}], prompt: "Lu Yuan on the platform whispers a worried mutter, wide-eyed and sweating, with the crowd tense behind him."}
+          - {id: 4-12-2, shot: 近景, chars: [沈玄清, 顧淵], scene: 高台, action: 沈玄清嘴角勾起冰寒弧度，解下腰間青雲仙劍，回頭看顧淵, dialogue: [], prompt: "Shen Xuanqing's lips curl into an icy arc; she unfastens the Azure Cloud immortal sword from her waist and glances back at Gu Yuan."}
+          - {id: 4-12-3, shot: 中景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵伸懶腰、骨頭劈啪響，笑得比誰都燦爛, dialogue: [{who: 顧淵, t: 說, text: 仙尊，剛才手癢嗎？要不咱們一起出去，給這位王家老祖宗一個大大的驚喜？}], prompt: "Medium shot on the platform: Gu Yuan stretches, bones cracking, grinning more brilliantly than anyone, Shen Xuanqing beside him holding her sword."}
