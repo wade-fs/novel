@@ -1,0 +1,97 @@
+# 第六章　十招破煞，一劍梟首 — 分鏡
+# 原文：chapters/volume1/chap006.md（三節）
+# 角色：characters.yaml、_new_characters_A.yaml　畫風與欄位：style.yaml
+# 斬首與血腥點到為止：以劍光、剪影、遠景帶過
+# dialogue 的 t：說／心聲／旁白　prompt 留空
+
+chapter: 6
+source: chapters/volume1/chap006.md
+sections:
+
+  - sec: 1
+    title: 王家壓境，舊仇當面
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 全景, chars: [陸遠, 林芷萱], scene: 青雲觀山門前，三十六根赤紅陣旗嗡鳴，空氣滯澀滾燙, action: 陸遠與林芷萱在最前排撐防禦劍陣，小弟子胸口發悶, dialogue: [], prompt: ""}
+          - {id: 1-1-2, shot: 仰視, chars: [王騰], scene: 半空，火紋飛劍上，赤炎寶甲泛暗紅光、右手托吞吐烈焰的赤煞炎輪, action: 雙手抱胸下巴抬天，活像一盞會飛的紅燈籠, dialogue: [{who: 王騰, t: 說, text: 柳清虛！青雲觀的縮頭烏龜，還不滾出來受死！}], prompt: ""}
+          - {id: 1-1-3, shot: 近景, chars: [王騰], scene: 同上, action: 淫邪笑著舔嘴唇, dialogue: [{who: 王騰, t: 說, text: 給妳三息。自己廢掉修為，奉上地契和後山禁地鑰匙，再脫了道袍跪著爬過來磕三個響頭，本少主勉為其難收妳進門當個暖床鼎爐。}], prompt: ""}
+          - {id: 1-1-4, shot: 近景, chars: [陸遠, 林芷萱], scene: 防禦劍陣前, action: 陸遠雙眼通紅提劍欲衝、林芷萱銀牙緊咬死拉住他, dialogue: [{who: 林芷萱, t: 說, text: 陸師弟，別中他的激將法。他就是想羞辱大師姐，逼我們亂陣腳。忍住。}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 中景, chars: [顧淵], scene: 十丈外偏殿廊下陰影，太師椅，一碟五香瓜子, action: 翹二郎腿嗑瓜子、咔嚓咔嚓, dialogue: [{who: 顧淵, t: 心聲, text: 地階靈器配赤炎寶甲，全身寫滿「我是氪金玩家快來爆我裝備」。還有那句暖床鼎爐，大哥你臉皮的厚度要是算防禦力，核彈都炸不穿。}], prompt: ""}
+          - {id: 1-2-2, shot: 近景, chars: [靈素], scene: 識海投影，絕美卻毫無波瀾, action: 掃一眼廊下地磚, dialogue: [{who: 靈素, t: 說, text: 樓主，嗑瓜子可以。別把瓜子殼吐在本座剛幫你投影出來的青磚特效上，很掉價。}], prompt: ""}
+          - {id: 1-2-3, shot: 特寫, chars: [顧淵], scene: 同上，眼底紫金流光微閃, action: 把瓜子殼捏進手心、望向山門, dialogue: [{who: 顧淵, t: 說, text: 放心，我用紙包著呢。陣裡灌進來的靈氣全往東南角我留的逆流導槽去了。魚餌下好了，就看大魚咬不咬鉤。}], prompt: ""}
+          - {id: 1-2-4, shot: 全景, chars: [柳清虛], scene: 山門吱呀從裡打開，洗得發白的青色道袍，手握秋水長劍, action: 一步一步踩著青石台階走出、不說廢話, dialogue: [], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 近景, chars: [柳清虛], scene: 山門正前方空地，晨光, action: 清冷抬眼，看王騰像看一隻嗡嗡叫的綠頭蒼蠅, dialogue: [{who: 柳清虛, t: 說, text: 三息已過。廢話講完了嗎？講完了，就下來領死。}], prompt: ""}
+          - {id: 1-3-2, shot: 中景, chars: [王騰, 王海], scene: 半空, action: 王騰怒極反笑，轉頭恭敬喊王海, dialogue: [{who: 王騰, t: 說, text: 三長老，這賤人交給侄孫親手收拾。我要當著這群窮酸的面，把她的骨頭一根一根敲碎。}], prompt: ""}
+          - {id: 1-3-3, shot: 近景, chars: [王海], scene: 半空, action: 狹長雙眼瞇起、刻意放金丹威壓，她眉頭都沒皺, dialogue: [{who: 王海, t: 說, text: 半步金丹……那股內斂到極致的劍意，分明已踏出那一步。去吧，小心些，別陰溝裡翻船。}], prompt: ""}
+          - {id: 1-3-4, shot: 全景, chars: [王騰, 柳清虛], scene: 王騰縱身躍下飛劍，轟地砸在山門前十丈空地、塵土飛揚; 柳清虛秋水劍出鞘、劍身如一泓秋水, action: 對峙, dialogue: [{who: 顧淵, t: 說, text: 十招。柳觀主，別讓我等太久啊。}], prompt: ""}
+
+  - sec: 2
+    title: 赤煞炎輪，十招之戰
+    pages:
+      - page: 4
+        # 十招之戰：每招一格，節奏要快
+        panels:
+          - {id: 2-4-1, shot: 全景, chars: [王騰], scene: 赤煞炎輪迎風暴漲到一丈，輪緣燃暗紅烈焰，一條十丈赤炎火蟒竄出, action: 王騰暴喝催動, dialogue: [{who: 王騰, t: 說, text: 赤煞炎輪，火蟒吞天！}], prompt: ""}
+          - {id: 2-4-2, shot: 全景, chars: [柳清虛], scene: 水藍劍氣幕牆橫在山門前，火蟒撞入蒸騰白霧, action: 秋水劍自下而上劃出圓弧，火蟒被擋在三丈外, dialogue: [{who: 旁白, t: 旁白, text: 第一招，水幕天華。}], prompt: ""}
+          - {id: 2-4-3, shot: 中景, chars: [柳清虛], scene: 螺旋劍花搭上火蟒七寸，火蟒拐了九十度大彎撞碎右側荒山石壁, action: 如柳絮欺身、借力引流, dialogue: [{who: 旁白, t: 旁白, text: 第二招，借水引流。}], prompt: ""}
+          - {id: 2-4-4, shot: 近景, chars: [王騰], scene: 螺旋劍氣外層水藍、內纏紫金細絲穿過火海, action: 倉促舉炎輪硬擋、連退五步、青石板踩出腳印, dialogue: [{who: 旁白, t: 旁白, text: 第三招，水火既濟・破浪。}, {who: 王騰, t: 說, text: 怎麼可能？她的靈力怎麼比我還厚？}], prompt: ""}
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 中景, chars: [顧淵, 靈素], scene: 廊下，顧淵嚼瓜子，旁邊識海淡藍小框, action: 閒聊點評, dialogue: [{who: 靈素, t: 說, text: 經雙修重塑的無瑕水靈道胎，加上半步金丹。靠丹藥堆出來的築基後期，拿什麼比？}, {who: 顧淵, t: 說, text: 所以我說他不會算帳。}], prompt: ""}
+          - {id: 2-5-2, shot: 特寫, chars: [柳清虛], scene: 炎輪中央火系靈珠停頓半息的意象, action: 眼睛一亮, dialogue: [{who: 旁白, t: 旁白, text: 打蛇打七寸，破器破節點。}], prompt: ""}
+          - {id: 2-5-3, shot: 全景, chars: [柳清虛, 王騰], scene: 青色驚鴻直點炎輪中央，成形一半的火蟒炸散, action: 王騰狼狽側身翻滾、頭髮被燒焦一撮, dialogue: [{who: 旁白, t: 旁白, text: 第四招，點星破樞。}], prompt: ""}
+          - {id: 2-5-4, shot: 近景, chars: [顧淵], scene: 廊下, action: 終於笑出聲, dialogue: [{who: 顧淵, t: 說, text: 哈哈，這髮型不錯啊王少主，挺流行的小捲毛。}], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 近景, chars: [王騰], scene: 同上, action: 當眾出醜的他雙眼血紅、抓住炎輪當大刀狂劈, dialogue: [{who: 王騰, t: 說, text: 混帳！我要殺了你們！}], prompt: ""}
+          - {id: 2-6-2, shot: 全景, chars: [柳清虛, 王騰], scene: 劍光如匹練橫掃，劍輪正面相撞，金鐵交鳴，寒氣順炎輪爬上他手臂, action: 她不閃不避, dialogue: [{who: 旁白, t: 旁白, text: 第五招，秋水長天。}], prompt: ""}
+          - {id: 2-6-3, shot: 特寫, chars: [柳清虛], scene: 炎輪外層火系靈紋縫隙裡，一股水藍劍意像冰水灌進燒紅的烙鐵, action: 手腕極細微一震, dialogue: [{who: 旁白, t: 旁白, text: 第六招，陰陽透骨。}], prompt: ""}
+          - {id: 2-6-4, shot: 特寫, chars: [], scene: 炎輪內部水藍與紫金相撞炸開，表面裂出指頭寬的縫，靈紋寸寸黯淡, action: 炎輪脫手飛出十幾丈插進泥土, dialogue: [{who: 旁白, t: 旁白, text: 第七招，既濟爆裂。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 近景, chars: [王騰], scene: 同上, action: 噴出鮮血、第一次露出骨髓深處的恐懼, dialogue: [{who: 王騰, t: 說, text: 這不是邪法……這是實打實碾壓級的半步金丹？}], prompt: ""}
+          - {id: 2-7-2, shot: 全景, chars: [王騰], scene: 赤炎寶甲亮起紅光，化作厚實的火焰龜殼罩住他, action: 一邊後退一邊朝半空嘶喊, dialogue: [{who: 王騰, t: 說, text: 三長老！這賤人有古怪，快出手鎮壓她！}], prompt: ""}
+          - {id: 2-7-3, shot: 特寫, chars: [柳清虛], scene: 劍尖精準刺入寶甲胸口最細微的靈紋接縫，紫金與水藍螺旋劍氣壓縮到極致, action: 冷笑, dialogue: [{who: 柳清虛, t: 說, text: 烏龜殼罷了。}, {who: 旁白, t: 旁白, text: 第八招，穿雲裂甲。}], prompt: ""}
+          - {id: 2-7-4, shot: 中景, chars: [王騰], scene: 寶甲胸口被撕開一道一尺豁口，靈光熄滅大半，碎甲片落一地, action: 低頭不敢置信; 劍鋒順豁口貫穿右肩、他倒地慘叫（不畫傷口細節）, dialogue: [{who: 旁白, t: 旁白, text: 第九招，劍貫肩胛。}], prompt: ""}
+      - page: 8
+        panels:
+          - {id: 2-8-1, shot: 全景, chars: [陸遠, 林芷萱, 王家築基精銳], scene: 山門內外一片死寂，兩邊陣營同時倒抽冷氣, action: 青雲觀弟子喃喃、王家精銳刀劍差點拿不穩, dialogue: [{who: 陸遠, t: 說, text: 九、九招……}], prompt: ""}
+          - {id: 2-8-2, shot: 中景, chars: [柳清虛, 王騰], scene: 青石地上，劍尖斜指地面，一滴血順著劍刃滑落, action: 她緩步走到癱倒的王騰面前、他涕淚橫流往後挪, dialogue: [{who: 王騰, t: 說, text: 別殺我！地契我不要了，婚約我也可以重新簽！我給青雲觀賠二十萬靈石！}], prompt: ""}
+          - {id: 2-8-3, shot: 近景, chars: [王騰], scene: 同上, action: 色厲內荏尖叫, dialogue: [{who: 王騰, t: 說, text: 妳敢殺我？我三長老就在天上看著！王家會把青雲觀屠得雞犬不留，陸遠、林芷萱，全都要給我陪葬！}], prompt: ""}
+          - {id: 2-8-4, shot: 特寫, chars: [柳清虛], scene: 腦中閃回三格小意象：密閣昏迷的師尊、官道上嘴角流血的小師弟、五年屈辱, action: 眼神冷下來, dialogue: [{who: 柳清虛, t: 心聲, text: 斬草不除根，春風吹又生。我出劍，是為了終結這場迫害。}], prompt: ""}
+      - page: 9
+        # 只畫劍光與遠景，不畫斬首與血，以小格表現
+        panels:
+          - {id: 2-9-1, shot: 近景, chars: [柳清虛], scene: 秋水劍高舉，水火既濟螺旋劍氣凝聚，清越龍吟, action: 冷冷吐出兩字, dialogue: [{who: 柳清虛, t: 說, text: 聒噪。}], prompt: ""}
+          - {id: 2-9-2, shot: 全景, chars: [], scene: 整頁大格，雪亮劍光一閃橫貫畫面，其餘留白, action: 第十招，秋水既濟・斬, dialogue: [{who: 旁白, t: 旁白, text: 第十招，秋水既濟・斬。}], prompt: ""}
+          - {id: 2-9-3, shot: 遠景, chars: [柳清虛], scene: 空蕩山門前逆光剪影，她收劍背對鏡頭，地上王騰只作暗影帶過, action: 她收劍站立, dialogue: [{who: 旁白, t: 旁白, text: 東華王氏少主王騰，十招伏誅。}], prompt: ""}
+
+  - sec: 3
+    title: 金丹震怒，飛劍索命
+    pages:
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 全景, chars: [王家築基精銳], scene: 山門前死寂三息後, action: 王家陣營爆出尖叫、膽小家奴嚇得坐倒, dialogue: [{who: 王家築基精銳, t: 說, text: 少主！少主死了？！}], prompt: ""}
+          - {id: 3-10-2, shot: 全景, chars: [陸遠, 林芷萱], scene: 山門內，青雲觀弟子歡呼，眼淚直流, action: 陸遠激動得臉紅脖子粗揮劍、林芷萱抹臉, dialogue: [{who: 陸遠, t: 說, text: 贏了！大師姐萬歲！十招砍死王騰，太解氣了！}], prompt: ""}
+          - {id: 3-10-3, shot: 近景, chars: [林芷萱], scene: 同上, action: 小弟子抓她袖子、她抹把臉, dialogue: [{who: 林芷萱, t: 說, text: 贏了。別哭，口水都出來了。}, {who: 青雲觀小弟子, t: 說, text: 師姐妳自己也在哭啊！}], prompt: ""}
+          - {id: 3-10-4, shot: 中景, chars: [顧淵, 靈素], scene: 廊下，顧淵鼓兩下掌, action: 識海裡閒聊, dialogue: [{who: 顧淵, t: 說, text: 不愧是我教出來的劍法。十招不多不少，這波爽感直接拉滿。}, {who: 靈素, t: 說, text: 心性果決，道心通透。這丫頭確實有做一宗之主的氣魄。}], prompt: ""}
+      - page: 11
+        panels:
+          - {id: 3-11-1, shot: 近景, chars: [顧淵, 靈素], scene: 同上, action: 顧淵替柳清虛收下誇獎、靈素冷臉, dialogue: [{who: 顧淵, t: 心聲, text: 聽見沒，她誇妳呢。}, {who: 靈素, t: 說, text: 本座誇的是她，不是你。}], prompt: ""}
+          - {id: 3-11-2, shot: 全景, chars: [陸遠, 林芷萱], scene: 一股暴虐威壓如九天塌陷自半空砸落，青石板寸寸龜裂, action: 築基以下的弟子單膝跪地、嘴角溢血，陸遠被壓得抬不起頭, dialogue: [{who: 旁白, t: 旁白, text: 轟隆——！}], prompt: ""}
+          - {id: 3-11-3, shot: 特寫, chars: [王海], scene: 半空，雙目赤紅，花白鬍鬚根根倒豎, action: 像發了瘋的凶獸, dialogue: [{who: 王海, t: 說, text: 小、畜、生！妳敢殺我王氏少主？！今天老夫要把妳抽魂煉魄，把整個青雲觀屠個乾淨，給騰兒陪葬！}], prompt: ""}
+          - {id: 3-11-4, shot: 近景, chars: [王海], scene: 他張口一噴，一道刺目赤紅流光飛出，熱浪蒸散地上血跡成霧, action: 本命金丹飛劍現世, dialogue: [{who: 旁白, t: 旁白, text: 本命金丹飛劍，赤焰斬神劍。}], prompt: ""}
+      - page: 12
+        panels:
+          - {id: 3-12-1, shot: 全景, chars: [王海, 柳清虛], scene: 赤紅火虹在半空劃出刁鑽弧線繞過正面防禦, action: 王海劍訣一指，飛劍直取剛收劍的柳清虛後心, dialogue: [{who: 王海, t: 說, text: 去死吧！}], prompt: ""}
+          - {id: 3-12-2, shot: 特寫, chars: [陸遠], scene: 同上, action: 眼睛幾乎裂開、嘶聲大喊, dialogue: [{who: 陸遠, t: 說, text: 大師姐小心！}], prompt: ""}
+          - {id: 3-12-3, shot: 近景, chars: [柳清虛], scene: 背後衣衫被炙熱殺意灼痛, action: 汗毛倒豎、強行扭身、回身橫劍格擋但來不及, dialogue: [], prompt: ""}
+          - {id: 3-12-4, shot: 近景, chars: [柳清虛], scene: 視線掃向偏殿廊下, action: 生死一線下意識回望, dialogue: [], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 3-13-1, shot: 中景, chars: [顧淵], scene: 廊下太師椅，月白長袍青年安穩坐著, action: 嘴角掛著從容得近乎欠揍的笑意，食指與中指緩緩並攏, dialogue: [{who: 靈素, t: 說, text: 樓主，劍離她只剩三尺。}, {who: 顧淵, t: 說, text: 看到了，再等半息。}], prompt: ""}

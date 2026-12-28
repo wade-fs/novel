@@ -1,0 +1,107 @@
+# 第八章　探鼎明因，生死抉擇 — 分鏡
+# 原文：chapters/volume1/chap008.md（五節，對應插圖 01-008-01～05）
+# 角色：characters.yaml、_new_characters_B.yaml　畫風與欄位：style.yaml
+
+chapter: 8
+source: chapters/volume1/chap008.md（五節，對應插圖 01-008-01～05）
+sections:
+
+  - sec: 1
+    title: 後山探鼎，大劫之痕
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 中景, chars: [顧淵, 柳清虛], scene: 密閣石窗，夜風帶霧氣，冷青微光, action: 柳清虛攥著青雲祖印、眼眶泛紅；顧淵拍她肩膀, dialogue: [{who: 顧淵, t: 說, text: 我神念去後山禁地走一趟，很快回來。這枚溫養玉符能替妳師尊壓住一兩個時辰的黑霜。}, {who: 顧淵, t: 說, text: 妳現在是第七代觀主，先穩住心神。}], prompt: ""}
+          - {id: 1-1-2, shot: 近景, chars: [柳清虛], scene: 同上, action: 重重點頭、吸鼻子, dialogue: [{who: 柳清虛, t: 說, text: 清虛明白。}], prompt: ""}
+          - {id: 1-1-3, shot: 中景, chars: [顧淵], scene: 角落蒲團, action: 盤膝入定，外表像高人, dialogue: [{who: 靈素, t: 說, text: 待會兒不管看到什麼掉價的畫面，請維持住月白長袍高人的臉，別在識海裡鬼叫。}], prompt: ""}
+          - {id: 1-1-4, shot: 全景, chars: [顧淵], scene: 夜色後山，濁魔煞霧氣翻湧, action: 一道金芒神念穿過千瘡百孔的古老結界, dialogue: [{who: 顧淵, t: 心聲, text: 放心，我心理素質穩得很。}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 全景, chars: [], scene: 半塌天然石窟，三丈高暗青古鼎，刻日月星辰神獸紋，九根漆黑長釘環鼎, action: 金芒神念飄入石窟, dialogue: [], prompt: ""}
+          - {id: 1-2-2, shot: 特寫, chars: [], scene: 鼎壁裂出細密黑紋，釘子抽地脈靈氣, action: 九根蝕脈釘釘得整整齊齊、散出魔氣, dialogue: [{who: 顧淵, t: 說, text: 九根蝕脈釘釘得跟插滿香的香爐似的，王家還挺講究對稱美學？}], prompt: ""}
+          - {id: 1-2-3, shot: 近景, chars: [靈素], scene: 識海，淡藍細框光幕投影, action: 靈素切出冷光投影、難得正經, dialogue: [{who: 靈素, t: 說, text: 這不是香爐，是鎮靈九華鼎。用破妄真視看鼎腹內側。}], prompt: ""}
+          - {id: 1-2-4, shot: 特寫, chars: [顧淵], scene: 紫金神光亮起, action: 雙眸紫金神光全開，鼎腹深處一團乾涸漆黑劫氣，縫隙裡一道紫金道紋印記, dialogue: [{who: 顧淵, t: 說, text: 這道印記……和沈玄清元嬰心口那一枚一模一樣。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 中景, chars: [顧淵, 靈素], scene: 識海與石窟意象疊合, action: 顧淵驚覺、靈素抱臂, dialogue: [{who: 顧淵, t: 說, text: 當年沈玄清加固封印，是拿自己的本命道紋去卡這口鼎的裂縫？}, {who: 靈素, t: 說, text: 賓果，可惜沒獎品。}], prompt: ""}
+          - {id: 1-3-2, shot: 近景, chars: [靈素], scene: 同上, action: 靈素平淡補刀, dialogue: [{who: 靈素, t: 說, text: 她五百年前剛突破元嬰就撞上這事，大概太有責任感，直接拿元嬰道紋當膠帶，把裂縫糊住了。}], prompt: ""}
+          - {id: 1-3-3, shot: 特寫, chars: [顧淵], scene: 同上, action: 嘴角抽動, dialogue: [{who: 旁白, t: 旁白, text: 把五百年前的捨身救世說成拿元嬰當膠帶，全天下大概只有靈素敢這麼講。}], prompt: ""}
+          - {id: 1-3-4, shot: 中景, chars: [靈素], scene: 光幕示意圖：蝕脈釘敲密封罐、劫氣外洩反噬一道光線連到沈玄清, action: 靈素解釋因果線, dialogue: [{who: 靈素, t: 說, text: 王家往地脈釘蝕脈釘，等於拿鐵鎚在旁邊敲密封罐。大陣對撞又震鬆封禁，劫氣順著因果線反噬到她身上。}], prompt: ""}
+      - page: 4
+        panels:
+          - {id: 1-4-1, shot: 近景, chars: [顧淵], scene: 識海, action: 顧淵沉聲求證, dialogue: [{who: 顧淵, t: 說, text: 所以能救她的，只有我體內的混沌純陽本源，透過水火既濟強行融掉煞氣？}, {who: 靈素, t: 說, text: 沒錯。尋常仙丹對她跟毒藥沒兩樣。}], prompt: ""}
+          - {id: 1-4-2, shot: 中景, chars: [靈素], scene: 光幕, action: 靈素提醒隱患, dialogue: [{who: 靈素, t: 說, text: 但那枚殘印牽扯到當年毀滅萬界樓的至高劫氣。你現在只能同化壓制，日後體內還是會留著隱患。}], prompt: ""}
+          - {id: 1-4-3, shot: 近景, chars: [顧淵], scene: 石窟，神念收回, action: 顧淵吐出一口濁氣, dialogue: [{who: 顧淵, t: 說, text: 明白了。先把眼前這關過了再說。}], prompt: ""}
+
+  - sec: 2
+    title: 黑霜攻心，命懸一線
+    pages:
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 中景, chars: [陸遠, 林芷萱, 柳清虛], scene: 密閣外間，雞飛狗跳, action: 陸遠舉著小玉瓶要往內衝，柳清虛伸手攔，林芷萱強忍淚, dialogue: [{who: 陸遠, t: 說, text: 師姐！師尊嘴角又滲出黑冰碴了！我這有顆九品保命金丹，趕緊給師尊服下！}, {who: 柳清虛, t: 說, text: 陸師兄你別亂動。樓主說過不能亂灌靈力——}], prompt: ""}
+          - {id: 2-5-2, shot: 近景, chars: [顧淵, 沈玄清], scene: 寒玉榻，眉心溫養玉符佈滿裂紋「啪」地碎成兩半, action: 顧淵推開屏風，榻上沈玄清臉發紫，黑氣順頸爬升, dialogue: [], prompt: ""}
+          - {id: 2-5-3, shot: 近景, chars: [顧淵, 陸遠], scene: 外間, action: 顧淵兩指夾住丹藥，眉頭微挑；陸遠緊張, dialogue: [{who: 顧淵, t: 說, text: 這就是你說的九品保命金丹？}, {who: 陸遠, t: 說, text: 是啊尊主！賣藥老頭說能起死回生，我省吃儉用三個月才買下來的。}], prompt: ""}
+          - {id: 2-5-4, shot: 特寫, chars: [林芷萱, 陸遠], scene: 同上，丹藥表皮起白霜, action: 林芷萱拉陸遠袖子，陸遠老臉一紅, dialogue: [{who: 林芷萱, t: 說, text: 陸師兄……那丹藥表皮都起白霜了，你明明是在買二送一的攤位撿的便宜，連丹香都是山楂味的……}, {who: 陸遠, t: 說, text: 山楂味只是為了掩蓋絕世神藥的靈氣外洩嘛。}], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 近景, chars: [顧淵, 陸遠], scene: 外間, action: 顧淵把丹藥丟回給陸遠, dialogue: [{who: 顧淵, t: 說, text: 這玩意兒現在餵進去，只會變成冰凍山楂丸，把妳師尊的喉嚨凍住。}], prompt: ""}
+          - {id: 2-6-2, shot: 特寫, chars: [顧淵, 沈玄清], scene: 寒玉榻, action: 兩指搭上她脈門；極寒煞氣鑽來被金色真元嗡地震散成青煙, dialogue: [], prompt: ""}
+          - {id: 2-6-3, shot: 中景, chars: [顧淵, 柳清虛, 陸遠, 林芷萱], scene: 密閣, action: 顧淵收手；三人臉色慘白，柳清虛雙腿一軟, dialogue: [{who: 顧淵, t: 說, text: 確實只剩半日生機。九幽濁魔煞混著大劫殘印，尋常靈丹只會成為催命符。}], prompt: ""}
+          - {id: 2-6-4, shot: 近景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵抬眼；三雙眼睛齊刷刷亮起, dialogue: [{who: 顧淵, t: 說, text: 要救她，並非沒有辦法。}], prompt: ""}
+
+  - sec: 3
+    title: 柳清虛叩首，生死之託
+    pages:
+      - page: 7
+        panels:
+          - {id: 3-7-1, shot: 近景, chars: [柳清虛, 顧淵], scene: 密閣外間, action: 柳清虛搶前兩步、聲音發顫；顧淵搖頭, dialogue: [{who: 柳清虛, t: 說, text: 尊主，需要什麼靈草法寶，您儘管拿去。}, {who: 顧淵, t: 說, text: 身外之物沒用。唯一能化開那股死氣的，是我獨門的純陽本源，得以神魂相引、陰陽交匯的法門。}], prompt: ""}
+          - {id: 3-7-2, shot: 中景, chars: [陸遠, 林芷萱], scene: 同上，安靜兩秒, action: 陸遠抓頭一臉茫然，林芷萱默默捂臉, dialogue: [{who: 陸遠, t: 說, text: 陰陽交匯？是不是要找個陽氣重的地方，比如正午去山頂曬太陽？}, {who: 林芷萱, t: 說, text: 陸師兄，你還是先別說話了……}], prompt: ""}
+          - {id: 3-7-3, shot: 特寫, chars: [柳清虛], scene: 同上, action: 耳根轟地一紅，隨即被焦急壓過, dialogue: [], prompt: ""}
+          - {id: 3-7-4, shot: 中景, chars: [柳清虛, 顧淵], scene: 青石板地, action: 柳清虛撲通直挺挺跪下，額頭重重磕地，雙手抓住顧淵袍角, dialogue: [{who: 柳清虛, t: 說, text: 樓主！師尊對清虛有再造之恩。只要能保住師尊性命，清虛願生生世世留在您身邊聽憑差遣。}], prompt: ""}
+      - page: 8
+        panels:
+          - {id: 3-8-1, shot: 近景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵托起她，拿素帕替她擦額頭灰塵, dialogue: [{who: 顧淵, t: 說, text: 妳先起來。這動不動就下跪的習慣得改改，妳現在是第七代觀主，要端住威嚴。}], prompt: ""}
+          - {id: 3-8-2, shot: 近景, chars: [顧淵], scene: 同上, action: 神色放緩而鄭重, dialogue: [{who: 顧淵, t: 說, text: 我沒說不救。但原則就是原則。當初救妳，是妳醒著點頭同意的。救妳師尊，同樣必須經過她本人同意。}], prompt: ""}
+          - {id: 3-8-3, shot: 中景, chars: [陸遠, 顧淵], scene: 同上, action: 陸遠急得跺腳；顧淵指自己眉心, dialogue: [{who: 陸遠, t: 說, text: 可師尊昏迷不醒，怎麼同意呀？}, {who: 顧淵, t: 說, text: 肉身被黑霜封住了，神識未必死了。我親自去她識海裡，當面談清楚。}], prompt: ""}
+          - {id: 3-8-4, shot: 全景, chars: [陸遠, 林芷萱, 柳清虛, 顧淵], scene: 密閣外間，陸遠拍胸脯拉林芷萱出門, action: 顧淵揮手要兩人退到十丈外；陸遠肅然起敬；顧淵回頭對柳清虛笑, dialogue: [{who: 顧淵, t: 說, text: 不許放半隻蒼蠅進來。}, {who: 顧淵, t: 說, text: 妳在外間替我護法。別這副表情，妳師尊那脾氣，沒那麼容易被區區黑霜收走。}], prompt: ""}
+
+  - sec: 4
+    title: 神識傳音，仙尊的抉擇
+    pages:
+      - page: 9
+        panels:
+          - {id: 4-9-1, shot: 近景, chars: [顧淵, 沈玄清], scene: 寒玉榻, action: 顧淵盤膝坐榻旁，一指輕點沈玄清眉心，混沌金芒迸出, dialogue: [], prompt: ""}
+          - {id: 4-9-2, shot: 全景, chars: [沈玄清], scene: 識海：望不到邊的萬載寒潭，烏雲翻滾，潭心浮冰, action: 雪白道袍的沈玄清元嬰神魂半跪浮冰上，心口一朵暗紫殘印滲黑絲, dialogue: [], prompt: ""}
+          - {id: 4-9-3, shot: 近景, chars: [沈玄清], scene: 同上, action: 她猛抬眸，並指成劍凌空斬出, dialogue: [{who: 沈玄清, t: 說, text: 何方域外邪魔，竟敢趁本尊識海動盪之際窺伺——}], prompt: ""}
+          - {id: 4-9-4, shot: 近景, chars: [顧淵], scene: 劍氣停在鼻尖三寸, action: 顧淵半空急剎、雙手高舉投降，額髮被勁風吹亂, dialogue: [{who: 顧淵, t: 說, text: 停停停！自己人！我是剛才在密閣裡幫妳貼符的顧淵！}], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 4-10-1, shot: 中景, chars: [沈玄清, 顧淵], scene: 寒潭浮冰, action: 沈玄清眯眼打量，收劍指起身, dialogue: [{who: 沈玄清, t: 說, text: 顧道友？你的神識竟能穿透九幽濁魔煞？清虛那孩子沒為難你吧？}], prompt: ""}
+          - {id: 4-10-2, shot: 近景, chars: [顧淵], scene: 同上, action: 收起嬉皮笑臉，與她保持三步距離, dialogue: [{who: 顧淵, t: 說, text: 她差點把青雲觀家底全掏出來送我，還跪下來哭著求我救妳。長話短說，妳外頭的肉身只剩半日生機。}], prompt: ""}
+          - {id: 4-10-3, shot: 特寫, chars: [顧淵], scene: 同上，掌心凝出溫潤金光, action: 坦白隱患, dialogue: [{who: 顧淵, t: 說, text: 我可透過陰陽交匯之法連根融化魔煞。但妳心口那枚殘印牽扯諸天大劫，我只能壓制同化，日後體內依然會留有大劫隱患。}], prompt: ""}
+          - {id: 4-10-4, shot: 近景, chars: [顧淵, 沈玄清], scene: 同上, action: 顧淵直視她, dialogue: [{who: 顧淵, t: 說, text: 這是關乎妳道途與清白的大事，我絕不趁人之危。若妳不願，我可以用這縷本源替妳續命三個月。}], prompt: ""}
+      - page: 11
+        panels:
+          - {id: 4-11-1, shot: 特寫, chars: [沈玄清], scene: 寒潭風雪, action: 低頭看心口殘印，忽然低低笑出, dialogue: [{who: 沈玄清, t: 說, text: 人都快死了，還跑進識海問本尊要不要簽生死狀的正人君子，還是頭一個。}], prompt: ""}
+          - {id: 4-11-2, shot: 近景, chars: [顧淵], scene: 同上, action: 乾咳一聲, dialogue: [{who: 顧淵, t: 說, text: 原則問題，總得尊重當事人意願。}], prompt: ""}
+          - {id: 4-11-3, shot: 近景, chars: [沈玄清], scene: 同上, action: 笑聲漸斂，眸光驟然銳利，仙尊氣勢展露, dialogue: [{who: 沈玄清, t: 說, text: 修行求道，本就是向死而生。豈能因日後隱患畏首畏尾？這條命，便交由道友共參大道了。}], prompt: ""}
+          - {id: 4-11-4, shot: 全景, chars: [沈玄清, 顧淵], scene: 寒潭上空烏雲被衝開一道缺口，天光漏下, action: 顧淵鄭重抱拳, dialogue: [{who: 顧淵, t: 說, text: 既如此，顧某定不負仙尊所託。}], prompt: ""}
+
+  - sec: 5
+    title: 布陣封閣，命運之門
+    pages:
+      - page: 12
+        panels:
+          - {id: 5-12-1, shot: 中景, chars: [沈玄清, 柳清虛, 顧淵], scene: 密閣，清晨前微光, action: 寒玉榻上沈玄清長睫微顫睜眼；柳清虛喜極而泣, dialogue: [{who: 柳清虛, t: 說, text: 師尊！您醒了！}, {who: 沈玄清, t: 說, text: 別慌，為師還沒死。}], prompt: ""}
+          - {id: 5-12-2, shot: 中景, chars: [陸遠, 林芷萱], scene: 外院，陸遠高舉長劍欲拋, action: 聽見師尊中氣十足的傳音狂喜；林芷萱把劍鞘塞回他手裡, dialogue: [{who: 陸遠, t: 說, text: 尊主神念入海，轉眼就救醒師尊！現在兩人一定是在行失傳已久的神念合擊傳功大法！}, {who: 林芷萱, t: 說, text: 陸師兄，少猜一點，趕緊跟我去巡山。}], prompt: ""}
+          - {id: 5-12-3, shot: 近景, chars: [沈玄清, 柳清虛], scene: 密閣, action: 沈玄清溫聲吩咐, dialogue: [{who: 沈玄清, t: 說, text: 接下來療傷不容閃失，妳親自守在石門外護法。無論裡面傳出什麼動靜，皆是正常現象，切記守好心神。}], prompt: ""}
+          - {id: 5-12-4, shot: 特寫, chars: [柳清虛], scene: 密閣門口, action: 整張臉騰地紅透，幾乎同手同腳地退出, dialogue: [], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 5-13-1, shot: 全景, chars: [柳清虛], scene: 沉重石門前，夜明珠微光, action: 她親手合上石門, dialogue: [{who: 旁白, t: 旁白, text: 轟隆——}], prompt: ""}
+          - {id: 5-13-2, shot: 中景, chars: [顧淵, 沈玄清], scene: 石室，九華靈霧聚頂, action: 顧淵負手端起高人架子；沈玄清靠枕上、鳳眸含笑打量他, dialogue: [{who: 沈玄清, t: 說, text: 顧道友，現在門也關了，你這副隨時準備指點江山的宗師架子，打算擺到什麼時候？}], prompt: ""}
+          - {id: 5-13-3, shot: 近景, chars: [顧淵], scene: 同上, action: 乾咳一聲，自然放下手, dialogue: [{who: 顧淵, t: 心聲, text: 不是吧仙尊大人，剛才在識海裡一副向死而生的豪邁樣，怎麼關上門畫風變得這麼快。}, {who: 顧淵, t: 說, text: 怕太隨便，顯得不夠尊重仙尊嘛。}], prompt: ""}
+          - {id: 5-13-4, shot: 近景, chars: [沈玄清, 顧淵], scene: 同上, action: 兩人對視，沈玄清挑釁、顧淵嘴角勾起, dialogue: [{who: 沈玄清, t: 說, text: 待會兒你若是拿不出真本事，本尊可不會輕饒了你。}, {who: 顧淵, t: 說, text: 那仙尊可看好了。待會兒哭著喊慢點的，可別是我。}], prompt: ""}
+      - page: 14
+        panels:
+          - {id: 5-14-1, shot: 全景, chars: [], scene: 石門緊閉的外觀，門外松風陣陣，門縫透出淡淡金光, action: 鏡頭停在門外；章末收束, dialogue: [{who: 旁白, t: 旁白, text: 石門之外松風陣陣。石門之內，一場改寫兩人命運的水火既濟，正式拉開帷幕。}], prompt: ""}

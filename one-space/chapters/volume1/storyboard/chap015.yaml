@@ -1,0 +1,124 @@
+# 第十五章　萬界初入，風月融情 — 分鏡
+# 原文：chapters/volume1/chap015.md（五節，對應插圖 01-015-01～05）
+# 角色：characters.yaml、_new_characters_C.yaml　畫風與欄位：style.yaml
+# 第三、四節為親密戲，只用手、光、霧氣、窗外星河、帷幔與場景切換暗示，不畫露骨內容
+# dialogue 的 t：說／心聲／旁白　prompt 留空，由使用者自行處理
+
+chapter: 15
+source: chapters/volume1/chap015.md
+sections:
+
+  - sec: 1
+    title: 踏入神域，商女折服
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 近景, chars: [慕容玥], scene: 星門漩渦出口，腳下換成暖玉般的地面, action: 她鬆口氣睜開眼, dialogue: [], prompt: ""}
+          - {id: 1-1-2, shot: 全景俯視, chars: [慕容玥, 顧淵], scene: 無邊無際的萬界樓大殿，頭頂星河與金色大道符文，百丈法則金光天橋橫跨殿中、兩側八十一根星辰巨柱, action: 慕容玥渺小地站在殿中央、僵住, dialogue: [], prompt: ""}
+          - {id: 1-1-3, shot: 中景, chars: [星辰巨柱], scene: 柱身映出御劍斬星的古界、高樓鐵獸都市、巨龍遮天的蠻荒魔域, action: 各色世界幻象在柱上流轉, dialogue: [], prompt: ""}
+          - {id: 1-1-4, shot: 近景, chars: [慕容玥], scene: 大殿, action: 微張著唇、胸口起伏, dialogue: [{who: 慕容玥, t: 說, text: 這不是青玄界的力量。這座大殿，莫非是統御諸天萬界的無上神殿？}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 近景, chars: [顧淵], scene: 大殿, action: 負手而立、嘴角揚起得意, dialogue: [{who: 顧淵, t: 心聲, text: 嗯，很好，逼格總算在她面前挽回一百分了。}], prompt: ""}
+          - {id: 1-2-2, shot: 特寫, chars: [慕容玥], scene: 眼瞳裡映著星辰巨柱，閃著資深會計師的光, action: 嘴唇無聲快速翕動, dialogue: [], prompt: ""}
+          - {id: 1-2-3, shot: 近景, chars: [慕容玥], scene: 大殿, action: 倒吸一口涼氣、指著柱子, dialogue: [{who: 慕容玥, t: 說, text: 星辰玄鐵混了混沌母金，蝕刻三萬道失傳神紋。按拍賣行市價拆下來稱斤賣，光這根柱子就值一千萬個落霞仙城。}], prompt: ""}
+          - {id: 1-2-4, shot: 特寫, chars: [顧淵], scene: 大殿, action: 高人微笑啪地碎一地、扶額, dialogue: [{who: 顧淵, t: 說, text: 妳進神域第一件事，居然是估算拆遷變現價值？這是鎮壓諸天的大道神殿，不是論斤批發的建材市場。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 近景, chars: [慕容玥], scene: 大殿, action: 臉頰一熱、隨即挺起胸膛眼睛亮晶晶, dialogue: [{who: 慕容玥, t: 說, text: 尊主此言差矣。連一根柱子都奢華到這地步，才體現出您財大氣粗、深不可測啊。}], prompt: ""}
+          - {id: 1-3-2, shot: 近景, chars: [顧淵], scene: 大殿, action: 被逗樂、搖頭失笑, dialogue: [{who: 顧淵, t: 說, text: 行了，別算柱子了。回頭真缺錢，我摳一塊牆皮給妳當零花。}], prompt: ""}
+          - {id: 1-3-3, shot: 全景, chars: [顧淵, 慕容玥], scene: 大殿深處，遠處半毀古閣樓的輪廓, action: 顧淵抬手指向殿深處, dialogue: [{who: 顧淵, t: 說, text: 不過參觀之前，妳帶來的那塊黑石頭，似乎有些迫不及待了。}], prompt: ""}
+
+  - sec: 2
+    title: 古玉歸位，天機重開
+    pages:
+      - page: 4
+        panels:
+          - {id: 2-4-1, shot: 特寫, chars: [顧淵], scene: 袖口急促嗡鳴發光, action: 黑玉掙動欲出, dialogue: [], prompt: ""}
+          - {id: 2-4-2, shot: 全景, chars: [], scene: 大殿，一道漆黑流光劃過半空, action: 殘月古玉自袖中衝出直飛左側半毀閣樓, dialogue: [], prompt: ""}
+          - {id: 2-4-3, shot: 仰視, chars: [], scene: 半毀古閣樓，門楣三個太古神文「天機閣」, action: 古玉嵌進裂痕滿佈的星盤基座缺口, dialogue: [{who: 旁白, t: 旁白, text: 哢噠——嗡！}], prompt: ""}
+          - {id: 2-4-4, shot: 全景, chars: [], scene: 天機閣爆出紫金神光，裂縫與斑駁迅速癒合, action: 第一層輪廓凝實、星盤轟隆轉動, dialogue: [], prompt: ""}
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 中景, chars: [靈素], scene: 天機閣階梯前，星光中浮現, action: 靈素雙手捧微光玉冊、瞥一眼星盤, dialogue: [{who: 靈素, t: 說, text: 恭喜樓主，天機閣一層核心動力星盤總算插上電源了。以後推演諸天坐標，不用再靠手搖發電。}], prompt: ""}
+          - {id: 2-5-2, shot: 近景, chars: [顧淵], scene: 大殿，傳音虛線框, action: 嘴角抽動、咬牙回嘴, dialogue: [{who: 顧淵, t: 心聲, text: 有外人在呢，給老闆留點面子會死啊？}], prompt: ""}
+          - {id: 2-5-3, shot: 中景, chars: [靈素, 慕容玥], scene: 天機閣前, action: 靈素朝目瞪口呆的慕容玥頷首、素手一揚, dialogue: [{who: 靈素, t: 說, text: 既為樓主帶回陣盤核心，便有大功於萬界樓。大道垂青，洗髓賜福。}], prompt: ""}
+          - {id: 2-5-4, shot: 全景仰視, chars: [慕容玥], scene: 天機閣頂降下一道液態黃金般的大道靈輝罩住她, action: 她閉眼昂首、衣袂飛揚, dialogue: [], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 近景, chars: [慕容玥], scene: 金色靈輝中，暗傷化成點點黑氣散出體外, action: 神情由痛楚轉為舒展, dialogue: [], prompt: ""}
+          - {id: 2-6-2, shot: 特寫, chars: [慕容玥], scene: 腳下一圈氣浪向外散開, action: 築基瓶頸清脆碎裂、氣息一路攀升, dialogue: [{who: 旁白, t: 旁白, text: 築基初期圓滿，築基中期，築基中期巔峰……}], prompt: ""}
+          - {id: 2-6-3, shot: 近景, chars: [慕容玥], scene: 金光散去，她低頭看隱隱透寶光的雙手, action: 怔怔出神, dialogue: [{who: 慕容玥, t: 心聲, text: 三年苦修，抵不過人家神殿裡一道光柱半盞茶的功夫。}], prompt: ""}
+          - {id: 2-6-4, shot: 中景, chars: [顧淵, 慕容玥], scene: 大殿, action: 顧淵遞過乾淨絲帕、笑容溫和, dialogue: [{who: 顧淵, t: 說, text: 傷養好了，修為也順手幫妳提上來了。明天一早咱們殺回仙城討債，走，我帶妳去風月苑挑間安靜的廂房。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 特寫, chars: [慕容玥], scene: 大殿, action: 接過絲帕、凝視著他、心防動搖, dialogue: [{who: 慕容玥, t: 心聲, text: 沒要血誓，沒提條件，連半句索取回報的話都沒有。}], prompt: ""}
+          - {id: 2-7-2, shot: 全景, chars: [顧淵, 慕容玥], scene: 大殿金光天橋上，兩道背影並肩走向風月苑方向, action: 並肩遠去, dialogue: [], prompt: ""}
+
+  - sec: 3
+    title: 風月宛內，理性知恩
+    pages:
+      - page: 8
+        # 本節與下節為親密戲，只用霧氣、燭光、手與門板暗示
+        panels:
+          - {id: 3-8-1, shot: 全景, chars: [], scene: 風月苑，仙泉潺潺、蘭花幽香的溫潤霧氣瀰漫, action: 夜色庭院、雕花廂房窗透出紅燭暖光, dialogue: [], prompt: ""}
+          - {id: 3-8-2, shot: 中景, chars: [顧淵], scene: 廂房內閣，紅燭、雕花屏風、雪白狐裘軟榻, action: 顧淵把幾瓶丹藥放在桌案上、轉身要走, dialogue: [{who: 顧淵, t: 說, text: 這間廂房的聚靈陣與地脈仙泉相連，妳今晚好好睡。有什麼需要，喚一聲就行。}], prompt: ""}
+          - {id: 3-8-3, shot: 近景, chars: [慕容玥], scene: 廂房，門邊, action: 她輕喚，嗓音比大殿裡軟三分, dialogue: [{who: 慕容玥, t: 說, text: 尊主。}], prompt: ""}
+          - {id: 3-8-4, shot: 特寫, chars: [慕容玥], scene: 雕花木門, action: 她反手合上門、哢噠一聲, dialogue: [{who: 慕容玥, t: 說, text: 缺什麼？缺一個能陪我暖床的合夥人呀。}], prompt: ""}
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 近景, chars: [顧淵, 慕容玥], scene: 廂房門邊，暖光, action: 慕容玥步步逼近、顧淵背靠門板；她的指尖停在他腰間月白玉帶活結上, dialogue: [], prompt: ""}
+          - {id: 3-9-2, shot: 特寫, chars: [顧淵], scene: 廂房, action: 耳根發熱、一手按住她的手、苦笑, dialogue: [{who: 顧淵, t: 說, text: 等等。咱們說好萬界樓不興恩惠逼迫、肉償抵債那一套。別覺得受了賜福，就非得拿自己來報恩。}], prompt: ""}
+          - {id: 3-9-3, shot: 近景, chars: [慕容玥], scene: 廂房, action: 噗嗤笑出聲、仰頭, dialogue: [{who: 慕容玥, t: 說, text: 誰跟你報恩了？虧本的買賣不做，看不上眼的男人更不碰。}], prompt: ""}
+          - {id: 3-9-4, shot: 特寫, chars: [顧淵, 慕容玥], scene: 兩人十指緊扣的特寫，暖光, action: 她一根根掰開他按住自己的手指、十指相扣, dialogue: [{who: 慕容玥, t: 說, text: 你救我時沒有居高臨下，我跪下自賣，你把我扶起來。這麼好的男人，我不趁現在蓋個章，被哪個妖豔賤貨搶走了找誰哭去？}], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 近景, chars: [顧淵], scene: 廂房, action: 哭笑不得挑眉, dialogue: [{who: 顧淵, t: 說, text: 所以，妳這不是報恩，是趁火打劫？}], prompt: ""}
+          - {id: 3-10-2, shot: 特寫, chars: [慕容玥], scene: 廂房，眼波如絲, action: 抬手勾住他的脖頸、笑得明豔張揚, dialogue: [{who: 慕容玥, t: 說, text: 這叫個人追加投資，投出去就不打算撤資。夫君，這筆連本帶利的買賣，你到底接不接嘛？}], prompt: ""}
+          - {id: 3-10-3, shot: 特寫, chars: [顧淵], scene: 廂房, action: 低笑一聲、不再推拒, dialogue: [{who: 顧淵, t: 說, text: 少東家都親自送上門逼簽合約了，本座再不蓋章，豈不是不給面子？}], prompt: ""}
+          - {id: 3-10-4, shot: 全景, chars: [], scene: 廂房窗外，紅燭光暈被輕紗帳漸漸遮住，窗外霧氣與星河, action: 場景切換，僅留搖曳燭光與窗影, dialogue: [], prompt: ""}
+
+  - sec: 4
+    title: 水乳交融，商道玄印
+    pages:
+      - page: 11
+        # 暗示手法：帷幔、燭火、星河、金光，不出現身體
+        panels:
+          - {id: 4-11-1, shot: 特寫, chars: [], scene: 軟榻輕紗幔帳無風自動，層層垂落遮住燭火, action: 一件月白長袍與一件素色羅裙落在地上, dialogue: [], prompt: ""}
+          - {id: 4-11-2, shot: 特寫, chars: [慕容玥], scene: 帷幔暖光，只見她髮梢與泛紅的耳垂, action: 把臉埋向對方頸窩、聲音細若蚊吶, dialogue: [{who: 慕容玥, t: 說, text: 夫、夫君……慢點……}], prompt: ""}
+          - {id: 4-11-3, shot: 近景, chars: [顧淵], scene: 帷幔外側剪影，暖光, action: 他放緩動作、聲音含笑, dialogue: [{who: 顧淵, t: 說, text: 剛才不是說要連本帶利收回來嗎？怎麼這會兒氣勢弱了？}], prompt: ""}
+          - {id: 4-11-4, shot: 近景, chars: [慕容玥], scene: 帷幔剪影, action: 咬著下唇強撐、嘴硬, dialogue: [{who: 慕容玥, t: 說, text: 誰氣勢弱了。我這叫戰略性試探，你少得意。}], prompt: ""}
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 特寫, chars: [], scene: 紅燭高燒的燭火特寫，燭淚滴落, action: 紅燭靜靜燃燒, dialogue: [{who: 旁白, t: 旁白, text: 紅燭高燒，暖帳生春。}], prompt: ""}
+          - {id: 4-12-2, shot: 全景, chars: [], scene: 帷幔內淡金靈光與紫金商道氣運交融、化作無數細碎光點盤旋, action: 光點圍繞軟榻上升, dialogue: [{who: 旁白, t: 旁白, text: 丹田深處，《太上玄奼真經》自行運轉。沒有強迫，沒有算計，只有兩顆心交付彼此。}], prompt: ""}
+          - {id: 4-12-3, shot: 特寫, chars: [顧淵], scene: 掌心，一枚玄奧古樸的金色玄印悄然成形, action: 玄印一閃即逝沒入丹田, dialogue: [], prompt: ""}
+          - {id: 4-12-4, shot: 遠景, chars: [], scene: 風月苑窗外，星河流轉，仙泉霧氣輕升, action: 窗外夜色寧靜、急風驟雨漸漸平息, dialogue: [], prompt: ""}
+
+  - sec: 5
+    title: 枕畔溫存，殺伐之謀
+    pages:
+      - page: 13
+        panels:
+          - {id: 5-13-1, shot: 近景, chars: [慕容玥, 顧淵], scene: 軟榻，雪白狐裘蓋到肩，暖光, action: 慕容玥趴在顧淵胸前、臉頰潮紅、手指在他胸口畫圈（狐裘遮住） , dialogue: [{who: 顧淵, t: 說, text: 還累不累？}], prompt: ""}
+          - {id: 5-13-2, shot: 特寫, chars: [慕容玥], scene: 軟榻, action: 懶洋洋嘟囔、眼裡冒出財迷小火苗, dialogue: [{who: 慕容玥, t: 說, text: 累啊，骨頭都快被你拆散了。不過明天一早也得準時起床，我已經把回仙城要收的帳單全列好了。}], prompt: ""}
+          - {id: 5-13-3, shot: 近景, chars: [慕容玥], scene: 軟榻，狐裘拉到肩, action: 撐起半邊身子、掰著指頭算帳, dialogue: [{who: 慕容玥, t: 說, text: 首先二叔慕容博，吃裡扒外，三張三十萬的陣盤損失得從他私庫裡抄出來補上。}], prompt: ""}
+          - {id: 5-13-4, shot: 近景, chars: [慕容玥, 顧淵], scene: 軟榻, action: 慕容玥伸手比三，顧淵忍笑, dialogue: [{who: 慕容玥, t: 說, text: 其次，黑煞老祖要連本帶利吐出十倍醫藥費，再把金丹留下來當紀念品。}, {who: 顧淵, t: 說, text: 金丹當紀念品，這個要價有點狠。}], prompt: ""}
+      - page: 14
+        panels:
+          - {id: 5-14-1, shot: 近景, chars: [慕容玥], scene: 軟榻, action: 咬牙切齒、眼神閃亮, dialogue: [{who: 慕容玥, t: 說, text: 最後是那些趁火打劫上門逼債的世家。我非讓他們跪在大廳裡，把吃進去的靈石加倍吐出來。}], prompt: ""}
+          - {id: 5-14-2, shot: 中景, chars: [顧淵], scene: 軟榻, action: 大笑、把她按回懷裡拍背, dialogue: [{who: 顧淵, t: 說, text: 好，都聽合夥人的。師尊和清虛也會一起去撐場子。誰敢不交錢，我們就關門放仙尊。}], prompt: ""}
+          - {id: 5-14-3, shot: 特寫, chars: [慕容玥], scene: 軟榻, action: 甜膩地往他懷裡拱、找舒服姿勢, dialogue: [{who: 慕容玥, t: 說, text: 夫君你真好。等收回仙城商道大權，整個東華的靈石都歸你管，也歸我花。}], prompt: ""}
+          - {id: 5-14-4, shot: 近景, chars: [靈素], scene: 雕花屏風外，隔著薄紗的白衣剪影, action: 屏風外傳來一聲輕咳, dialogue: [{who: 靈素, t: 說, text: 咳。}], prompt: ""}
+      - page: 15
+        panels:
+          - {id: 5-15-1, shot: 近景, chars: [慕容玥], scene: 軟榻, action: 嚇一跳、把狐裘拉到下巴、臉紅得像熟蘋果, dialogue: [], prompt: ""}
+          - {id: 5-15-2, shot: 近景, chars: [顧淵], scene: 軟榻, action: 翻白眼、不用看也知道是誰, dialogue: [], prompt: ""}
+          - {id: 5-15-3, shot: 中景, chars: [靈素], scene: 屏風薄紗外，淡藍細框, action: 靈素播報腔、毫無波瀾, dialogue: [{who: 靈素, t: 說, text: 依樓規例行結算：兩位進行了和諧高效的陰陽道侶共鳴，萬界樓修復度增加萬分之一，累計萬分之七，即百分之零點零七。}], prompt: ""}
+          - {id: 5-15-4, shot: 近景, chars: [靈素], scene: 屏風薄紗外, action: 面無表情報特權, dialogue: [{who: 靈素, t: 說, text: 樓主凝聚萬界商道玄印，對諸天氣運與財源流向具備絕對感知力。慕容道侶獲得初階跨界商貿特權，可調動珍寶閣基礎資源。}], prompt: ""}
+      - page: 16
+        panels:
+          - {id: 5-16-1, shot: 近景, chars: [靈素], scene: 屏風薄紗外, action: 聲音微微一沉、補刀, dialogue: [{who: 靈素, t: 說, text: 另有一事：兩位太熱情，把風月苑仙泉水溫燒高三度，損耗兩塊中品靈石的陣法維護費。明天從千寶商樓營業額自動扣款，不謝。}], prompt: ""}
+          - {id: 5-16-2, shot: 全景, chars: [靈素], scene: 屏風外, action: 白衣身影唰地消失, dialogue: [], prompt: ""}
+          - {id: 5-16-3, shot: 近景, chars: [慕容玥, 顧淵], scene: 軟榻，狐裘遮擋, action: 慕容玥氣呼呼把枕頭砸向屏風、又撲在顧淵胸口咯咯笑, dialogue: [{who: 慕容玥, t: 說, text: 夫君，你這樓靈怎麼比我還會記帳？連兩塊中品靈石都要算進成本。}], prompt: ""}
+          - {id: 5-16-4, shot: 特寫, chars: [顧淵], scene: 軟榻, action: 抱緊笑得發抖的人、嘆氣, dialogue: [{who: 顧淵, t: 說, text: 沒辦法，家裡有個比我還摳門的管家婆。咱們明天可得多搶幾家世家，不然連仙泉熱水費都付不起了。}], prompt: ""}

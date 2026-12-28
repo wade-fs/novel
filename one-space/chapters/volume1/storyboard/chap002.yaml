@@ -1,0 +1,127 @@
+# 第二章　陰陽初生，道胎重塑 — 分鏡
+# 原文：chapters/volume1/chap002.md（五節，對應插圖 01-002-01～05）
+# 親密段落（第二、三節）只用霧氣、屏風、手、光、窗外暗示，不畫露骨內容
+# dialogue 的 t：說／心聲／旁白　prompt 留空
+
+chapter: 2
+source: chapters/volume1/chap002.md
+sections:
+
+  - sec: 1
+    title: 太微靈閣，素心微瀾
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 全景, chars: [顧淵, 柳清虛], scene: 太微清虛閣門內，雲紋木門推開，清冽靈泉水氣撲面，乳白靈霧溫泉池、軟玉長榻、素淨屏風, action: 兩人站在門檻，顧淵環顧, dialogue: [{who: 顧淵, t: 心聲, text: 這器靈嘴上嫌棄得要命，動起手來倒挺周到。}], prompt: ""}
+          - {id: 1-1-2, shot: 中景, chars: [柳清虛], scene: 池邊三步遠，案几上疊好的素色道袍與傷藥, action: 她像被定身一樣剎住腳，目光落在雪白絲衾的長榻上, dialogue: [], prompt: ""}
+          - {id: 1-1-3, shot: 特寫, chars: [柳清虛], scene: 同上, action: 臉頰到耳垂一路紅透、強撐大師姐架子, dialogue: [], prompt: ""}
+          - {id: 1-1-4, shot: 近景, chars: [顧淵], scene: 同上, action: 遞台階、手指向屏風, dialogue: [{who: 顧淵, t: 說, text: 大師姐，妳肩上火毒還在滲血。先去屏風後泡泡靈泉、換件乾淨衣服吧。我在外面等妳。}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 中景, chars: [柳清虛, 顧淵], scene: 池邊, action: 她突然停步轉頭，神情嚴肅像在請教劍法, dialogue: [{who: 柳清虛, t: 說, text: 稍後運轉《太上玄奼真經》時，需不需要先把頭髮綁起來？}], prompt: ""}
+          - {id: 1-2-2, shot: 特寫, chars: [顧淵], scene: 同上, action: 正要去拿茶壺，手一抖、茶壺蓋鏗地一響, dialogue: [{who: 顧淵, t: 說, text: ……什麼？}], prompt: ""}
+          - {id: 1-2-3, shot: 近景, chars: [柳清虛], scene: 同上, action: 認真解釋, dialogue: [{who: 柳清虛, t: 說, text: 我怕待會兒動靜太大，頭髮散開，會纏到劍柄，或者你的脖子。}], prompt: ""}
+          - {id: 1-2-4, shot: 近景, chars: [顧淵], scene: 同上, action: 捂嘴嗆咳、哭笑不得, dialogue: [{who: 顧淵, t: 說, text: 劍先放桌上，咱們不帶武器上場。頭髮妳怎麼舒服怎麼來，真的不用這麼緊張。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 特寫, chars: [柳清虛], scene: 同上, action: 立刻反駁、耳根紅得藏不住, dialogue: [{who: 柳清虛, t: 說, text: 我沒有緊張。我只是為了確保青雲觀大計萬無一失，事前做好萬全準備。}], prompt: ""}
+          - {id: 1-3-2, shot: 全景, chars: [柳清虛], scene: 屏風後霧氣氤氳，只見剪影與水聲, action: 她轉身走進屏風後方, dialogue: [], prompt: ""}
+          - {id: 1-3-3, shot: 中景, chars: [顧淵], scene: 屏風外紫檀木椅，茶壺自動滾沸冒白氣, action: 他坐著看茶壺、搖頭失笑, dialogue: [{who: 顧淵, t: 心聲, text: 這姑娘對外殺伐果決，私底下像個剛上考場的優等生，連頭髮會不會纏到脖子都要先做風險評估。}], prompt: ""}
+          - {id: 1-3-4, shot: 近景, chars: [顧淵], scene: 同上, action: 抬頭、眼神微亮, dialogue: [], prompt: ""}
+      - page: 4
+        panels:
+          - {id: 1-4-1, shot: 全景, chars: [柳清虛], scene: 屏風旁，霧氣散去，柔光, action: 她換上月白素紗長裙、青玉簪挽髮、幾縷濕發貼頸，左肩素紗透淡淡粉紅, dialogue: [], prompt: ""}
+          - {id: 1-4-2, shot: 中景, chars: [柳清虛], scene: 軟玉長榻前, action: 她低頭看自己赤足、再抬眼，深吸一口氣, dialogue: [], prompt: ""}
+          - {id: 1-4-3, shot: 近景, chars: [柳清虛], scene: 同上, action: 像下達軍令般重重點頭, dialogue: [{who: 柳清虛, t: 說, text: 顧樓主，我準備好了。開始吧。}], prompt: ""}
+
+  - sec: 2
+    title: 解帶撫傷，寒泉化暖
+    pages:
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 中景, chars: [顧淵, 柳清虛], scene: 長榻邊，柔和暖光, action: 顧淵在榻邊坐下，先探她左肩脈象, dialogue: [], prompt: ""}
+          - {id: 2-5-2, shot: 特寫, chars: [顧淵, 柳清虛], scene: 他的指尖碰到她肩上，只見手與肩線, action: 她輕輕一顫、繃得像拉滿的弓, dialogue: [{who: 顧淵, t: 說, text: 放鬆點。妳繃這麼緊，待會兒靈氣進不去。}], prompt: ""}
+          - {id: 2-5-3, shot: 近景, chars: [顧淵], scene: 同上, action: 認真說明, dialogue: [{who: 顧淵, t: 說, text: 火毒已經滲進經脈。我得用《太上玄奼真經》第一縷純陽氣息把它逼出來。}], prompt: ""}
+          - {id: 2-5-4, shot: 特寫, chars: [柳清虛], scene: 同上, action: 咬唇閉眼，輕輕點頭, dialogue: [{who: 柳清虛, t: 說, text: 嗯。}], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 特寫, chars: [顧淵], scene: 他的手指與她領口繫帶，畫面只取手部與衣料, action: 手指輕挑繫帶, dialogue: [], prompt: ""}
+          - {id: 2-6-2, shot: 近景, chars: [柳清虛], scene: 她的左肩以素紗與長髮遮住大半，只見肩頭焦紅掌印與黑紅火毒紋路, action: 火毒紋路還在往鎖骨下鑽, dialogue: [{who: 顧淵, t: 說, text: 王騰這混蛋，下手真黑。}], prompt: ""}
+          - {id: 2-6-3, shot: 中景, chars: [顧淵, 柳清虛], scene: 紫金純陽氣機自他掌心流向她肩頭，微光, action: 顧淵凝神渡氣, dialogue: [{who: 柳清虛, t: 說, text: 唔……！}], prompt: ""}
+          - {id: 2-6-4, shot: 特寫, chars: [柳清虛], scene: 肩頭火毒遇光蒸發，滋滋白煙, action: 黑紅紋路散去, dialogue: [{who: 旁白, t: 旁白, text: 像冬日剛曬透的被褥，溫潤醇厚。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 近景, chars: [柳清虛], scene: 靈泉水霧、暖光, action: 睫毛顫動睜眼、雙頰泛紅, dialogue: [{who: 柳清虛, t: 說, text: 顧淵……我體內的靈力好像自己動起來了。好熱。}], prompt: ""}
+          - {id: 2-7-2, shot: 特寫, chars: [顧淵], scene: 同上, action: 看著她信任的眼睛，心頭一跳, dialogue: [], prompt: ""}
+          - {id: 2-7-3, shot: 中景, chars: [顧淵, 柳清虛], scene: 長榻旁，窗外月光與靈霧, action: 他低聲湊近她耳邊，畫面取側影, dialogue: [{who: 顧淵, t: 說, text: 別怕，這才剛開始。接下來，交給我。}], prompt: ""}
+
+  - sec: 3
+    title: 玄奼交泰，水火既濟
+    pages:
+      - page: 8
+        # 親密段落：全程只用象徵與場景切換
+        panels:
+          - {id: 3-8-1, shot: 特寫, chars: [], scene: 紫金電光在半空炸開，化作細碎星火, action: 以光暗示兩人初吻, dialogue: [], prompt: ""}
+          - {id: 3-8-2, shot: 全景, chars: [顧淵, 柳清虛], scene: 長榻周圍白色紗帳垂落，兩人只見剪影, action: 帳影之中人影相依, dialogue: [], prompt: ""}
+          - {id: 3-8-3, shot: 特寫, chars: [], scene: 青玉簪落在絲衾上，長髮散開的一角, action: 以物件暗示, dialogue: [{who: 旁白, t: 旁白, text: 二十二年清修裡，第一次。}], prompt: ""}
+          - {id: 3-8-4, shot: 近景, chars: [], scene: 兩隻手十指相扣、按在雪白絲衾上, action: 只取手部特寫, dialogue: [{who: 顧淵, t: 說, text: 剛才不是還說要確保青雲觀大計萬無一失嗎？}], prompt: ""}
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 近景, chars: [柳清虛], scene: 紗帳外緣，只露出她羞惱的臉與紅透的耳根, action: 羞惱瞪人, dialogue: [{who: 柳清虛, t: 說, text: 你……閉嘴！}], prompt: ""}
+          - {id: 3-9-2, shot: 中景, chars: [顧淵], scene: 同上，只露出笑意與肩頭淺淺紅痕, action: 壞笑、肩上一道小小齒印, dialogue: [{who: 顧淵, t: 說, text: 好好好，不說了。專心辦正事。}], prompt: ""}
+          - {id: 3-9-3, shot: 全景, chars: [], scene: 太微清虛閣整體外觀，窗內只透出紫金光暈，窗外星空, action: 鏡頭拉到閣外，光芒漸盛, dialogue: [], prompt: ""}
+          - {id: 3-9-4, shot: 特寫, chars: [], scene: 紫金道紋流轉，化作一朵虛幻陰陽青蓮, action: 青蓮綻放，映亮整座靈閣, dialogue: [{who: 旁白, t: 旁白, text: 水火交融，神聖又旖旎。}], prompt: ""}
+
+  - sec: 4
+    title: 道基重塑，金丹異象
+    pages:
+      - page: 10
+        panels:
+          - {id: 4-10-1, shot: 全景, chars: [], scene: 靈閣內霧氣散去，旖旎氣息換成清越道韻，一道龍吟般的光自帳內升起, action: 道音轟鳴, dialogue: [{who: 旁白, t: 旁白, text: 嗡——！}], prompt: ""}
+          - {id: 4-10-2, shot: 特寫, chars: [柳清虛], scene: 腦海意象，丹田內萬年藍冰雕成的九層無瑕蓮台，甘霖垂落、先天紫氣, action: 道台蛻變、瓶頸如紙糊碎裂, dialogue: [{who: 旁白, t: 旁白, text: 築基圓滿。}], prompt: ""}
+          - {id: 4-10-3, shot: 近景, chars: [柳清虛], scene: 她丹田上空，九色交織的虛幻丹影, action: 九色丹影隱隱凝出, dialogue: [{who: 旁白, t: 旁白, text: 半步金丹。}], prompt: ""}
+          - {id: 4-10-4, shot: 中景, chars: [柳清虛], scene: 紗帳內，肩頭以絲衾遮住, action: 吐出一口濁氣、長髮無風自動、握拳感受靈力, dialogue: [{who: 柳清虛, t: 說, text: 這就是……無瑕水靈道胎嗎？}], prompt: ""}
+      - page: 11
+        panels:
+          - {id: 4-11-1, shot: 特寫, chars: [柳清虛], scene: 腦中想像，王騰與四名家奴被一道劍氣連人帶盾劈成兩半的剪影, action: 她眼神冷冽的小想像格, dialogue: [], prompt: ""}
+          - {id: 4-11-2, shot: 中景, chars: [顧淵, 柳清虛], scene: 長榻，顧淵靠在榻邊披著月白長袍、慵懶帶笑, action: 她回神，發現自己趴在他身旁、手還抓著他衣襟, dialogue: [{who: 顧淵, t: 說, text: 恭喜大師姐，重塑無瑕道胎，一步登天，跨入半步金丹。}], prompt: ""}
+          - {id: 4-11-3, shot: 全景, chars: [柳清虛], scene: 長榻上，雪白絲衾被她扯起, action: 她騰地坐起，手忙腳亂把自己裹成一隻蠶寶寶，只露一顆紅透的腦袋, dialogue: [], prompt: ""}
+          - {id: 4-11-4, shot: 近景, chars: [柳清虛], scene: 同上, action: 強裝鎮定轉開視線, dialogue: [{who: 柳清虛, t: 說, text: 你、你呢？你沒什麼不舒服吧？}], prompt: ""}
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 中景, chars: [顧淵], scene: 榻邊，他已披好月白長袍、盤膝坐起, action: 伸懶腰感受體內變化、滿意地笑, dialogue: [{who: 顧淵, t: 說, text: 舒服得很。}], prompt: ""}
+          - {id: 4-12-2, shot: 特寫, chars: [顧淵], scene: 腦海意象，丹田紫金氣海, action: 洗筋伐髓，踏入引氣築基, dialogue: [{who: 旁白, t: 旁白, text: 引氣築基。}], prompt: ""}
+          - {id: 4-12-3, shot: 近景, chars: [柳清虛], scene: 絲衾裹成粽子，只露一雙眼睛偷瞄, action: 被逗得瞪人，眼神毫無殺氣、帶嬌嗔, dialogue: [{who: 顧淵, t: 說, text: 倒是大師姐，裹得跟剛出籠的肉包一樣，待會兒怎麼穿衣服啊？}, {who: 柳清虛, t: 說, text: 要你管！轉過去，不准偷看。}], prompt: ""}
+          - {id: 4-12-4, shot: 中景, chars: [顧淵], scene: 背對長榻，整理腰帶, action: 笑著轉身、嘴角壓不住, dialogue: [{who: 顧淵, t: 心聲, text: 這趟開局，血賺。}], prompt: ""}
+
+  - sec: 5
+    title: 溫存立誓，劍指青玄
+    pages:
+      - page: 13
+        panels:
+          - {id: 5-13-1, shot: 中景, chars: [柳清虛, 顧淵], scene: 閣內，窸窣穿衣聲後，晨光般的柔光, action: 她衣冠整齊走到他身旁，臉頰殘留薄紅, dialogue: [], prompt: ""}
+          - {id: 5-13-2, shot: 近景, chars: [柳清虛], scene: 同上, action: 神色認真、眸中多一絲溫柔, dialogue: [{who: 柳清虛, t: 說, text: 這次真的謝謝你。若沒有你與這部真經，我不僅救不了青雲觀，自己恐怕也已化作斷崖下的白骨。}], prompt: ""}
+          - {id: 5-13-3, shot: 特寫, chars: [顧淵, 柳清虛], scene: 他伸手把她一縷碎髮挽到耳後, action: 她沒躲，耳根微熱, dialogue: [{who: 顧淵, t: 說, text: 咱們是平等合作的夥伴。妳的人，還有妳的青雲觀，我顧淵都罩定了。}], prompt: ""}
+          - {id: 5-13-4, shot: 近景, chars: [柳清虛], scene: 同上, action: 點頭立誓, dialogue: [{who: 柳清虛, t: 說, text: 好。從今日起，我柳清虛的命是你的。}], prompt: ""}
+      - page: 14
+        panels:
+          - {id: 5-14-1, shot: 近景, chars: [柳清虛], scene: 同上, action: 話鋒一轉，恢復天然呆神色, dialogue: [{who: 柳清虛, t: 說, text: 回青雲觀之後，你在我師弟師妹面前，能不能稍微收斂那種不正經的說話方式？陸遠憨厚，聽不懂，我怕他以為我帶了個登徒子回山門。}], prompt: ""}
+          - {id: 5-14-2, shot: 中景, chars: [顧淵], scene: 同上, action: 挑眉雙手抱胸, dialogue: [{who: 顧淵, t: 說, text: 那叫幽默感！妳師弟師妹見了我這張風度翩翩的臉，只會覺得妳眼光真好。}], prompt: ""}
+          - {id: 5-14-3, shot: 近景, chars: [柳清虛], scene: 同上, action: 上下打量他，竟誠實點頭, dialogue: [{who: 柳清虛, t: 說, text: 臉確實不錯，這股深不可測的氣息也挺像世外高人的。}], prompt: ""}
+          - {id: 5-14-4, shot: 特寫, chars: [柳清虛], scene: 同上，顧淵在旁剛要擺背手姿勢, action: 冷不丁補刀、表情不變, dialogue: [{who: 柳清虛, t: 說, text: 前提是你別開口講幹話。}], prompt: ""}
+      - page: 15
+        panels:
+          - {id: 5-15-1, shot: 特寫, chars: [顧淵], scene: 同上, action: 表情僵住、省略號框, dialogue: [{who: 顧淵, t: 說, text: ……}, {who: 顧淵, t: 心聲, text: 這絕對是跟靈素那個毒舌器靈待太久被傳染了。}], prompt: ""}
+          - {id: 5-15-2, shot: 中景, chars: [靈素], scene: 太微清虛閣木門自己吱呀打開，大殿冷青光線, action: 她抱臂倚在門框上、面無表情、眼神像看戲看到飽, dialogue: [{who: 靈素, t: 說, text: 溫存完了？衣服穿好了？恭喜樓主，與第一位有緣人完成陰陽交泰。}], prompt: ""}
+          - {id: 5-15-3, shot: 全景, chars: [靈素, 顧淵, 柳清虛], scene: 大殿中央破爛高台亮起紫金光柱，裂縫的地板癒合巴掌大一塊, action: 靈素指向半空, dialogue: [{who: 靈素, t: 說, text: 萬界樓修復度增加萬分之一，累計萬分之一，也就是百分之零點零一。}], prompt: ""}
+          - {id: 5-15-4, shot: 特寫, chars: [顧淵], scene: 同上, action: 差點一腳踩空、驚恐, dialogue: [{who: 顧淵, t: 說, text: 百分之零點零一？！妳這是要我老命嗎？！}], prompt: ""}
+      - page: 16
+        panels:
+          - {id: 5-16-1, shot: 近景, chars: [靈素], scene: 大殿, action: 懶洋洋揮手、一道紫金流光飛向顧淵眉心, dialogue: [{who: 靈素, t: 說, text: 越往後遇見氣運越強的道侶，修復度給得越多，別急著嚎。別說我沒發你工資，第一項基礎特權【萬化破妄真視】已解鎖。}], prompt: ""}
+          - {id: 5-16-2, shot: 特寫, chars: [顧淵], scene: 眉心紫金光閃，視野中靈氣流動軌跡如光絲, action: 雙眼一清, dialogue: [], prompt: ""}
+          - {id: 5-16-3, shot: 全景, chars: [靈素, 顧淵, 柳清虛], scene: 零一號青銅門光幕穩定成水波門，青光映照, action: 靈素指門, dialogue: [{who: 靈素, t: 說, text: 零一號青銅門已定錨青玄界・青雲觀後山斷崖。隨時可以出發，回去收拾那群不長眼的反派。}], prompt: ""}
+          - {id: 5-16-4, shot: 近景, chars: [柳清虛], scene: 腰間重新凝聚的水靈長劍，眼底如霜劍意, action: 握劍堅定, dialogue: [{who: 柳清虛, t: 說, text: 顧淵，我們走。}], prompt: ""}
+      - page: 17
+        panels:
+          - {id: 5-17-1, shot: 全景, chars: [顧淵, 柳清虛, 靈素], scene: 大殿青銅光門前, action: 顧淵整衣領並肩上前、自信張揚地笑, dialogue: [{who: 顧淵, t: 說, text: 走著！讓東華王氏看看，什麼叫真正的絕望。}], prompt: ""}
+          - {id: 5-17-2, shot: 遠景, chars: [顧淵, 柳清虛], scene: 兩道背影踏入水波光門，光門吞沒身形, action: 並肩消失在門中, dialogue: [], prompt: ""}

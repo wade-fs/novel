@@ -1,0 +1,118 @@
+# 第五章　斬使立威，謀定七日 — 分鏡
+# 原文：chapters/volume1/chap005.md（五節）
+# 角色：characters.yaml、_new_characters_A.yaml　畫風與欄位：style.yaml
+# dialogue 的 t：說／心聲／旁白　prompt 留空
+
+chapter: 5
+source: chapters/volume1/chap005.md
+sections:
+
+  - sec: 1
+    title: 斷路之戰，半步金丹顯鋒芒
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 全景, chars: [王大, 王家家奴, 青雲觀小弟子], scene: 青雲山腳官道隘口，晨霧，兩塊半人高青石擋路，野火烤山雞, action: 四名赤紅執事袍築基修士翹腳烤雞、家奴翻撿翻倒的獨輪車、靈米撒一地, dialogue: [], prompt: ""}
+          - {id: 1-1-2, shot: 近景, chars: [青雲觀小弟子, 王家家奴], scene: 草叢邊, action: 兩個十二三歲小弟子抱頭縮著、嘴角滲血咬牙不吭聲，疤臉家奴踹翻空麻袋, dialogue: [{who: 王家家奴, t: 說, text: 兩個小道士也配吃靈米？滾回山上啃樹皮吧。再敢往青石鎮邁半步，打斷你們的狗腿。}], prompt: ""}
+          - {id: 1-1-3, shot: 全景, chars: [柳清虛, 顧淵], scene: 晨霧中的石階上方，逆光, action: 一男一女走下石階，柳清虛抱古劍、顧淵搖摺扇, dialogue: [{who: 顧淵, t: 說, text: 嘖，這年頭連看門狗都學會搶糧食了？}], prompt: ""}
+          - {id: 1-1-4, shot: 中景, chars: [王大, 王家家奴], scene: 同上, action: 王大站起上下打量、露出下流笑意, dialogue: [{who: 王大, t: 說, text: 喲，這不是剛被退婚的柳大小姐嗎？怎麼，觀裡斷糧了，親自下山陪我們喝兩杯？伺候舒坦了，這袋米賞妳們又何妨？}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 特寫, chars: [顧淵], scene: 同上，摺扇輕敲掌心, action: 心裡翻大白眼, dialogue: [{who: 顧淵, t: 心聲, text: 這台詞也太古早了吧？反派學院必修課《如何一句話激怒主角團》？}], prompt: ""}
+          - {id: 1-2-2, shot: 近景, chars: [柳清虛], scene: 同上, action: 清冷開口, dialogue: [{who: 柳清虛, t: 說, text: 顧淵，那兩個小師弟，交給你。}], prompt: ""}
+          - {id: 1-2-3, shot: 中景, chars: [顧淵], scene: 大樹底下, action: 退到樹下擺吃瓜站姿, dialogue: [{who: 顧淵, t: 說, text: 行，妳試劍，我撿米。別把靈米劈碎了，晚上還得煮粥呢。}], prompt: ""}
+          - {id: 1-2-4, shot: 全景, chars: [柳清虛, 王大, 王家家奴], scene: 秋水劍出鞘半寸、清越劍鳴震得山道嗡嗡作響, action: 三名築基執事一起撲上、她足尖點地化作青影迎面撞去, dialogue: [{who: 王大, t: 說, text: 裝神弄鬼！給老子拿下！}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 特寫, chars: [柳清虛], scene: 細長劍鋒纏著一藍一金兩道螺旋劍氣, action: 輕描淡寫劃過護體靈盾, dialogue: [{who: 柳清虛, t: 說, text: 太慢了。}], prompt: ""}
+          - {id: 1-3-2, shot: 近景, chars: [王大], scene: 玄鐵盾脆如浸水窗紙，水藍寒氣凍裂靈紋，紫金炸開, action: 低頭看胸前前後透亮的結冰圓洞，不及慘叫仰面倒下, dialogue: [], prompt: ""}
+          - {id: 1-3-3, shot: 中景, chars: [顧淵], scene: 大樹下, action: 搖著摺扇點評, dialogue: [{who: 顧淵, t: 說, text: 一招。乾淨俐落，就是角度偏了一寸，差點濺到米袋。}], prompt: ""}
+          - {id: 1-3-4, shot: 全景, chars: [柳清虛, 王家家奴], scene: 劍脊如鞭橫掃，一棵松樹被撞斷, action: 剩下的執事被抽飛或被洞穿丹田、抱腹打滾，家奴雙腿發軟跪地求饒, dialogue: [{who: 王家家奴, t: 說, text: 老大死了？快撤！}], prompt: ""}
+      - page: 4
+        panels:
+          - {id: 1-4-1, shot: 中景, chars: [青雲觀小弟子], scene: 草叢邊, action: 兩個小師弟看得嘴巴張得能塞雞蛋, dialogue: [{who: 青雲觀小弟子, t: 說, text: 哇……}], prompt: ""}
+          - {id: 1-4-2, shot: 近景, chars: [柳清虛, 王家家奴], scene: 官道, action: 冷冷盯著地上哀嚎的人、劍尖斜指, dialogue: [{who: 柳清虛, t: 說, text: 滾回去告訴王騰和王海，青雲觀不是軟柿子。七日之約，我在山門等他們。再敢攔路傷我弟子，下次斬的就不是丹田，而是脖子。}], prompt: ""}
+          - {id: 1-4-3, shot: 近景, chars: [柳清虛, 顧淵], scene: 同上, action: 她耳根悄悄泛紅小聲問，顧淵忍笑, dialogue: [{who: 柳清虛, t: 說, text: 剛剛收劍那一下……沒太慢吧？}, {who: 顧淵, t: 說, text: 帥炸了。青石鎮說書先生能吹三年。}], prompt: ""}
+          - {id: 1-4-4, shot: 中景, chars: [顧淵, 柳清虛, 青雲觀小弟子], scene: 晨霧散去的山道, action: 顧淵扛兩袋靈米、塞療傷丹給小師弟，柳清虛轉身瞪他, dialogue: [{who: 顧淵, t: 說, text: 走，回去煮粥。今天大師姐請客加餐。}, {who: 柳清虛, t: 說, text: 明明是用我的米，怎麼算我請客？}], prompt: ""}
+      - page: 5
+        panels:
+          - {id: 1-5-1, shot: 近景, chars: [顧淵, 柳清虛], scene: 山道，晨光, action: 顧淵笑瞇瞇、她臉頰一熱哼一聲轉身, dialogue: [{who: 顧淵, t: 說, text: 觀裡的米不就是大師姐的米？大師姐的米不就是我的……}, {who: 柳清虛, t: 說, text: 貧嘴。快跟上，中午還得練劍。}], prompt: ""}
+          - {id: 1-5-2, shot: 特寫, chars: [靈素], scene: 識海意象，淡藍細框，冷青背景, action: 面無表情吐槽, dialogue: [{who: 靈素, t: 說, text: 樓主，你再這麼逗下去，這位清冷大師姐遲早被你養成傲嬌小貓。}], prompt: ""}
+          - {id: 1-5-3, shot: 近景, chars: [顧淵], scene: 同上, action: 心裡回嘴, dialogue: [{who: 顧淵, t: 心聲, text: 怎麼，妳吃醋啊？}], prompt: ""}
+          - {id: 1-5-4, shot: 近景, chars: [靈素], scene: 識海, action: 省略號、冷面提醒, dialogue: [{who: 靈素, t: 說, text: ……本座只是提醒你，主殿還缺三根漢白玉柱子。請不要光顧著談戀愛，忘了修樓。}], prompt: ""}
+
+  - sec: 2
+    title: 消息傳回，王氏暗謀
+    pages:
+      - page: 6
+        # 畫面色調偏紅，與青雲觀的冷青區隔
+        panels:
+          - {id: 2-6-1, shot: 全景, chars: [王騰, 王家家奴], scene: 一個時辰後，東華王氏議事廳，紫檀木桌被拍得四分五裂, action: 王騰雙眼赤紅盯著渾身是血的家奴, dialogue: [{who: 王騰, t: 說, text: 廢物！全是廢物！四個築基中期去封山道，兩死兩廢？連人家一劍都接不住？}], prompt: ""}
+          - {id: 2-6-2, shot: 近景, chars: [王家家奴], scene: 同上, action: 哭喊磕頭, dialogue: [{who: 王家家奴, t: 說, text: 少主饒命！那柳清虛簡直像變了個人，一劍劈碎玄鐵盾，氣息跟長老們都差不離了。}], prompt: ""}
+          - {id: 2-6-3, shot: 中景, chars: [王騰], scene: 同上, action: 一腳踹翻家奴、強詞奪理, dialogue: [{who: 王騰, t: 說, text: 胡說八道！她前幾天才被我打得跟死狗一樣。一定是用了透支壽元的邪法，靠邪法硬撐出來的假把式。}], prompt: ""}
+          - {id: 2-6-4, shot: 近景, chars: [王海], scene: 屏風後走出，陰影, action: 鷹鉤鼻、雙眼狹長如毒蛇的老者, dialogue: [{who: 王海, t: 說, text: 吵吵嚷嚷的，成何體統。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 中景, chars: [王騰, 王海], scene: 議事廳, action: 王騰立刻收斂氣焰拱手、王海揮袖震暈家奴後坐下抿茶, dialogue: [{who: 王騰, t: 說, text: 三長老，青雲觀居然敢殺我王家執事。請您現在隨我上山，一巴掌拍死那個賤人。}], prompt: ""}
+          - {id: 2-7-2, shot: 近景, chars: [王海], scene: 同上, action: 放下茶盞、眼神陰沉, dialogue: [{who: 王海, t: 說, text: 能讓柳清虛三天突破半步金丹，絕不是透支邪法那麼簡單。獅子搏兔，亦用全力。}], prompt: ""}
+          - {id: 2-7-3, shot: 特寫, chars: [王海], scene: 同上, action: 嘴角勾起殘忍弧度, dialogue: [{who: 王海, t: 說, text: 動用家族庫房那套鎖靈烈陽陣。七日後把陣旗插滿青雲山腳，專剋水木靈脈，把護山大陣活活抽乾。}], prompt: ""}
+          - {id: 2-7-4, shot: 近景, chars: [王騰], scene: 同上, action: 搓手大笑、淫邪的表情, dialogue: [{who: 王騰, t: 說, text: 好主意！靈氣一斷，柳清虛那小娘皮抓回來當我的鼎爐侍妾，血賺不虧。}], prompt: ""}
+      - page: 8
+        panels:
+          - {id: 2-8-1, shot: 特寫, chars: [王海], scene: 同上，眼底嫌棄一閃, action: 瞥了色令智昏的侄孫一眼, dialogue: [], prompt: ""}
+          - {id: 2-8-2, shot: 全景俯視, chars: [], scene: 青雲山後山地底，漆黑九幽濁魔煞滲入地脈，意象畫面，暗紅冷青對比, action: 王氏暗中往地脈滲透魔煞，一瞬間被人截斷, dialogue: [{who: 旁白, t: 旁白, text: 王海真正惦記的，是青雲山後山地底深處那股九幽濁魔煞，以及那條上品靈脈與秘寶。}], prompt: ""}
+          - {id: 2-8-3, shot: 近景, chars: [王海], scene: 議事廳, action: 淡淡吩咐, dialogue: [{who: 王海, t: 說, text: 去把三十名築基精銳調齊。再放出風聲：七日後，東華王氏上山收地契，迎娶柳氏女為妾。}], prompt: ""}
+
+  - sec: 3
+    title: 散修相助，人心不散
+    pages:
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 全景, chars: [陸遠, 老陳頭, 張大娘], scene: 青雲觀山門前，下午，十幾名衣衫樸素的散修扛竹簍、推板車, action: 敲響山門, dialogue: [], prompt: ""}
+          - {id: 3-9-2, shot: 近景, chars: [老陳頭, 陸遠], scene: 同上, action: 藥商老陳頭把沉甸甸麻袋塞進陸遠懷裡, dialogue: [{who: 老陳頭, t: 說, text: 陸師兄！這是我半年攢下的三十塊下品靈石，還有兩瓶止血散。不多，好歹給小道長們補補身子。}], prompt: ""}
+          - {id: 3-9-3, shot: 近景, chars: [張大娘], scene: 同上, action: 掀開竹簍上的粗布、眼眶紅, dialogue: [{who: 張大娘, t: 說, text: 當年鬧饑荒，要不是沈觀主開山門施粥，我老婆子早餓死了。我們沒本事上陣殺敵，送點口糧總行吧？}], prompt: ""}
+          - {id: 3-9-4, shot: 全景, chars: [林芷萱], scene: 大殿前坪，陣旗胚、靈米、乾肉、符籙堆成一座小山, action: 林芷萱拿帳簿清點、吸鼻子、眼圈紅紅, dialogue: [], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 中景, chars: [柳清虛, 老陳頭, 張大娘], scene: 大殿前坪, action: 柳清虛不端架子、雙手抱拳深深彎腰, dialogue: [{who: 柳清虛, t: 說, text: 青雲觀柳清虛，代師尊與全觀上下，謝過諸位道友。七日之後山門兇險，請諸位早些下山，等此間事了必有厚報。}], prompt: ""}
+          - {id: 3-10-2, shot: 近景, chars: [陸遠], scene: 同上, action: 擦眼角、轉身大吼, dialogue: [{who: 陸遠, t: 說, text: 聽見沒？快把靈石搬去陣眼！今晚不睡覺，也要把西側圍牆修好！}], prompt: ""}
+          - {id: 3-10-3, shot: 中景, chars: [顧淵], scene: 偏殿廊柱邊，啃蘋果, action: 笑著在心裡跟靈素說話, dialogue: [{who: 顧淵, t: 心聲, text: 看到了嗎？這才叫宗門底蘊。王家靠拳頭砸出來的威風風一吹就散，青雲觀這幫人關鍵時刻還有人雪中送炭。}], prompt: ""}
+          - {id: 3-10-4, shot: 近景, chars: [靈素], scene: 識海，淡藍細框, action: 難得沒馬上補刀，停頓兩秒後恢復冷面, dialogue: [{who: 靈素, t: 說, text: 人心聚則氣運聚。……不過樓主，小弟子都在搬磚了，你準備啃著蘋果看戲到什麼時候？}], prompt: ""}
+
+  - sec: 4
+    title: 破妄觀陣，暗布反制
+    pages:
+      - page: 11
+        panels:
+          - {id: 4-11-1, shot: 全景, chars: [顧淵], scene: 傍晚主峰懸崖邊的護山陣樞旁，夕陽, action: 負手而立、雙眸深處浮現紫金流光, dialogue: [{who: 顧淵, t: 說, text: 萬化破妄真視，開。}], prompt: ""}
+          - {id: 4-11-2, shot: 全景俯視, chars: [], scene: 真視下方圓十里靈氣脈絡化為縱橫交錯的立體光網，東側陣眼一處光線不均、西側十二根陣旗裂紋漏光, action: 護山大陣缺陷以紅點標出, dialogue: [{who: 旁白, t: 旁白, text: 東側陣眼輸送不均。西側十二根陣旗陣紋磨出裂痕，一過靈力就漏風。}], prompt: ""}
+          - {id: 4-11-3, shot: 特寫, chars: [顧淵], scene: 後山地脈節點纏著陰冷黑氣, action: 笑意收斂大半, dialogue: [], prompt: ""}
+          - {id: 4-11-4, shot: 特寫, chars: [], scene: 地脈中每隔半里釘著一枚暗黑金屬蝕脈釘，黑氣沿靈脈流入山體, action: 人為導入魔煞, dialogue: [{who: 顧淵, t: 說, text: 居然用蝕脈釘人為引導魔煞？王家老狗，下手可真夠黑的。}], prompt: ""}
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 中景, chars: [顧淵, 陸遠], scene: 陣樞旁，靈石與玄鐵精胚堆成一堆, action: 陸遠眼睛亮得像探照燈, dialogue: [{who: 陸遠, t: 說, text: 首席！您是要施展失傳已久的上古補陣秘法嗎？}, {who: 顧淵, t: 說, text: 打住。我只是拿靈石填坑。}], prompt: ""}
+          - {id: 4-12-2, shot: 全景, chars: [顧淵, 陸遠], scene: 兩個時辰後，西側陣旗裂紋補好、東側陣眼疏通，月升, action: 顧淵在東南角陣眼節點前停手, dialogue: [], prompt: ""}
+          - {id: 4-12-3, shot: 特寫, chars: [顧淵], scene: 東南角交會節點，他指尖悄悄刻一道極隱蔽的細紋逆流導槽, action: 靈力刻印、笑得像偷了雞的狐狸, dialogue: [{who: 顧淵, t: 說, text: 這叫留白。王海一發動鎖靈烈陽陣，靈氣勢必順著這裡撞過來。到時我輕輕一撥，他灌進來的金丹靈力，就會原封不動撞回他自己身上。}], prompt: ""}
+          - {id: 4-12-4, shot: 近景, chars: [陸遠], scene: 同上, action: 熱血沸騰、看顧淵像看活神仙, dialogue: [], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 4-13-1, shot: 中景, chars: [柳清虛, 顧淵], scene: 當晚偏殿，月色如水，她換素白練功服, action: 她眉頭微蹙來問，他靠椅背逗她, dialogue: [{who: 柳清虛, t: 說, text: 聽陸遠說你在護山陣留了破綻？王海是金丹初期，萬一他察覺怎麼辦？}], prompt: ""}
+          - {id: 4-13-2, shot: 近景, chars: [顧淵], scene: 同上, action: 笑著打賭, dialogue: [{who: 顧淵, t: 說, text: 不信我？打個賭。王海沒中招，我免費給妳當一個月端茶倒水的小廝。他中招了，妳怎麼說？}], prompt: ""}
+          - {id: 4-13-3, shot: 近景, chars: [柳清虛], scene: 同上, action: 耳根微紅、強裝鎮定抬下巴, dialogue: [{who: 柳清虛, t: 說, text: 要是他中招了，我就勉強承認，你這個首席客卿還算有點用處。}], prompt: ""}
+          - {id: 4-13-4, shot: 特寫, chars: [顧淵, 柳清虛], scene: 他伸手輕彈她光潔的額頭, action: 她捂額瞪他、耳根紅透, dialogue: [{who: 柳清虛, t: 說, text: 哎呀！沒大沒小的！我是代理觀主！}, {who: 顧淵, t: 說, text: 好好好，柳觀主威武。七天後的大戲，妳只管把王騰的人頭砍下來，老狐狸王海自有我替妳盯著。}], prompt: ""}
+
+  - sec: 5
+    title: 七日之約，王氏壓境
+    pages:
+      - page: 14
+        panels:
+          - {id: 5-14-1, shot: 近景, chars: [陸遠, 林芷萱], scene: 青雲觀庭院，掃帚斷成兩截, action: 聽到王騰放話要收柳清虛當鼎爐，陸遠氣得提劍、林芷萱捏斷掃帚, dialogue: [{who: 陸遠, t: 說, text: 這種話也能放出來？我現在就去撕了他的嘴！}, {who: 林芷萱, t: 說, text: 你去送死嗎？先把西側圍牆修完。}], prompt: ""}
+          - {id: 5-14-2, shot: 中景, chars: [柳清虛, 顧淵], scene: 後山松林，白天練劍, action: 她平靜練劍、顧淵站得很近指導，她耳根爆紅差點把劍劈到他臉上, dialogue: [], prompt: ""}
+          - {id: 5-14-3, shot: 全景, chars: [顧淵, 柳清虛], scene: 第七日拂曉前偏殿廊下，太師椅、一碟炒瓜子、一壺熱茶, action: 顧淵翹腳坐著、柳清虛在石階前擦劍, dialogue: [{who: 顧淵, t: 說, text: 反派死於話多。他旗插得越滿，待會兒人頭掉得越快。記得挑個光線好的角度砍。}], prompt: ""}
+          - {id: 5-14-4, shot: 近景, chars: [柳清虛], scene: 同上, action: 白他一眼、秋水劍錚地入鞘, dialogue: [{who: 柳清虛, t: 說, text: 都要開戰了，你還有心思開玩笑。}], prompt: ""}
+      - page: 15
+        panels:
+          - {id: 5-15-1, shot: 全景, chars: [], scene: 山腳下三十六道赤紅光柱沖天而起，連成火紅光幕罩住青雲山，晨風變燥熱, action: 鎖靈烈陽陣啟動, dialogue: [{who: 旁白, t: 旁白, text: 轟隆隆！}], prompt: ""}
+          - {id: 5-15-2, shot: 近景, chars: [顧淵, 柳清虛], scene: 廊下, action: 兩人同時抬頭, dialogue: [{who: 旁白, t: 旁白, text: 鎖靈烈陽陣，成了。}], prompt: ""}
+          - {id: 5-15-3, shot: 全景, chars: [王騰, 王海], scene: 晨霧被熱浪撕開，王騰披流光溢彩的赤炎寶甲、右手托赤煞炎輪凌空而立，身後王海負手而立、再後方三十餘名築基精銳, action: 猙獰得意, dialogue: [{who: 王騰, t: 說, text: 青雲觀的縮頭烏龜們！七日之期已到，都給老子滾出來受死！}], prompt: ""}
+          - {id: 5-15-4, shot: 遠景, chars: [], scene: 山雨欲來的青雲山門，壓低的紅光天空, action: 生死存亡之戰的序幕, dialogue: [{who: 旁白, t: 旁白, text: 青雲觀真正的生死存亡之戰，就在第七日拂曉拉開序幕。}], prompt: ""}

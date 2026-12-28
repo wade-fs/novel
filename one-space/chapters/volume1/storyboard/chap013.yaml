@@ -1,0 +1,100 @@
+# 第十三章　東華震動，商女危局 — 分鏡
+# 原文：chapters/volume1/chap013.md（四節，對應插圖 01-013-01～04）
+# 角色：characters.yaml、_new_characters_C.yaml　畫風與欄位：style.yaml
+# dialogue 的 t：說／心聲／旁白　prompt 留空，由使用者自行處理
+
+chapter: 13
+source: chapters/volume1/chap013.md
+sections:
+
+  - sec: 1
+    title: 東華震動，萬宗來朝
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 遠景, chars: [], scene: 東華靈嶽晨光，青雲山門台階上長長的送禮隊伍, action: 各派使者捧錦盒排成長龍、旌旗招展, dialogue: [{who: 旁白, t: 旁白, text: 一夜之間，整個東華靈嶽的天變了。}], prompt: ""}
+          - {id: 1-1-2, shot: 全景, chars: [], scene: 落霞王氏殘跡意象，焦黑山坡, action: 王氏一族在青雲觀後山被一掌拍成飛灰的示意圖像, dialogue: [{who: 旁白, t: 旁白, text: 王氏老祖與數百族中精銳，在青雲觀後山除名。}], prompt: ""}
+          - {id: 1-1-3, shot: 中景, chars: [沈玄清], scene: 月華環繞的意象, action: 沈玄清背影衝破境界、周身靈光外放, dialogue: [{who: 旁白, t: 旁白, text: 早已暴斃的沈仙尊不但活著，還踏入元嬰後期大圓滿。}], prompt: ""}
+          - {id: 1-1-4, shot: 近景, chars: [], scene: 各派使者面孔拼貼, action: 使者們前倨後恭、爭相獻禮, dialogue: [{who: 旁白, t: 旁白, text: 昨日冷眼旁觀的各大宗門，今天天沒亮就把山門台階踩爛了。}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 全景, chars: [柳清虛, 陸遠], scene: 青雲觀主殿廣場，旌旗鼓樂，高台上設座, action: 柳清虛端坐高台、神色不動，陸遠在旁持筆唱名, dialogue: [{who: 使者, t: 說, text: 清風閣閣主前來拜山。送上……呃，自家庫藏的千年寒鐵一塊。}], prompt: ""}
+          - {id: 1-2-2, shot: 近景, chars: [柳清虛], scene: 高台, action: 素白觀主道袍、偶爾點頭, dialogue: [{who: 柳清虛, t: 說, text: 諸位同道客氣了。往後東華靈嶽還需共同守望相助。}], prompt: ""}
+          - {id: 1-2-3, shot: 特寫, chars: [陸遠], scene: 高台旁, action: 笑得見牙不見眼、毛筆飛舞冒煙, dialogue: [{who: 陸遠, t: 說, text: 咱們太上尊主最喜歡交朋友了，大家的心意弟子一定如實稟報。}], prompt: ""}
+          - {id: 1-2-4, shot: 全景, chars: [顧淵, 沈玄清, 林芷萱], scene: 主殿後方紫竹小院，陽光斑駁, action: 顧淵躺竹搖椅蓋薄毯、手捧靈果酪，沈玄清在石桌後翻古籍, dialogue: [{who: 顧淵, t: 說, text: 呼……這才叫修仙嘛。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 近景, chars: [顧淵], scene: 紫竹小院, action: 挖一勺果酪送進嘴、舒服瞇眼, dialogue: [{who: 顧淵, t: 說, text: 徒弟徒孫在前面應酬，本尊主在後面躺平吃水果。工作全外包，快樂全留給自己。}], prompt: ""}
+          - {id: 1-3-2, shot: 中景, chars: [靈素], scene: 識海意象，淡藍細框, action: 靈素面無表情, dialogue: [{who: 靈素, t: 說, text: 樓主，我嚴重懷疑你上輩子是專門壓榨實習生的無良老闆。}], prompt: ""}
+          - {id: 1-3-3, shot: 特寫, chars: [顧淵], scene: 紫竹小院, action: 舉勺子認真糾正, dialogue: [{who: 顧淵, t: 心聲, text: 冰沙是靈果酪，謝謝。}], prompt: ""}
+          - {id: 1-3-4, shot: 近景, chars: [沈玄清], scene: 石桌前, action: 頭也不抬翻頁、唇角勾起慵懶弧度, dialogue: [{who: 沈玄清, t: 說, text: 本尊最煩這些虛頭巴腦的客套。清虛是新任觀主，正好讓她歷練。}], prompt: ""}
+      - page: 4
+        panels:
+          - {id: 1-4-1, shot: 近景, chars: [沈玄清, 顧淵], scene: 石桌前, action: 沈玄清合上書卷偏過頭，鳳眸藏著促狹, dialogue: [{who: 沈玄清, t: 說, text: 落霞仙城那位女財閥，昨日給你遞了那麼大一份投名狀。今日王家一滅，你真打算躺著喝茶不管人家死活？}], prompt: ""}
+          - {id: 1-4-2, shot: 中景, chars: [顧淵], scene: 竹搖椅, action: 勺子頓了頓、失笑, dialogue: [{who: 顧淵, t: 說, text: 哪能不管。讓子彈先飛一會兒，等債主和內鬼自己跳出來唱完戲，再去收拾殘局。}], prompt: ""}
+          - {id: 1-4-3, shot: 特寫, chars: [顧淵], scene: 紫竹小院，視線望向遠方, action: 心頭一動、抬眼望向落霞仙城方向, dialogue: [], prompt: ""}
+          - {id: 1-4-4, shot: 遠景, chars: [], scene: 三百里外雲海盡頭，落霞仙城輪廓模糊, action: 留白收束, dialogue: [{who: 顧淵, t: 心聲, text: 依那姑娘算盤打得那麼精的性子，該不會已經自己溜出來了吧？}], prompt: ""}
+
+  - sec: 2
+    title: 落霞仙城，千寶危局
+    pages:
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 全景俯視, chars: [], scene: 落霞仙城街市，九層朱紅大門的千寶商樓外人山人海, action: 數百名殺氣騰騰的修士堵門, dialogue: [{who: 旁白, t: 旁白, text: 王家覆滅的消息傳開，不到半個時辰，千寶商樓大門就被堵得水洩不通。}], prompt: ""}
+          - {id: 2-5-2, shot: 中景, chars: [姬無涯, 魔煞宗使者], scene: 商樓門外, action: 姬家家主與黑袍魔修並排叫囂、護樓大陣被轟得閃光, dialogue: [{who: 姬無涯, t: 說, text: 千寶商樓的人給老子滾出來。白紙黑字蓋了紅印做擔保，這八百萬靈石今天必須吐出來。}], prompt: ""}
+          - {id: 2-5-3, shot: 近景, chars: [魔煞宗使者], scene: 門外，血腥陰煞翻湧, action: 黑袍魔修冷笑傳法旨, dialogue: [{who: 魔煞宗使者, t: 說, text: 黑煞老祖有令，三日之內見不到八百萬，就把商樓拆成柴火燒了。}], prompt: ""}
+          - {id: 2-5-4, shot: 中景, chars: [], scene: 商樓大堂，夜明珠吊燈亂晃, action: 年輕伙計與帳房先生抱帳本縮在櫃檯後發抖, dialogue: [], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 特寫, chars: [], scene: 頂層密閣地面, action: 紫砂茶壺摔碎、熱茶濺開, dialogue: [{who: 旁白, t: 旁白, text: 砰！}], prompt: ""}
+          - {id: 2-6-2, shot: 中景, chars: [慕容博, 慕容玥], scene: 頂層密閣，書案後一把紫金算盤, action: 慕容博拍案怒指，慕容玥端坐不動, dialogue: [{who: 慕容博, t: 說, text: 慕容玥，妳看看外面成什麼樣子了。八百萬靈石，把商樓連地皮賣了都湊不齊。}], prompt: ""}
+          - {id: 2-6-3, shot: 近景, chars: [慕容玥], scene: 書案後，緋紅織金長裙, action: 雙手搭在紫金算盤上、嘲諷微笑, dialogue: [{who: 慕容玥, t: 說, text: 二叔喊得這麼大聲，不知道的還以為那筆擔保是我簽的。}], prompt: ""}
+          - {id: 2-6-4, shot: 特寫, chars: [慕容玥], scene: 桌上一份紅印鮮明的文書, action: 指尖點文書, dialogue: [{who: 慕容玥, t: 說, text: 上個月初七，王海塞給您三萬靈石茶水費。您背著我動用家族印信做了連帶擔保，商樓內帳記得清清楚楚。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 中景, chars: [慕容博, 慕容家族老], scene: 密閣, action: 慕容博嘴唇動了動，身後三名族老唉聲嘆氣, dialogue: [], prompt: ""}
+          - {id: 2-7-2, shot: 近景, chars: [慕容玥], scene: 密閣, action: 抱臂靠椅背、眉梢冷挑, dialogue: [{who: 慕容玥, t: 說, text: 窟窿炸了，二叔想把這口黑鍋扣給一個從頭到尾反對放款的姪女？}], prompt: ""}
+
+  - sec: 3
+    title: 族老逼婚，商女受辱
+    pages:
+      - page: 8
+        panels:
+          - {id: 3-8-1, shot: 近景, chars: [慕容博], scene: 密閣, action: 老臉漲成豬肝色拍桌, dialogue: [{who: 慕容博, t: 說, text: 放肆。事到如今，能保住慕容家百年基業的辦法只有一個。}], prompt: ""}
+          - {id: 3-8-2, shot: 中景, chars: [慕容博, 慕容玥], scene: 密閣, action: 慕容博眼底閃過貪婪，慕容玥挑眉, dialogue: [{who: 慕容博, t: 說, text: 黑煞老祖聽說妳是冰靈根，只要妳點頭嫁過去做他的第七房侍妾，八百萬債務一筆勾銷。}], prompt: ""}
+          - {id: 3-8-3, shot: 特寫, chars: [慕容玥], scene: 密閣，空氣凝固, action: 緩緩站起、緋紅裙擺盪開, dialogue: [], prompt: ""}
+          - {id: 3-8-4, shot: 近景, chars: [慕容家族老], scene: 密閣, action: 族老們紛紛附和、一臉虛偽, dialogue: [{who: 慕容家族老, t: 說, text: 玥兒，這可是天大的恩典。妳嫁過去，保住的是全族幾百口人的性命與富貴。}], prompt: ""}
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 近景, chars: [慕容玥], scene: 密閣，眼中最後一絲留戀冷成霜, action: 居高臨下環視眾人, dialogue: [{who: 慕容玥, t: 說, text: 二叔，各位族老，你們當我這二十年的算盤是白打的嗎？}], prompt: ""}
+          - {id: 3-9-2, shot: 中景, chars: [慕容玥], scene: 腦中意象，六具鬼奴剪影, action: 她逐字說出魔頭惡名, dialogue: [{who: 慕容玥, t: 說, text: 黑煞老祖專採女子元陰。前六房侍妾，哪一個活過三個月？}], prompt: ""}
+          - {id: 3-9-3, shot: 特寫, chars: [慕容玥], scene: 密閣, action: 向前一步、神色凌厲, dialogue: [{who: 慕容玥, t: 說, text: 你們怕死、捨不得銀子，就拿我這條命去填坑，還要我誇一句深明大義？}], prompt: ""}
+          - {id: 3-9-4, shot: 近景, chars: [慕容博], scene: 密閣, action: 一掌拍碎紫檀茶几、猙獰, dialogue: [{who: 慕容博, t: 說, text: 小賤人，給臉不要臉。這事由不得妳答應不答應。}], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 全景, chars: [慕容博, 慕容玥], scene: 密閣大門轟然關閉，四名陰冷護衛魚貫而入, action: 護衛堵死退路、慕容玥被圍在中心, dialogue: [{who: 慕容博, t: 說, text: 把少東家看管起來，卸掉傳訊玉簡和儲物戒。明早卯時親自綁上花轎。}], prompt: ""}
+          - {id: 3-10-2, shot: 特寫, chars: [慕容玥], scene: 密閣, action: 垂下眼簾、嘆氣像是認命, dialogue: [{who: 慕容玥, t: 說, text: 二叔既已決意如此，姪女又能反抗什麼……只求今晚讓我收拾母親留下的遺物。}], prompt: ""}
+          - {id: 3-10-3, shot: 中景, chars: [慕容博], scene: 密閣, action: 見她屈服、心中大喜揮手大笑, dialogue: [{who: 慕容博, t: 說, text: 算妳識時務。這密閣有鎖靈禁制，妳插翅難飛。}], prompt: ""}
+          - {id: 3-10-4, shot: 特寫, chars: [慕容玥], scene: 密閣，低垂的睫毛下目光一閃, action: 低頭掩去神色, dialogue: [], prompt: ""}
+
+  - sec: 4
+    title: 商女決斷，攜寶夜奔
+    pages:
+      - page: 11
+        panels:
+          - {id: 4-11-1, shot: 全景, chars: [], scene: 三更夜色，商樓頂層廊柱旁四名護衛抱劍打瞌睡, action: 護衛靠柱打盹, dialogue: [{who: 旁白, t: 旁白, text: 他們忘了一件事。這座密閣的每一道禁制鑰匙，全是慕容玥親手設計的。}], prompt: ""}
+          - {id: 4-11-2, shot: 中景, chars: [慕容玥], scene: 密閣燭火搖曳，暗紅貼身勁裝加玄色斗篷, action: 在書案底部暗格連按三下, dialogue: [{who: 旁白, t: 旁白, text: 哢噠！}], prompt: ""}
+          - {id: 4-11-3, shot: 近景, chars: [慕容玥], scene: 微型傳送密室，靈石、陣盤、玄金帳冊, action: 把靈石庫存、陣盤與《玄金密冊》一股腦掃進儲物手鐲, dialogue: [], prompt: ""}
+          - {id: 4-11-4, shot: 特寫, chars: [慕容玥], scene: 紫檀木盒內，漆黑古玉刻半輪殘月, action: 抓起古玉貼身藏進胸口衣襟, dialogue: [{who: 慕容玥, t: 心聲, text: 這塊祖傳的黑玉，鬼使神差，還是帶上吧。}], prompt: ""}
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 中景, chars: [慕容玥], scene: 密閣, action: 回望住了二十多年的房間、紅唇冷笑, dialogue: [{who: 慕容玥, t: 說, text: 二叔，你這麼喜歡做虧本生意，這座背了八百萬黑鍋的空殼商樓，就留給你慢慢還吧。}], prompt: ""}
+          - {id: 4-12-2, shot: 全景, chars: [慕容玥], scene: 天窗外夜空，紅影如蝴蝶掠過屋脊, action: 隱匿陣盤啟動，穿天窗登上百丈城頭, dialogue: [], prompt: ""}
+          - {id: 4-12-3, shot: 近景, chars: [慕容玥], scene: 城頭夜風獵獵，遠處青雲山脈輪廓, action: 長髮斗篷飛揚、眼中燃著破釜沉舟的火, dialogue: [{who: 慕容玥, t: 說, text: 這支股票已經跌停板，那我連夜跳槽，帶全副身家去抱青雲觀那條大腿。}], prompt: ""}
+          - {id: 4-12-4, shot: 全景俯視, chars: [慕容博], scene: 商樓密閣方向傳來巨響，火把亮起、魔道黑氣沖天, action: 慕容博在窗前氣急敗壞指揮追捕, dialogue: [{who: 慕容博, t: 說, text: 密閣空了。快追，千萬不能讓她把《玄金密冊》帶走。}], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 4-13-1, shot: 近景, chars: [慕容玥], scene: 城頭，身後火光, action: 回頭吐舌挑釁、咬破舌尖, dialogue: [{who: 慕容玥, t: 說, text: 想追我？吃尾氣去吧。}], prompt: ""}
+          - {id: 4-13-2, shot: 特寫, chars: [慕容玥], scene: 手中陣盤沾上一口精血, action: 本命精血噴在陣盤上, dialogue: [{who: 慕容玥, t: 說, text: 血影遁光，走。}], prompt: ""}
+          - {id: 4-13-3, shot: 全景, chars: [慕容玥], scene: 夜空，一道耀眼血紅流光劃破雲層直奔青雲山脈, action: 流星般遠去, dialogue: [], prompt: ""}
+          - {id: 4-13-4, shot: 全景, chars: [魔煞宗長老], scene: 數里外夜空，三名黑袍築基巔峰長老帶十幾名魔修踏煞破空, action: 怪笑緊追不捨, dialogue: [{who: 旁白, t: 旁白, text: 一場跨越三百里夜空的生死大逃亡，就此拉開帷幕。}], prompt: ""}

@@ -1,0 +1,103 @@
+# 第二十章　霸刀登門，暗流湧動 — 分鏡
+# 原文：chapters/volume1/chap020.md（四節）
+# 角色：characters.yaml、_new_characters_D.yaml　畫風與欄位：style.yaml
+
+chapter: 20
+source: chapters/volume1/chap020.md
+sections:
+
+  - sec: 1
+    title: 秋夜叩門，不速之客
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 全景, chars: [顧淵], scene: 次日傍晚城南小院，橘紅晚霞、白菊, action: 顧淵換上洗舊青布衫，端缺角粗陶茶壺給牆角白菊澆水, dialogue: [{who: 顧淵, t: 心聲, text: 我現在是王允從外地逃難來投親的遠房表親。主打老實本分，存在感極低，專業吃瓜。}], prompt: ""}
+          - {id: 1-1-2, shot: 特寫, chars: [], scene: 天色擦黑，院門被沉悶拍響，門上灰簌簌落下、門栓抖動, action: 門板震動, dialogue: [{who: 旁白, t: 旁白, text: 咚、咚、咚！}], prompt: ""}
+          - {id: 1-1-3, shot: 近景, chars: [顧淵], scene: 廊下，油燈剛點上, action: 茶壺一頓、嘴角一彎, dialogue: [{who: 顧淵, t: 心聲, text: 這力道，不是拆遷隊就是社恐戰神。}], prompt: ""}
+          - {id: 1-1-4, shot: 中景, chars: [王允, 貂蟬], scene: 屋內, action: 兩人對視一眼，王允彎腰駝背、抓禿頭毛筆、咳嗽著顫巍巍去開門, dialogue: [{who: 王允, t: 說, text: 誰呀？這大晚上的……咳咳……莫非是催稅的軍爺？}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 全景, chars: [呂布, 王允], scene: 院門，高大身影幾乎堵死門框，暗青武士勁裝、腰懸黑布裹鞘長刀, action: 呂布右手提兩盒紅紙桂花酥、左手拎一壇梨花白，像電線桿僵在門口、臉繃得像上戰場, dialogue: [], prompt: ""}
+          - {id: 1-2-2, shot: 近景, chars: [王允], scene: 院門, action: 假裝嚇得差點坐地, dialogue: [{who: 王允, t: 說, text: 哎呀！這不是城東巡防營的呂都統嗎？小老兒何德何能，竟勞將軍大駕……}], prompt: ""}
+          - {id: 1-2-3, shot: 近景, chars: [呂布], scene: 同上, action: 手足無措退半步、硬邦邦抱拳像在背稿, dialogue: [{who: 呂布, t: 說, text: 某聽聞先生書法乃承天城一絕。某乃粗人，心頭燥鬱，特備薄禮，想求先生一幅靜心之字。}], prompt: ""}
+          - {id: 1-2-4, shot: 近景, chars: [顧淵, 靈素], scene: 廊下，靈素在識海, action: 顧淵憋笑，靈素補刀, dialogue: [{who: 靈素, t: 說, text: 樓主，您看他耳朵尖，還沒進門就紅了一半。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 中景, chars: [王允, 呂布], scene: 院中, action: 王允連連擺手把人迎進正廳, dialogue: [{who: 王允, t: 說, text: 將軍太折煞老朽了。快請進。遠遠，還不去給將軍沏壺熱茶！}], prompt: ""}
+          - {id: 1-3-2, shot: 近景, chars: [顧淵], scene: 院中，低頭小跑, action: 忍笑演得活靈活現, dialogue: [{who: 顧淵, t: 說, text: 哎，來了來了！}], prompt: ""}
+
+  - sec: 2
+    title: 奉茶相對，孤傲微融
+    pages:
+      - page: 4
+        panels:
+          - {id: 2-4-1, shot: 中景, chars: [呂布], scene: 正廳兩盞油燈，太師椅, action: 呂布腰桿挺得像長槍、雙手放膝，眼睛總往內室門簾瞄, dialogue: [], prompt: ""}
+          - {id: 2-4-2, shot: 中景, chars: [顧淵, 呂布], scene: 正廳牆角柱旁, action: 顧淵低眉順眼奉茶後退到牆角觀察, dialogue: [], prompt: ""}
+          - {id: 2-4-3, shot: 近景, chars: [王允], scene: 書案前，宣紙與墨, action: 慢條斯理研墨、像閒聊般嘆氣, dialogue: [{who: 王允, t: 說, text: 老朽這輩子最難寫的是一個「心」字。前些日子有位江湖朋友來求字，我只覺得他心頭積著一團火，卻無處可發。}], prompt: ""}
+          - {id: 2-4-4, shot: 特寫, chars: [王允], scene: 同上, action: 提筆蘸墨，語氣忽然蒼涼, dialogue: [{who: 王允, t: 說, text: 猛虎若是被鎖進金絲籠，被人拿鞭子抽著去咬人，連自己想走的路都走不得……這滋味，怕是比死還難受吧？}], prompt: ""}
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 特寫, chars: [呂布], scene: 粗陶茶杯在指間出現一道裂紋, action: 無意洩出一絲真元，捏裂茶杯, dialogue: [{who: 旁白, t: 旁白, text: 咔嚓。}], prompt: ""}
+          - {id: 2-5-2, shot: 全景, chars: [呂布], scene: 回想，黃色褪色濾鏡，侯府大殿被董卓當眾辱罵、深夜校場獨自劈木樁兩格拼貼, action: 呂布隱忍挨罵與深夜劈樁, dialogue: [{who: 旁白, t: 旁白, text: 三年來被當眾罵得像條狗，立了戰功連一瓶像樣的丹藥都分不到。}], prompt: ""}
+          - {id: 2-5-3, shot: 近景, chars: [呂布], scene: 正廳, action: 呼吸一窒，看著王允同情的臉想開口, dialogue: [], prompt: ""}
+          - {id: 2-5-4, shot: 中景, chars: [貂蟬], scene: 內室門簾被挑開, action: 素衣木釵的貂蟬端著一盤切好的秋梨走出, dialogue: [{who: 貂蟬, t: 說, text: 義父，夜涼，給將軍換一盞熱茶吧。}], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 中景, chars: [呂布], scene: 正廳, action: 呂布像被定身猛地彈起，戾氣煙消雲散，差點同手同腳撞翻八仙桌, dialogue: [{who: 呂布, t: 說, text: 不、不必麻煩姑娘。某不渴！}], prompt: ""}
+          - {id: 2-6-2, shot: 近景, chars: [貂蟬, 顧淵], scene: 桌旁, action: 貂蟬從顧淵手裡接過熱茶，遞給他一個忍住別笑的眼神, dialogue: [], prompt: ""}
+          - {id: 2-6-3, shot: 近景, chars: [貂蟬], scene: 正廳, action: 不懼煞氣也不討好，抬起清亮眼眸安靜看著呂布, dialogue: [{who: 貂蟬, t: 說, text: 依小女子淺見，將軍既非虎狼，何懼之有？心有所向，手中之刀，自然該由自己握著。}], prompt: ""}
+          - {id: 2-6-4, shot: 特寫, chars: [呂布], scene: 識海驚雷意象，閃電劈開灰暗, action: 眼眶紅了一圈、喉嚨像堵棉花, dialogue: [{who: 呂布, t: 心聲, text: 既非虎狼，何懼之有。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 中景, chars: [顧淵], scene: 牆角，端空茶盤, action: 在心裡瘋狂鼓掌, dialogue: [{who: 顧淵, t: 心聲, text: 王老爺子負責挖坑戳痛處，貂蟬姑娘負責精準發糖。這套組合拳，別說社恐直男，老江湖也得迷糊。}], prompt: ""}
+          - {id: 2-7-2, shot: 近景, chars: [王允], scene: 正廳, action: 長嘆一聲、抹眼角不存在的淚, dialogue: [{who: 王允, t: 說, text: 唉，老朽唯一放不下的便是蟬兒。生逢亂世，若能得將軍這般頂天立地的大丈夫庇護，老朽閉了眼也安心了……}], prompt: ""}
+          - {id: 2-7-3, shot: 全景, chars: [呂布, 王允], scene: 正廳青磚地裂開兩條縫, action: 呂布想也沒想撲通單膝跪地，王允嚇得險些站不穩, dialogue: [{who: 呂布, t: 說, text: 呂布願娶貂蟬姑娘為妻，此生定護她周全，絕不讓她受半點委屈。}], prompt: ""}
+          - {id: 2-7-4, shot: 近景, chars: [王允], scene: 同上, action: 假裝大驚失色上前扶他、含淚點頭, dialogue: [{who: 王允, t: 說, text: 既如此……老朽便將蟬兒託付與將軍了。}], prompt: ""}
+      - page: 8
+        panels:
+          - {id: 2-8-1, shot: 特寫, chars: [呂布], scene: 正廳, action: 冷硬的臉漲得通紅，在腰間摸索, dialogue: [], prompt: ""}
+          - {id: 2-8-2, shot: 特寫, chars: [], scene: 手心一枚通體漆黑、刻咆哮猛虎的玄鐵虎佩, action: 雙手發顫遞出, dialogue: [{who: 呂布, t: 說, text: 這是我母親留給我的遺物，也是我軍中調兵的貼身信物。今日贈予姑娘為聘。}], prompt: ""}
+          - {id: 2-8-3, shot: 近景, chars: [貂蟬], scene: 同上, action: 垂眸沉默極短一瞬，雙手接過, dialogue: [{who: 貂蟬, t: 說, text: 多謝將軍。}], prompt: ""}
+          - {id: 2-8-4, shot: 近景, chars: [顧淵], scene: 牆角, action: 默默看著、有些不忍, dialogue: [{who: 顧淵, t: 心聲, text: 好傢夥，連貼身信物和調兵令都直接交出來了。這人單純得讓人有點不忍心。}], prompt: ""}
+
+  - sec: 3
+    title: 庭院餘溫，信物微涼
+    pages:
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 全景, chars: [呂布], scene: 小院門口夜色，月光如水, action: 呂布走路差點順拐、一臉傻笑離去, dialogue: [], prompt: ""}
+          - {id: 3-9-2, shot: 中景, chars: [貂蟬], scene: 庭院月光，白菊一片清輝, action: 貂蟬獨自站在花叢旁，低頭看掌心虎佩，餘溫漸漸變涼, dialogue: [], prompt: ""}
+          - {id: 3-9-3, shot: 近景, chars: [顧淵, 貂蟬], scene: 庭院石凳, action: 顧淵端熱茶遞給她、在石凳坐下, dialogue: [{who: 顧淵, t: 說, text: 大魚釣上來了，咱們的女一號怎麼反倒不高興？}], prompt: ""}
+          - {id: 3-9-4, shot: 近景, chars: [貂蟬], scene: 同上, action: 摩挲杯壁，聲音低微, dialogue: [{who: 貂蟬, t: 說, text: 他並不像傳言那樣是個十惡不赦的魔頭。他只是太孤獨，也太直率。我們卻在算計他，利用這份真心。}], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 特寫, chars: [貂蟬], scene: 掌心玄鐵虎佩, action: 低聲說著不忍, dialogue: [{who: 貂蟬, t: 說, text: 他把最珍貴的東西，交給了一個才見過兩面的女子。}], prompt: ""}
+          - {id: 3-10-2, shot: 中景, chars: [顧淵, 貂蟬], scene: 白菊旁，並肩, action: 顧淵站起走到她身側、與她並肩望白菊, dialogue: [{who: 顧淵, t: 說, text: 妳這份善念很難得。但妳想過沒有，如果沒有這場連環計，呂布的結局會是什麼？}], prompt: ""}
+          - {id: 3-10-3, shot: 近景, chars: [顧淵], scene: 同上, action: 神色從容, dialogue: [{who: 顧淵, t: 說, text: 董卓猜忌已到頂點，只是暫時還用得上這把刀。哪天找到更聽話的打手，第一件事就是卸磨殺驢。}], prompt: ""}
+          - {id: 3-10-4, shot: 近景, chars: [顧淵, 貂蟬], scene: 同上, action: 轉頭看她的眼睛、嘴角揚起從容笑意, dialogue: [{who: 顧淵, t: 說, text: 這場局，對董卓是死局，對呂布卻是逼寶刀出鞘的唯一契機。將來他想通了，不但不會恨妳，還會感激妳。}], prompt: ""}
+      - page: 11
+        panels:
+          - {id: 3-11-1, shot: 近景, chars: [貂蟬], scene: 庭院, action: 愧疚散去、失笑出聲, dialogue: [{who: 貂蟬, t: 說, text: 公子這張嘴，連死局都能說成造化。}], prompt: ""}
+          - {id: 3-11-2, shot: 特寫, chars: [貂蟬], scene: 虎佩被收進袖中, action: 把虎佩收入袖，抬眸時眼底清亮堅定, dialogue: [{who: 貂蟬, t: 說, text: 既然如此，我便不再猶豫了。兩日後的秋宴，且看誰先沉不住氣。}], prompt: ""}
+
+  - sec: 4
+    title: 城北密報，風雨欲來
+    pages:
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 全景, chars: [董卓], scene: 城北承天侯府主殿，奢華過分、酒肉氣味、烏雲壓頂, action: 董卓正抓黃金酒壺灌酒，殿中一名黑衣暗影密探單膝跪地, dialogue: [{who: 密探, t: 說, text: 啟稟侯爺！呂布都統今日黃昏脫下戰甲微服出營，提著禮品去了城南一處破敗小院。}], prompt: ""}
+          - {id: 4-12-2, shot: 近景, chars: [密探], scene: 同上, action: 腦袋貼地聲音發顫, dialogue: [{who: 密探, t: 說, text: 他當場向王允的義女貂蟬求親，還把隨身的玄鐵虎佩解下來當定親信物。}], prompt: ""}
+          - {id: 4-12-3, shot: 特寫, chars: [董卓], scene: 同上, action: 動作僵住，一隻白玉酒杯被狠狠摔在地上四分五裂, dialogue: [{who: 董卓, t: 說, text: 你說什麼？！}], prompt: ""}
+          - {id: 4-12-4, shot: 近景, chars: [董卓], scene: 殿中魔道煞氣翻湧、空氣驟冷，舞姬跪地瑟瑟發抖, action: 橫肉陰得能滴出黑水、三角眼凶光, dialogue: [{who: 董卓, t: 說, text: 呂布那個連話都說不了幾句的木頭疙瘩，居然背著本侯私會女人，還把虎佩都送出去了？}], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 4-13-1, shot: 近景, chars: [密探], scene: 侯府主殿, action: 渾身一抖回報, dialogue: [{who: 密探, t: 說, text: 那女子容色清麗絕倫，宛如天仙下凡。呂都統怕是昨日巡城時一眼看中。}], prompt: ""}
+          - {id: 4-13-2, shot: 特寫, chars: [董卓], scene: 同上, action: 猜忌被赤裸狂熱的貪婪與嫉妒點燃, dialogue: [{who: 董卓, t: 說, text: 好一個宛如天仙下凡。翅膀硬了啊，奉先……}], prompt: ""}
+          - {id: 4-13-3, shot: 中景, chars: [董卓], scene: 紫檀木大案在掌下碎成粉末, action: 一巴掌拍碎桌面、魔道黑氣滾滾站起, dialogue: [{who: 董卓, t: 說, text: 傳本侯令諭！明日一早送燙金紅帖去城南王家。兩日後的秋宴，本侯點名要王允帶著他的寶貝女兒來獻藝助興。敢推辭，便以私通外敵論處，抄家滅門。}], prompt: ""}
+          - {id: 4-13-4, shot: 遠景, chars: [], scene: 殿外夜風呼嘯，廊下血色燈籠劇烈搖晃, action: 密探連滾帶爬退出, dialogue: [{who: 旁白, t: 旁白, text: 一場即將吞沒整座承天城的風暴。}], prompt: ""}
+      - page: 14
+        panels:
+          - {id: 4-14-1, shot: 中景, chars: [顧淵], scene: 城南小院偏房，油燈光, action: 盤膝閉目的顧淵感應到北方沖天魔煞，嘴角勾起盡在掌握的微笑, dialogue: [], prompt: ""}
+          - {id: 4-14-2, shot: 近景, chars: [靈素], scene: 識海，銀輝星盤, action: 靈素端星盤飄出、一臉「我就知道」, dialogue: [{who: 靈素, t: 說, text: 一號星門修復進度已達三成半，剩餘約四日。城北那頭肥豬已被氣炸了肺，明早紅帖就會準時拍在王老爺子臉上。}], prompt: ""}
+          - {id: 4-14-3, shot: 近景, chars: [靈素, 顧淵], scene: 同上, action: 靈素斜睨顧淵, dialogue: [{who: 靈素, t: 說, text: 樓主，您這釣魚執法玩得挺溜啊。兩日後那老魔頭可是金丹後期巔峰，別讓咱們剛簽下的煉氣一層小萌新蹭破半點油皮。}, {who: 顧淵, t: 心聲, text: 放心，有本座在，翻不了天。}], prompt: ""}
+          - {id: 4-14-4, shot: 全景, chars: [顧淵], scene: 偏房吹熄油燈後，窗外月光, action: 顧淵伸懶腰、舒舒服服躺回床上, dialogue: [{who: 顧淵, t: 心聲, text: 睡覺。養足精神，兩天後去侯府吃大席看大片。}], prompt: ""}

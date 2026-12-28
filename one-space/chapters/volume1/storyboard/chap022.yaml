@@ -1,0 +1,106 @@
+# 第二十二章　城破血夜，霸刀斬魔 — 分鏡
+# 原文：chapters/volume1/chap022.md（四節）
+# 角色：characters.yaml、_new_characters_D.yaml　畫風與欄位：style.yaml
+# 本章末節止於相擁，後續只用暗示
+
+chapter: 22
+source: chapters/volume1/chap022.md
+sections:
+
+  - sec: 1
+    title: 夜襲高台，玄甲再起
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 全景, chars: [], scene: 子夜烏雲遮月，城東軍營方向爆出巨響、火光映紅半邊夜空, action: 爆炸火光沖天, dialogue: [{who: 旁白, t: 旁白, text: 轟——！}], prompt: ""}
+          - {id: 1-1-2, shot: 中景, chars: [呂布], scene: 軍營校場，數千邊軍沸騰, action: 呂布高舉畫戟怒吼，兩名監軍被一戟挑飛, dialogue: [{who: 呂布, t: 說, text: 董卓老賊倒行逆施、殘害忠良！願隨我斬魔除惡者，拔刀出營！}], prompt: ""}
+          - {id: 1-1-3, shot: 全景, chars: [王允], scene: 城南升起赤紅玄甲門信號煙火，緊閉三年的大門洞開, action: 三百名黑甲死士跟在白髮王允身後湧進長街，王允提飲血古劍、老眼燒得發亮, dialogue: [{who: 王允, t: 說, text: 玄甲門弟子聽令！隨老夫殺上城北高台。血債，今日血償！}], prompt: ""}
+          - {id: 1-1-4, shot: 全景, chars: [], scene: 城防營城門，一刀劈開鎖鏈, action: 副將趙鐵柱劈斷城防鎖鏈接應精銳，三路人馬趁夜合圍城北高台, dialogue: [{who: 旁白, t: 旁白, text: 血債血償！}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 全景俯視, chars: [顧淵, 貂蟬], scene: 半里外鐘樓飛簷，遠處火光漫天, action: 顧淵靠青瓦捧一壺溫好的桂花釀，貂蟬站在旁邊神色專注, dialogue: [{who: 顧淵, t: 說, text: 哇喔，王老爺子這手太帥了吧？平常在院子裡咳得像快斷氣，一抄起劍跑得比小夥子還快。}], prompt: ""}
+          - {id: 1-2-2, shot: 近景, chars: [靈素], scene: 識海, action: 靈素翻白眼, dialogue: [{who: 靈素, t: 說, text: 人家那是燃燒築基殘軀的氣血在拚命。不過忍三年，還能拉出三百死士，外加城防營裡應外合，這老爺子是個狠人。}], prompt: ""}
+          - {id: 1-2-3, shot: 特寫, chars: [貂蟬], scene: 鐘樓欄杆，火光映臉, action: 雙手握欄杆、指節微微發白, dialogue: [{who: 貂蟬, t: 說, text: 義父為了這一夜，三年沒睡過安穩覺。他每晚都擦那把生鏽的劍，就等著今夜讓它重新飲血。}], prompt: ""}
+          - {id: 1-2-4, shot: 近景, chars: [顧淵], scene: 同上, action: 往火光最盛處一指、語氣放軟, dialogue: [{who: 顧淵, t: 說, text: 放心，今夜過後他可以睡個好覺了。妳看，呂布已經殺到高台外圍了。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 全景, chars: [呂布], scene: 承天侯府朱漆大門被撞碎，盾陣親衛薄如紙糊, action: 赤色戰馬撞碎大門，呂布單人獨騎衝在最前，畫戟每揮帶起一片銀色戟芒, dialogue: [], prompt: ""}
+          - {id: 1-3-2, shot: 中景, chars: [董卓], scene: 高台，四名築基巔峰血衛撲下台階, action: 董卓披頭散髮衝出, dialogue: [], prompt: ""}
+          - {id: 1-3-3, shot: 全景, chars: [呂布], scene: 石柱旁，兩名血衛連人帶刀撞上石柱, action: 呂布連馬都沒停，一戟橫掃, dialogue: [], prompt: ""}
+          - {id: 1-3-4, shot: 仰視, chars: [呂布, 董卓], scene: 夜空，高台頂端, action: 呂布足尖一點馬背騰空十幾丈，像巨鷹撲向高台頂端的董卓, dialogue: [], prompt: ""}
+
+  - sec: 2
+    title: 霸刀斬虎，承天易主
+    pages:
+      - page: 4
+        panels:
+          - {id: 2-4-1, shot: 近景, chars: [董卓], scene: 高台，月被烏雲遮住, action: 董卓徹底瘋狂、咬破舌尖噴出精血, dialogue: [{who: 董卓, t: 說, text: 都給本侯上！殺了呂布，賞靈石十萬。封萬戶侯！}], prompt: ""}
+          - {id: 2-4-2, shot: 全景, chars: [董卓], scene: 黑紅煞氣沖天，在半空凝成三丈高青面獠牙的血魔虛影，高台青石地面寸寸崩裂, action: 董卓身後血魔虛影現形, dialogue: [], prompt: ""}
+          - {id: 2-4-3, shot: 近景, chars: [貂蟬, 顧淵], scene: 鐘樓, action: 貂蟬臉色微白，顧淵抿酒語氣穩, dialogue: [{who: 貂蟬, t: 說, text: 好強的魔煞。呂布只是金丹中期，硬拚得過嗎？}, {who: 顧淵, t: 說, text: 這肥豬在燒本源拚命。但今天決勝負的不是修為，是呂布斬不斬得斷心裡那條鎖鏈。}], prompt: ""}
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 全景, chars: [董卓, 呂布], scene: 高台，血色巨掌當頭拍下, action: 董卓狂笑操縱血魔，呂布持戟的手臂一沉，腳下青石陷下半尺、嘴角溢血、單膝微彎, dialogue: [{who: 董卓, t: 說, text: 呂布！沒有本侯，你算什麼東西？！給我跪下！你永遠只是我董卓的一條狗。}], prompt: ""}
+          - {id: 2-5-2, shot: 特寫, chars: [呂布], scene: 腦海拼貼，城南小院那雙清澈眼睛、腰間晃動的虎佩、迴廊下神祕表親的背影, action: 千鈞一髮時閃過的回憶, dialogue: [{who: 旁白, t: 旁白, text: 若沒有足以刺痛你的契機，你這輩子只會像一頭套著鐵鍊的盲獅。}], prompt: ""}
+          - {id: 2-5-3, shot: 特寫, chars: [呂布], scene: 血魔壓頂，他再次咬破舌尖, action: 怒吼，一道鎖鏈在他身後哢嚓碎裂的意象, dialogue: [{who: 呂布, t: 說, text: 去你娘的恩情！去你娘的盲獅！}], prompt: ""}
+          - {id: 2-5-4, shot: 全景, chars: [呂布], scene: 一股更狂暴的戰意沖天而起，硬生生撕開頭頂血魔煞氣, action: 呂布仰天長嘯、金丹瓶頸鬆動, dialogue: [{who: 呂布, t: 說, text: 董卓！這一戟，斬的是你這老賊，也是我呂布過去三年的窩囊。}], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 近景, chars: [呂布], scene: 血魔巨掌拍落，左肩甲冑被撕開，一蓬深可見骨的血雨, action: 他不退反進、放棄所有防禦，眼神亮得嚇人, dialogue: [], prompt: ""}
+          - {id: 2-6-2, shot: 特寫, chars: [董卓], scene: 心口經脈絞痛，血魔虛影凝滯半息, action: 董卓瞳孔一縮、難以置信, dialogue: [{who: 董卓, t: 說, text: 什麼？你瘋了不成？}], prompt: ""}
+          - {id: 2-6-3, shot: 全景, chars: [呂布, 董卓], scene: 畫戟化作撕開黑夜的銀龍，貫穿血魔虛影, action: 呂布雙手握戟灌入全身真元刺向董卓心口, dialogue: [{who: 呂布, t: 說, text: 死吧！}], prompt: ""}
+          - {id: 2-6-4, shot: 中景, chars: [呂布, 董卓], scene: 盤龍石柱, action: 畫戟前胸入後背出，把董卓釘在石柱上；呂布單手震拔畫戟，董卓身軀滑落氣絕, dialogue: [{who: 呂布, t: 說, text: 三年恩怨，兩清了。}], prompt: ""}
+      - page: 7
+        panels:
+          - {id: 2-7-1, shot: 全景, chars: [呂布], scene: 高台，殘存親衛丟下兵器跪降, action: 歡呼聲如山呼海嘯, dialogue: [{who: 旁白, t: 旁白, text: 董卓老賊死了！呂將軍威武！}], prompt: ""}
+          - {id: 2-7-2, shot: 中景, chars: [王允], scene: 高台血泊旁，先師靈位, action: 王允拄劍登台，老淚縱橫、仰天長笑三聲，對靈位深深拜下, dialogue: [], prompt: ""}
+          - {id: 2-7-3, shot: 近景, chars: [顧淵, 貂蟬], scene: 鐘樓，戰火漸息, action: 顧淵舉酒壺遙敬，轉頭笑問, dialogue: [{who: 顧淵, t: 說, text: 漂亮。妥妥的年度最佳動作片男主角。小蟬，這場戲還滿意嗎？}], prompt: ""}
+          - {id: 2-7-4, shot: 特寫, chars: [貂蟬], scene: 眼底映著火光, action: 吐出一口長氣，笑了, dialogue: [{who: 貂蟬, t: 說, text: 義父大仇得報，百姓也不用再受魚肉了。今夜是三年來月色最乾淨的一夜。}], prompt: ""}
+
+  - sec: 3
+    title: 塵埃落定，月下道別
+    pages:
+      - page: 8
+        panels:
+          - {id: 3-8-1, shot: 全景, chars: [], scene: 次日傍晚承天城，安民告示張貼、私庫被查封賑濟百姓, action: 百姓圍觀告示，秩序恢復, dialogue: [], prompt: ""}
+          - {id: 3-8-2, shot: 中景, chars: [貂蟬, 顧淵], scene: 城南小院，白菊, action: 貂蟬提竹水壺澆菊，顧淵換回月白長袍躺竹搖椅搖紙扇啃靈果, dialogue: [{who: 顧淵, t: 說, text: 王老爺子今天怎麼還沒回來？該不會一上任就沉迷數錢，無法自拔了吧？}], prompt: ""}
+          - {id: 3-8-3, shot: 近景, chars: [貂蟬, 靈素], scene: 同上, action: 貂蟬輕笑，靈素在識海插話, dialogue: [{who: 貂蟬, t: 說, text: 義父去城防營商議重整北嶺秩序，還要清點玄甲門舊部的撫卹名單呢。}, {who: 靈素, t: 說, text: 王老爺子在侯府庫房激動得差點揪斷鬍子，因為他找到了玄甲門的祖傳陣盤。}], prompt: ""}
+          - {id: 3-8-4, shot: 中景, chars: [貂蟬, 呂布], scene: 院門，三聲輕叩, action: 貂蟬開門，門外呂布換乾淨玄色常服，左肩纏厚厚繃帶，脊背挺直，眉宇陰鬱盡散, dialogue: [], prompt: ""}
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 中景, chars: [呂布, 顧淵], scene: 院中石桌, action: 呂布坐下對啃果子的顧淵爽朗大笑, dialogue: [{who: 呂布, t: 說, text: 如果我沒猜錯，這位就是侯府大殿裡一袖子扇飛董卓魔掌的遠房表親吧？}], prompt: ""}
+          - {id: 3-9-2, shot: 近景, chars: [顧淵], scene: 同上, action: 不裝了、笑瞇瞇拱手, dialogue: [{who: 顧淵, t: 說, text: 在下顧淵。借王家名頭一用，還望將軍莫怪。}], prompt: ""}
+          - {id: 3-9-3, shot: 近景, chars: [呂布], scene: 同上, action: 眼神清明, dialogue: [{who: 呂布, t: 說, text: 怪？從城東偶遇、小院提親，到秋宴上故意掛著虎佩激怒董卓……全是你們設好的連環計吧？拿我當刀去捅死董卓。}], prompt: ""}
+          - {id: 3-9-4, shot: 近景, chars: [貂蟬], scene: 院中沉默一瞬, action: 沒有半句狡辯，鄭重欠身, dialogue: [{who: 貂蟬, t: 說, text: 是。利用將軍的真心，貂蟬心中有愧。將軍若有怨懟，我願領受任何責難。}], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 中景, chars: [呂布, 貂蟬, 顧淵], scene: 院中, action: 呂布哈哈大笑後起身，對兩人深深一拜, dialogue: [{who: 呂布, t: 說, text: 我感謝你們還來不及。若沒有這把火逼我破釜沉舟，我這輩子只會像條傻狗，被榨乾價值，死在陰溝裡。}], prompt: ""}
+          - {id: 3-10-2, shot: 特寫, chars: [呂布], scene: 同上, action: 眼底沒有兒女私情，只剩戰友般敬重，伸出右手掌心, dialogue: [{who: 呂布, t: 說, text: 既然戲演完了，那枚虎佩，也該物歸原主了吧？}], prompt: ""}
+          - {id: 3-10-3, shot: 特寫, chars: [貂蟬], scene: 她解下硃紅絲帶，雙手捧玄鐵虎佩放入他掌心, action: 展顏一笑, dialogue: [{who: 貂蟬, t: 說, text: 物歸原主。祝將軍今後如猛虎出柙，再無枷鎖，縱橫北嶺。}], prompt: ""}
+          - {id: 3-10-4, shot: 全景, chars: [呂布], scene: 夕陽下巷口，玄色背影高大瀟灑, action: 他把虎佩繫回腰間後說走就走, dialogue: [{who: 呂布, t: 說, text: 王姑娘，妳比世上九成九的男兒都強。往後只要我還在承天城一天，就沒人敢動妳與王老先生半根寒毛。告辭！}], prompt: ""}
+      - page: 11
+        panels:
+          - {id: 3-11-1, shot: 近景, chars: [顧淵], scene: 院中，腳步聲消失在巷口, action: 摸著下巴嘖嘖感嘆, dialogue: [{who: 顧淵, t: 說, text: 好傢伙，這哥們兒心結一解，氣場全變了。帥得我都想跟他拜把子。看來這把絕世好刀，總算開鋒了。}], prompt: ""}
+          - {id: 3-11-2, shot: 近景, chars: [靈素, 顧淵], scene: 識海, action: 靈素冷哼，顧淵翻白眼, dialogue: [{who: 靈素, t: 說, text: 人家那叫拿得起放得下。不像某些人，明明只是來修個星門，結果把自己都快搭進去了。}, {who: 顧淵, t: 心聲, text: 喂喂喂，說誰呢？本座這叫俠骨柔情，懂不懂？}], prompt: ""}
+          - {id: 3-11-3, shot: 特寫, chars: [顧淵, 貂蟬], scene: 院中，貂蟬在一旁忍俊不禁, action: 顧淵乾咳掩飾尷尬, dialogue: [], prompt: ""}
+
+  - sec: 4
+    title: 星門將啟，秋夜心聲
+    pages:
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 全景, chars: [], scene: 夜幕降臨，明月升上中天，銀輝灑在白菊花瓣上，小院重新安靜, action: 空院月色, dialogue: [{who: 旁白, t: 旁白, text: 王允傳話說今晚宿在侯府議事廳。}], prompt: ""}
+          - {id: 4-12-2, shot: 近景, chars: [靈素], scene: 識海，流轉銀輝的星盤, action: 靈素一本正經播報後翻白眼, dialogue: [{who: 靈素, t: 說, text: 一號星門預計明日辰時初刻徹底穩固。順便提醒，某個在屋頂陪賞月亮、在院裡吃人嘴軟的大樓主，該不會真打算明早拍拍屁股空手走人吧？}], prompt: ""}
+          - {id: 4-12-3, shot: 近景, chars: [顧淵], scene: 識海內對話, action: 顧淵在心裡嘆氣, dialogue: [{who: 顧淵, t: 心聲, text: 人家小蟬剛跟義父團聚，大仇得報，正是留下來大展身手的時候。難道我還能強行把人綁回萬界樓當花瓶？}], prompt: ""}
+          - {id: 4-12-4, shot: 中景, chars: [顧淵, 貂蟬], scene: 白菊花叢旁，月光落在她清麗側臉勾一圈溫柔銀邊, action: 顧淵走到賞花的貂蟬身旁並肩站著, dialogue: [{who: 顧淵, t: 說, text: 明天清晨，我就要離開了。如果妳願意，我可以帶妳回萬界樓。那裡靈氣濃郁百倍，功法資源應有盡有。}], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 4-13-1, shot: 近景, chars: [貂蟬], scene: 她撫過一朵純白菊花, action: 抬頭平靜堅定望進他眼底, dialogue: [{who: 貂蟬, t: 說, text: 顧公子，謝謝你。可是我不能去。義父年紀大了，當年為留一線火種落了一身暗傷，承天城百廢待興，我不能自私地丟下他。}], prompt: ""}
+          - {id: 4-13-2, shot: 近景, chars: [貂蟬], scene: 仰望明月, action: 眼底有光, dialogue: [{who: 貂蟬, t: 說, text: 而且，我也不想一輩子躲在公子身後，當個被保護的弱女子。}], prompt: ""}
+          - {id: 4-13-3, shot: 近景, chars: [貂蟬, 顧淵], scene: 同上, action: 她笑著說出約定, dialogue: [{who: 貂蟬, t: 說, text: 總有一天，我要靠自己的雙腳在青玄界一步步走上高處。等我有資格站在公子身邊那天，再親自去萬界樓找你，好不好？}], prompt: ""}
+          - {id: 4-13-4, shot: 近景, chars: [顧淵], scene: 同上, action: 心頭一暖，揉了揉她的發頂, dialogue: [{who: 顧淵, t: 說, text: 好。這才是我認識的貂蟬。我等妳，萬界樓的大門永遠為妳開著。}], prompt: ""}
+      - page: 14
+        panels:
+          - {id: 4-14-1, shot: 特寫, chars: [貂蟬], scene: 她偏頭避開他收回的手，上前半步，距離不足半尺，白菊幽香, action: 一雙微涼的手緊緊握住顧淵的手, dialogue: [], prompt: ""}
+          - {id: 4-14-2, shot: 特寫, chars: [貂蟬], scene: 月色下，向來清冷自持的臉龐耳根悄悄染上緋紅, action: 直直望著他，嘴角揚起清醒又大膽的笑意, dialogue: [{who: 貂蟬, t: 說, text: 顧公子，路還很長，重逢也不知要等多少年。我不想讓這場相遇在明天清晨留下遺憾。今夜……你可願為我留下來？}], prompt: ""}
+          - {id: 4-14-3, shot: 全景, chars: [], scene: 滿園白菊在夜風中輕輕搖曳, action: 風吹花瓣, dialogue: [], prompt: ""}
+          - {id: 4-14-4, shot: 近景, chars: [顧淵, 貂蟬], scene: 月下，兩人身影貼近成剪影, action: 顧淵反握她的手，笑嘆, dialogue: [{who: 顧淵, t: 說, text: 傻丫頭……面對妳這樣的要求，我怎麼可能拒絕得了？}], prompt: ""}

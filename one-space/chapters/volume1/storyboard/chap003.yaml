@@ -1,0 +1,122 @@
+# 第三章　仙子歸山，客卿臨門 — 分鏡
+# 原文：chapters/volume1/chap003.md（五節，對應插圖 01-003-01～05）
+# 角色：characters.yaml、_new_characters_A.yaml　畫風與欄位：style.yaml
+# dialogue 的 t：說／心聲／旁白　prompt 留空
+
+chapter: 3
+source: chapters/volume1/chap003.md
+sections:
+
+  - sec: 1
+    title: 故土重踏，蛻變重生
+    pages:
+      - page: 1
+        panels:
+          - {id: 1-1-1, shot: 全景, chars: [顧淵, 柳清虛], scene: 青玄界東華靈嶽青雲觀後山斷崖，暮色，枯草、岩壁劍痕與乾涸血跡，青色光門化作星芒散去, action: 兩人並肩踏出光門, dialogue: [], prompt: ""}
+          - {id: 1-1-2, shot: 近景, chars: [顧淵], scene: 山風，眼底紫金流光掃視四周，地底靈脈乾涸的意象, action: 吸一口山風皺眉, dialogue: [{who: 顧淵, t: 說, text: 呼——外面的空氣還是這麼……窮酸啊。}], prompt: ""}
+          - {id: 1-1-3, shot: 中景, chars: [顧淵, 柳清虛], scene: 斷崖，他順手替她擋半邊山風, action: 顧淵吐槽、柳清虛閉目感受山石, dialogue: [{who: 顧淵, t: 說, text: 難怪大師姐以前修煉那麼辛苦，簡直是在沙漠裡拿湯匙挖井。}], prompt: ""}
+          - {id: 1-1-4, shot: 近景, chars: [柳清虛], scene: 暮色中破敗卻脊樑挺直的青雲觀大殿遠景在她眼中, action: 睜眼，眸中沒有絕望而是沉穩自信, dialogue: [{who: 柳清虛, t: 說, text: 以前確實苦，但從今往後不會了。}], prompt: ""}
+      - page: 2
+        panels:
+          - {id: 1-2-1, shot: 近景, chars: [柳清虛, 顧淵], scene: 同上, action: 她難得淺笑、伸手替他撫平被風吹皺的月白衣領, dialogue: [{who: 柳清虛, t: 說, text: 歡迎來到青雲觀。這裡比不上你那座萬界神殿氣派……嗯，你那座神殿現在也挺破的。}], prompt: ""}
+          - {id: 1-2-2, shot: 特寫, chars: [顧淵], scene: 同上, action: 被補刀整樂了，伸手捏她鼻尖, dialogue: [{who: 顧淵, t: 說, text: 大師姐，妳吐槽起人來越來越順口了啊？是不是跟靈素學壞了？}], prompt: ""}
+          - {id: 1-2-3, shot: 近景, chars: [柳清虛], scene: 同上, action: 耳根微熱、拍開他的手、板起臉, dialogue: [{who: 柳清虛, t: 說, text: 休得無禮。待會兒見了陸遠與芷萱，約法三章。第一，不准隨便動手動腳。第二，不准講那些奇怪的幹話。}], prompt: ""}
+          - {id: 1-2-4, shot: 近景, chars: [柳清虛, 顧淵], scene: 同上, action: 顧淵歪頭追問、她面不改色, dialogue: [{who: 顧淵, t: 說, text: 那第三呢？}, {who: 柳清虛, t: 說, text: 第三，不准問我第三是什麼。}], prompt: ""}
+      - page: 3
+        panels:
+          - {id: 1-3-1, shot: 中景, chars: [顧淵], scene: 斷崖下羊腸小道，隨時會塌的碎石, action: 顧淵往腳下看，苦笑, dialogue: [{who: 顧淵, t: 說, text: ……遵命，大師姐。請問咱們怎麼回大殿？走這條隨時會塌的羊腸小道？}], prompt: ""}
+          - {id: 1-3-2, shot: 特寫, chars: [柳清虛], scene: 同上, action: 嘴角微揚、水靈之力湧動, dialogue: [{who: 柳清虛, t: 說, text: 不必。}], prompt: ""}
+
+  - sec: 2
+    title: 御風踏雲，威壓橫掃
+    pages:
+      - page: 4
+        panels:
+          - {id: 2-4-1, shot: 全景俯視, chars: [柳清虛, 顧淵], scene: 後山上空，一朵晶瑩水藍靈雲托著兩人，清越劍鳴, action: 御雲直奔青雲觀正殿, dialogue: [{who: 旁白, t: 旁白, text: 嗡——！}], prompt: ""}
+          - {id: 2-4-2, shot: 中景, chars: [林芷萱, 陸遠], scene: 青雲觀演武場，氣氛冰冷, action: 林芷萱眼眶泛紅、手緊攥劣質金瘡藥，陸遠左臂纏厚繃帶、握缺口鐵劍, dialogue: [{who: 林芷萱, t: 說, text: 二師兄，大師姐跳崖半天了，還沒消息。要是大師姐出事，我跟師尊可怎麼辦。}], prompt: ""}
+          - {id: 2-4-3, shot: 近景, chars: [陸遠], scene: 同上, action: 咬牙悲壯、準備立遺囑的表情, dialogue: [{who: 陸遠, t: 說, text: 三師妹別哭。就算七天後王騰打上來，我陸遠拼了命也要拉幾個墊背，絕不讓他們踏進密閣半步。}], prompt: ""}
+          - {id: 2-4-4, shot: 全景, chars: [陸遠, 林芷萱], scene: 上空雲層猛震、浩瀚靈壓壓下，幾個煉氣小道童一屁股坐倒, action: 眾人駭然抬頭, dialogue: [], prompt: ""}
+      - page: 5
+        panels:
+          - {id: 2-5-1, shot: 近景, chars: [陸遠, 林芷萱], scene: 同上, action: 陸遠握劍的手發抖、仍跨前一步把林芷萱護在身後, dialogue: [{who: 陸遠, t: 說, text: 難道是王家金丹老怪提前殺上山了？！來得好！青雲觀弟子寧死不屈——}], prompt: ""}
+          - {id: 2-5-2, shot: 全景, chars: [柳清虛, 顧淵], scene: 水藍靈光緩緩落下，演武場中央, action: 柳清虛落地、顧淵負手立於身後, dialogue: [{who: 柳清虛, t: 說, text: 閉嘴，鬼吼鬼叫震得我耳朵疼。}], prompt: ""}
+          - {id: 2-5-3, shot: 特寫, chars: [陸遠], scene: 同上, action: 怒吼卡在喉嚨、眼睛瞪大像被掐住脖子的公雞, dialogue: [{who: 陸遠, t: 說, text: 大……大師姐？！}], prompt: ""}
+          - {id: 2-5-4, shot: 中景, chars: [林芷萱, 柳清虛], scene: 同上, action: 林芷萱提裙衝過來，柳清虛扶住她、語氣柔和, dialogue: [{who: 林芷萱, t: 說, text: 大師姐妳沒死！太好了！}, {who: 柳清虛, t: 說, text: 哭什麼，我命硬得很。}], prompt: ""}
+      - page: 6
+        panels:
+          - {id: 2-6-1, shot: 近景, chars: [陸遠], scene: 同上, action: 倒吸涼氣、打量她, dialogue: [{who: 陸遠, t: 說, text: 大師姐！妳身上的傷全好了？剛才那是御空飛行？妳突破金丹了嗎？}], prompt: ""}
+          - {id: 2-6-2, shot: 中景, chars: [顧淵], scene: 同上, action: 負手打量古樸道觀、適時輕咳一聲, dialogue: [{who: 顧淵, t: 說, text: 咳。}], prompt: ""}
+
+  - sec: 3
+    title: 大殿引薦，首席客卿
+    pages:
+      - page: 7
+        panels:
+          - {id: 3-7-1, shot: 中景, chars: [顧淵, 柳清虛, 陸遠, 林芷萱], scene: 青雲觀正殿前，眾人目光齊刷刷轉向月白青年, action: 顧淵眉目溫潤、從容淡定, dialogue: [], prompt: ""}
+          - {id: 3-7-2, shot: 特寫, chars: [陸遠], scene: 腦中小劇場，返老還童的化神老怪物剪影, action: 眼神一凝、腦補整套隱世高人劇本, dialogue: [], prompt: ""}
+          - {id: 3-7-3, shot: 中景, chars: [柳清虛, 顧淵], scene: 同上, action: 柳清虛轉身對顧淵微微欠身、向全觀宣佈, dialogue: [{who: 柳清虛, t: 說, text: 這位是顧淵顧公子。半天前我墜崖身受火毒重創，全賴顧公子出手相救，重塑道基，助我跨入半步金丹。如今顧公子願隨我回觀，共抗王氏。}], prompt: ""}
+          - {id: 3-7-4, shot: 特寫, chars: [陸遠], scene: 同上, action: 眼珠差點瞪出來, dialogue: [{who: 陸遠, t: 說, text: 重塑道基？！一步跨入半步金丹？}], prompt: ""}
+      - page: 8
+        panels:
+          - {id: 3-8-1, shot: 近景, chars: [陸遠, 林芷萱], scene: 同上, action: 陸遠壓低聲音對林芷萱, dialogue: [{who: 陸遠, t: 說, text: 能替人重塑道基、直接推到半步金丹的，連王氏那個五品偽丹老頭都做不到。顧公子身上半點靈力波動都沒有，那是返璞歸真，是真正站在雲端的世外大能啊。}], prompt: ""}
+          - {id: 3-8-2, shot: 全景, chars: [陸遠, 林芷萱], scene: 青石板廣場，一眾小道童整齊跪倒, action: 齊刷刷行大禮，膝蓋砸得咚咚響, dialogue: [{who: 陸遠, t: 說, text: 二弟子陸遠、三弟子林芷萱，拜見顧前輩！謝前輩再造青雲之恩！}], prompt: ""}
+          - {id: 3-8-3, shot: 近景, chars: [顧淵], scene: 同上, action: 面不改色擺手、端出雲淡風輕的高人架子, dialogue: [{who: 顧淵, t: 說, text: 免禮免禮，自家人不必客氣。這都得歸功於你們大師姐道心堅定、資質絕佳，我不過順水推舟。}], prompt: ""}
+          - {id: 3-8-4, shot: 特寫, chars: [顧淵], scene: 同上, action: 嘴角抽一下, dialogue: [{who: 顧淵, t: 心聲, text: 兄弟，你再吹下去我真要飄起來了。我現在也就剛築基一層，真打起來還得靠你大師姐罩著啊。}], prompt: ""}
+      - page: 9
+        panels:
+          - {id: 3-9-1, shot: 中景, chars: [柳清虛], scene: 正殿前，眾人拜倒, action: 她立於階上宣佈, dialogue: [{who: 柳清虛, t: 說, text: 自今日起，我以代掌門之名，正式迎請顧淵顧公子為青雲觀首席客卿，位同副掌門。全觀上下皆需敬重聽令，不得有半點怠慢。}], prompt: ""}
+          - {id: 3-9-2, shot: 全景, chars: [陸遠, 林芷萱], scene: 同上, action: 全場再次齊聲拜倒, dialogue: [{who: 陸遠, t: 說, text: 謹遵大師姐法旨！拜見顧首席！}], prompt: ""}
+          - {id: 3-9-3, shot: 特寫, chars: [林芷萱], scene: 前排，她偷偷抬眼, action: 瞄兩人、抿嘴偷笑，心細的丹修察覺異樣, dialogue: [{who: 林芷萱, t: 說, text: 二師兄，顧首席這麼俊朗，大師姐又這麼聽他的話，咱們觀裡是不是很快要有喜事了？}], prompt: ""}
+          - {id: 3-9-4, shot: 近景, chars: [陸遠, 林芷萱], scene: 同上, action: 陸遠撓後腦勺、滿臉正氣低聲斥責, dialogue: [{who: 陸遠, t: 說, text: 胡說什麼！顧前輩那是高人風範，怎麼看得上咱們這座窮山頭……呃，不過大師姐確實國色天香。}], prompt: ""}
+      - page: 10
+        panels:
+          - {id: 3-10-1, shot: 特寫, chars: [柳清虛], scene: 同上, action: 耳力極佳聽得一清二楚、耳根瞬間紅一截、狠狠瞪過去, dialogue: [], prompt: ""}
+          - {id: 3-10-2, shot: 中景, chars: [柳清虛, 陸遠, 林芷萱], scene: 同上, action: 兩人吐舌頭一溜煙跑掉, dialogue: [{who: 柳清虛, t: 說, text: 還不去準備熱茶客房？站在這裡嚼什麼舌根！陸遠，你傷還沒好，還不快去上藥。}], prompt: ""}
+          - {id: 3-10-3, shot: 近景, chars: [顧淵, 柳清虛], scene: 同上, action: 顧淵湊過去壞笑，柳清虛咬牙低聲警告, dialogue: [{who: 顧淵, t: 說, text: 三師妹那句顧姐夫聽著挺順耳的，要不以後就這麼叫？}, {who: 柳清虛, t: 說, text: 閉嘴。再笑，今晚你自己睡柴房。}], prompt: ""}
+
+  - sec: 4
+    title: 密閣探視，宿慧破迷
+    pages:
+      - page: 11
+        panels:
+          - {id: 4-11-1, shot: 全景, chars: [柳清虛, 顧淵], scene: 後山松林迴廊盡頭，玄鐵石門門縫滲出極寒白霜, action: 兩人穿過迴廊來到密閣前, dialogue: [], prompt: ""}
+          - {id: 4-11-2, shot: 全景, chars: [沈玄清], scene: 密閣中央萬年寒玉床，冷白寒氣，眉心一縷黑霜, action: 沈玄清靜靜昏睡，容顏清絕卻蒼白如紙, dialogue: [], prompt: ""}
+          - {id: 4-11-3, shot: 近景, chars: [柳清虛], scene: 床邊, action: 替師尊拉好錦被、聲音裡難掩擔憂, dialogue: [{who: 柳清虛, t: 說, text: 半年前師尊衝擊化神失敗，被極陰寒氣反噬，冰封神魂，至今未醒。}], prompt: ""}
+          - {id: 4-11-4, shot: 近景, chars: [顧淵], scene: 同上，眼底紫金流光亮起, action: 神色一正、開啟真視, dialogue: [{who: 顧淵, t: 說, text: 讓我看一眼。}], prompt: ""}
+      - page: 12
+        panels:
+          - {id: 4-12-1, shot: 特寫, chars: [沈玄清], scene: 真視意象，元嬰被無數黑色毒蛇般的陰冷煞氣纏繞吞噬, action: 煞氣盤繞, dialogue: [], prompt: ""}
+          - {id: 4-12-2, shot: 全景俯視, chars: [], scene: 真視穿透岩層，極深處半沉睡的青銅古鼎虛影，鼎下漆黑魔氣蠢蠢欲動, action: 視線一路下沉, dialogue: [], prompt: ""}
+          - {id: 4-12-3, shot: 近景, chars: [顧淵, 柳清虛], scene: 密閣, action: 顧淵收回真視、眉頭緊皺, dialogue: [{who: 顧淵, t: 說, text: 這根本不是什麼走火入魔。大師姐，妳知道九華祖靈脈這三百年為何枯竭嗎？}], prompt: ""}
+          - {id: 4-12-4, shot: 中景, chars: [顧淵], scene: 同上, action: 手指向地面, dialogue: [{who: 顧淵, t: 說, text: 後山地底鎮壓著一座上古重寶。三百年前九幽濁魔煞的封印鬆動，重寶為了壓制魔氣，才瘋狂吞噬祖靈脈。}], prompt: ""}
+      - page: 13
+        panels:
+          - {id: 4-13-1, shot: 近景, chars: [顧淵], scene: 同上, action: 看向床上的人、語氣沉重, dialogue: [{who: 顧淵, t: 說, text: 妳師尊半年前不是衝擊失敗，而是察覺封印將破，強行以元嬰之軀去修補，才被反噬重創。}], prompt: ""}
+          - {id: 4-13-2, shot: 特寫, chars: [柳清虛], scene: 同上, action: 渾身劇震、臉色發白, dialogue: [{who: 旁白, t: 旁白, text: 師尊是一個人默默扛下了滅頂之災。}], prompt: ""}
+          - {id: 4-13-3, shot: 近景, chars: [柳清虛, 顧淵], scene: 同上, action: 她急切抓住他的衣袖，他輕拍她手背, dialogue: [{who: 柳清虛, t: 說, text: 那……這九幽魔煞可有化解之法？}, {who: 顧淵, t: 說, text: 別急。等處理完山門前的雜魚，我引導妳體內的純陽清氣，替她護住心脈，爭取讓她短暫甦醒。}], prompt: ""}
+          - {id: 4-13-4, shot: 中景, chars: [柳清虛, 顧淵], scene: 同上, action: 她眼眶微紅重重一禮，他擺手開玩笑, dialogue: [{who: 顧淵, t: 說, text: 當牛做馬就算了，妳這身段多可惜。再說妳師尊這麼美……咳，這麼德高望重的前輩，於情於理也不能見死不救。}], prompt: ""}
+      - page: 14
+        panels:
+          - {id: 4-14-1, shot: 特寫, chars: [柳清虛], scene: 同上, action: 被那句這麼美噎到、沒好氣瞪人, dialogue: [{who: 柳清虛, t: 說, text: 走吧，別打擾師尊清修。}], prompt: ""}
+
+  - sec: 5
+    title: 奉茶試探，真視破妄
+    pages:
+      - page: 15
+        panels:
+          - {id: 5-15-1, shot: 中景, chars: [柳清虛, 顧淵], scene: 迴廊石桌，熱茶與靈果，暮色, action: 兩人坐下，她左右張望確認沒人, dialogue: [], prompt: ""}
+          - {id: 5-15-2, shot: 近景, chars: [柳清虛], scene: 同上, action: 從懷裡摸出精緻錦囊推給他，耳根悄悄泛紅, dialogue: [{who: 柳清虛, t: 說, text: 這是我偷偷攢下的雪山雲霧茶、三塊下品靈石，和兩瓶二品回氣丹。別讓陸遠他們看見，免得說我偏心。}], prompt: ""}
+          - {id: 5-15-3, shot: 特寫, chars: [顧淵], scene: 錦囊特寫，窮酸卻珍重, action: 心頭一暖、笑著收進懷裡, dialogue: [{who: 顧淵, t: 說, text: 多謝大師姐秘密發放的私房補貼。}], prompt: ""}
+          - {id: 5-15-4, shot: 近景, chars: [柳清虛], scene: 同上, action: 端起茶杯、神情柔和, dialogue: [{who: 柳清虛, t: 說, text: 每年春天去後山採幾兩嫩葉焙的。以前師尊醒著的時候最愛喝，後來她出事了，我就一直留著沒捨得喝。}], prompt: ""}
+      - page: 16
+        panels:
+          - {id: 5-16-1, shot: 近景, chars: [顧淵, 柳清虛], scene: 同上, action: 兩人舉杯輕碰, dialogue: [{who: 顧淵, t: 說, text: 用不了多久，咱們就能讓玄清前輩親口再喝上一杯妳泡的茶。}], prompt: ""}
+          - {id: 5-16-2, shot: 特寫, chars: [顧淵], scene: 同上，眉心微熱、紫金流光一閃, action: 剛喝一口手指忽然一頓, dialogue: [{who: 柳清虛, t: 說, text: 怎麼了？}], prompt: ""}
+          - {id: 5-16-3, shot: 全景俯視, chars: [陸遠, 林芷萱], scene: 真視如一張無形大網掃過青雲觀，前殿陸遠比劃著吹顧首席、林芷萱幫他換藥，丹房小道童扇蒲扇熬傷藥, action: 一切窮酸卻溫馨, dialogue: [], prompt: ""}
+          - {id: 5-16-4, shot: 特寫, chars: [顧淵], scene: 同上, action: 視線停在山門左側，嘴角勾起玩味冷笑, dialogue: [], prompt: ""}
+      - page: 17
+        panels:
+          - {id: 5-17-1, shot: 中景, chars: [孫道人], scene: 山門左側破舊巡山雜役房，米缸後面，真視下輪廓微亮, action: 灰青道袍中年道士老實臉、鬼鬼祟祟攥著腥臭的血煞傳訊符, dialogue: [], prompt: ""}
+          - {id: 5-17-2, shot: 近景, chars: [顧淵, 柳清虛], scene: 石桌, action: 顧淵放下茶杯、笑眯眯, dialogue: [{who: 顧淵, t: 說, text: 大師姐，觀裡是不是有個巡山雜役執事，姓孫？}], prompt: ""}
+          - {id: 5-17-3, shot: 特寫, chars: [柳清虛], scene: 同上, action: 眼神驟然變冷, dialogue: [{who: 柳清虛, t: 說, text: 孫道人？他入觀十年了，平日最老實木訥……怎麼，他有問題？}], prompt: ""}
+          - {id: 5-17-4, shot: 中景, chars: [顧淵, 柳清虛], scene: 暮色迴廊，她起身周身半步金丹殺氣凝聚, action: 顧淵拍衣袍起身、她握劍, dialogue: [{who: 顧淵, t: 說, text: 演技簡直能拿最佳配角獎。走吧，去會會這位影帝。}, {who: 柳清虛, t: 說, text: 敢勾結王氏害我差點葬身斷崖……找死。}], prompt: ""}
