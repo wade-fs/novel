@@ -19,3 +19,8 @@
     cd chapters/volume1/storyboard
     python3 -I build_prompts.py chap001        # 重新由 chapNNN.yaml 產生 prompts/chap001.jsonl
     python3 -I build_prompts.py --all          # 全部章節（prompt 欄為空的格會被跳過並提示）
+
+## 疊字與 PDF（人類端，圖片生成後）
+    python3 -I compose.py chap001              # 疊字到 images/comic/vol01/chap001/lettered/，並產生 images/comic/vol01/chap001.pdf
+    python3 -I compose.py chap001 --no-pdf     # 只疊字
+缺圖的格會以灰底標示 id，PDF 仍可產生，方便看漏了哪些。對白、旁白一律由 `chapNNN.yaml` 的 dialogue 疊上去，改字不必重生圖。
