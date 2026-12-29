@@ -27,7 +27,7 @@
 
 # 三、目錄結構
 
-1. 正文章節放置於 `chapters/volume1/` ～ `chapters/volume11/`；檔名各卷獨立計數：`chap001.md` ～ `chapXXX.md`。
+1. 正文章節放置於 `chapters/volume1/` ～ `chapters/volume18/`（第二部起續增）；檔名各卷獨立計數：`chap001.md` ～ `chapXXX.md`。人物番外（獨白、日誌、帳本等短篇，不入正傳）放 `chapters/extra/`，規則見該目錄 `README.md`。
 2. 設定與分卷大綱收錄於 `docs/`；各卷資料夾 `docs/arcs/<NN>/` 的固定檔案為 `README.md`、`chapters_outline.md`、`characters.md`（`summary.md` 視需要）。
 3. 插圖資源存放於 `images/`（`images/prompts/` 提示詞、`images/chapters/` 已生成插圖）。
 4. 詳細說明見 [README.md](README.md) 第八章。
