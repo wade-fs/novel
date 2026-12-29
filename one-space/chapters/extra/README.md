@@ -21,3 +21,8 @@
 | `children.md` | 微微、阿舟、明珠、星野 | 數數／練劍記／問題清單／場務報告 | 試寫 |
 | `shen_xuanqing.md` | 沈玄清 | 朱筆批註 | 試寫 |
 | `luo_hanyi.md` | 洛寒衣 | 劍訣筆記 | 試寫 |
+| `ji_mingyue.md` | 姬明月 | 硃批 | 試寫 |
+| `diao_chan.md` | 貂蟬 | 素箋 | 試寫 |
+| `xi_shi.md` | 西施 | 溪邊自語 | 試寫 |
+| `xi_huang.md` | 羲凰 | 休息記 | 試寫 |
+| `he_la_di_ya.md` | 赫拉迪雅 | 戰報 | 試寫 |
