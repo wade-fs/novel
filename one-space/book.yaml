@@ -18,8 +18,8 @@ project:
     - 紅顏養成
 
 scale:
-  total_volumes: 35
-  total_chapters: 1263
+  total_volumes: 36
+  total_chapters: 1293
   note: "各卷獨立計數；既有 1～11 卷為舊版存檔，全書重寫與後續卷次全面採用輕喜劇輕鬆路線（見 docs/arcs/writing_guide.md v2.0）"
   volumes:
     - { volume: 1, name: "第一卷 仙門歸來・青玄風雲", chapters: "001-023 (共 23 章，含卷一番外；v2.0 輕喜劇重寫完成)" }
@@ -57,10 +57,11 @@ scale:
     - { volume: 33, name: "第三十三卷 結繩界・留給明年的雨", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
     - { volume: 34, name: "第三十四卷 曆法界・差三天的節", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
     - { volume: 35, name: "第三十五卷 耕漁界・要不要", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 36, name: "第三十六卷 洪水界・水痕", chapters: "001-030 (共 30 章；第二部；遠古系列終卷；輕喜劇完稿)" }
 
 parts:
   - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-16（暫估，第十一卷後約再 5 卷）", status: in_progress }
-  - { part: 2, name: "第二部 諸天・世界群（諸天遊記）", goal: "萬界樓修復後的旅行；不使用修復度，無貫穿全部卷數的必成任務；萬界樓本質與諸天蝕者僅作背景暗線", volumes: "19-35（持續中）", status: in_progress }
+  - { part: 2, name: "第二部 諸天・世界群（諸天遊記）", goal: "萬界樓修復後的旅行；不使用修復度，無貫穿全部卷數的必成任務；萬界樓本質與諸天蝕者僅作背景暗線", volumes: "19-36（持續中）", status: in_progress }
   - { part: extra, name: "番外 萬界風月・異聞", goal: "歷史美女、神話傳說、他作世界觀借鑑、原創文明；短篇為主，不占正傳卷數、不影響修復度", status: open }
 
 structure:
