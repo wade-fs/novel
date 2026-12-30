@@ -18,8 +18,8 @@ project:
     - 紅顏養成
 
 scale:
-  total_volumes: 11
-  total_chapters: 449
+  total_volumes: 29
+  total_chapters: 1083
   note: "各卷獨立計數；既有 1～11 卷為舊版存檔，全書重寫與後續卷次全面採用輕喜劇輕鬆路線（見 docs/arcs/writing_guide.md v2.0）"
   volumes:
     - { volume: 1, name: "第一卷 仙門歸來・青玄風雲", chapters: "001-023 (共 23 章，含卷一番外；v2.0 輕喜劇重寫完成)" }
@@ -40,10 +40,21 @@ scale:
     - { volume: 16, name: "第十六卷 山海界・接棒", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
     - { volume: 17, name: "第十七卷 諸界歸位", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿)" }
     - { volume: 18, name: "第十八卷 萬界樓・歸位", chapters: "001-046 (共 46 章；v2.0 輕喜劇完稿；第一部終)" }
+    - { volume: 19, name: "第十九卷 萬界樓・三個人", chapters: "001-024 (共 24 章；第二部；輕喜劇完稿)" }
+    - { volume: 20, name: "第二十卷 連載界・下週見", chapters: "001-024 (共 24 章；第二部；輕喜劇完稿)" }
+    - { volume: 21, name: "第二十一卷 影戲界・同一天，兩個機位", chapters: "001-027 (共 27 章；第二部；輕喜劇完稿)" }
+    - { volume: 22, name: "第二十二卷 黃昏界・最後一頓晚飯", chapters: "001-027 (共 27 章；第二部；輕喜劇完稿)" }
+    - { volume: 23, name: "第二十三卷 山海界・接棒日", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 24, name: "第二十四卷 群島議會界・換約日", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 25, name: "第二十五卷 市集界・失物招領", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 26, name: "第二十六卷 文瀾界・紅顏別本", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 27, name: "第二十七卷 滄瀾界・換名渡", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 28, name: "第二十八卷 祇園界・一缽飯", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
+    - { volume: 29, name: "第二十九卷 艾瑟蘭・更正啟事", chapters: "001-030 (共 30 章；第二部；輕喜劇完稿)" }
 
 parts:
   - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-16（暫估，第十一卷後約再 5 卷）", status: in_progress }
-  - { part: 2, name: "第二部 諸天・世界群（諸天遊記）", goal: "萬界樓修復後的旅行；不使用修復度，無貫穿全部卷數的必成任務；萬界樓本質與諸天蝕者僅作背景暗線", volumes: "待定", status: planned }
+  - { part: 2, name: "第二部 諸天・世界群（諸天遊記）", goal: "萬界樓修復後的旅行；不使用修復度，無貫穿全部卷數的必成任務；萬界樓本質與諸天蝕者僅作背景暗線", volumes: "19-29（持續中）", status: in_progress }
   - { part: extra, name: "番外 萬界風月・異聞", goal: "歷史美女、神話傳說、他作世界觀借鑑、原創文明；短篇為主，不占正傳卷數、不影響修復度", status: open }
 
 structure:
