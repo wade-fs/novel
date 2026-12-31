@@ -1,6 +1,6 @@
-# 第三十九卷總綱（v0.1 草案）｜《星箋亭・對時》——三之一
+# 第三十九卷總綱（v1.0 完稿）｜《星箋亭・對時》——三之一
 
-> **狀態**：草案，待使用者確認；確認前不動正文、根目錄 README、`book.yaml`、`MASTER_FORESHADOWING.md`。配套：[逐章細綱](./chapters_outline.md)｜[人物速查](./characters.md)。
+> **狀態**：**正文 30 章已完稿**（`chapters/volume39/`）；劇情見 [summary.md](./summary.md)。配套：[逐章細綱](./chapters_outline.md)｜[人物速查](./characters.md)。
 > **前卷銜接**：[卷三十八](../38/README.md)（各界段落末各有一件小怪事；樓裡窗光褪了一層，顧淵說「這天氣」，靈素回「嗯」）。
 > **上位文件**：[part3_master.md](../part3_master.md)（第三部總綱）｜[part3_draft.md](../part3_draft.md)（決定來源）。本卷不得推翻其中已定項。
 > **定位**：第三部第一卷，**第一幕「看見」的上半**。第三部的起點是現象；本卷把現象從「各說各的」變成「同一件事」，但**不問來源**。
