@@ -18,8 +18,8 @@ project:
     - 紅顏養成
 
 scale:
-  total_volumes: 41
-  total_chapters: 1437
+  total_volumes: 42
+  total_chapters: 1467
   note: "各卷獨立計數；既有 1～11 卷為舊版存檔，全書重寫與後續卷次全面採用輕喜劇輕鬆路線（見 docs/arcs/writing_guide.md v2.0）"
   volumes:
     - { volume: 1, name: "第一卷 仙門歸來・青玄風雲", chapters: "001-023 (共 23 章，含卷一番外；v2.0 輕喜劇重寫完成)" }
@@ -63,6 +63,7 @@ scale:
     - { volume: 39, name: "第三十九卷 星箋亭・對時", chapters: "001-030 (共 30 章；第三部三之一；輕喜劇完稿)" }
     - { volume: 40, name: "第四十卷 收攏・保管人", chapters: "001-030 (共 30 章；第三部三之二；輕喜劇完稿)" }
     - { volume: 41, name: "第四十一卷 七節與座標", chapters: "001-024 (共 24 章；第三部三之三；支線從輕；輕喜劇完稿)" }
+    - { volume: 42, name: "第四十二卷 備錄", chapters: "001-030 (共 30 章；第三部三之四；歷史卷完稿)" }
 
 parts:
   - { part: 1, name: "第一部 萬界樓・修復", goal: "修復度 10000/10000", volumes: "1-16（暫估，第十一卷後約再 5 卷）", status: in_progress }
